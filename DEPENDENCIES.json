@@ -1,0 +1,1665 @@
+{
+  "scope": "Static host-path references in archived source; not a complete dependency closure or an execution plan",
+  "references": [
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp3_inhomogeneous/ladder_columns.py",
+      "line": 19,
+      "reference": "SCRATCH = \"/mnt/linux-research/research-scratch/2026-11-25_gowdy/exp3_inhomogeneous\""
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp3_inhomogeneous/ld_batch.sh",
+      "line": 2,
+      "reference": "cd /mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp3_inhomogeneous"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp3_inhomogeneous/ld_batch.sh",
+      "line": 3,
+      "reference": ". /home/parallels/codex-p344-audit-venv/bin/activate"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp3_inhomogeneous/ld_batch.sh",
+      "line": 7,
+      "reference": "/usr/bin/time -f \"%e s wall\" taskset -c $cpu env OPENBLAS_NUM_THREADS=1 python -B ld_integrator.py $r 64 $M 10 > /mnt/linux-research/research-scratch/2026-11-25_gowdy/exp3_inhomogeneous/ld_c${r}_k64_M${M}_L10.json 2>> /mnt/linux-research/research-scratch/2026-11-25_gowdy/exp3_inhomogeneous/ld_c${r}_k64_M${M}_L10.stderr"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp3_inhomogeneous/pyrun.sh",
+      "line": 5,
+      "reference": "SUB=/mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp3_inhomogeneous"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp3_inhomogeneous/pyrun.sh",
+      "line": 7,
+      "reference": ". /home/parallels/codex-p344-audit-venv/bin/activate"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp3_inhomogeneous/ladder_analyze.py",
+      "line": 16,
+      "reference": "SCRATCH = \"/mnt/linux-research/research-scratch/2026-11-25_gowdy/exp3_inhomogeneous\""
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp3_inhomogeneous/batch2.sh",
+      "line": 3,
+      "reference": "SUB=/mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp3_inhomogeneous"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp3_inhomogeneous/build_patch.sh",
+      "line": 4,
+      "reference": "REPO=/mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp3_inhomogeneous/build_patch.sh",
+      "line": 6,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-25_gowdy/exp3_inhomogeneous"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp3_inhomogeneous/batch_eps003.sh",
+      "line": 2,
+      "reference": "cd /mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp3_inhomogeneous"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp3_inhomogeneous/probes.py",
+      "line": 87,
+      "reference": "with open(f\"/mnt/linux-research/research-scratch/2026-11-25_gowdy/exp3_inhomogeneous/{tag}_progress.json\","
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp3_inhomogeneous/compare_tolerances.py",
+      "line": 13,
+      "reference": "SCRATCH = \"/mnt/linux-research/research-scratch/2026-11-25_gowdy/exp3_inhomogeneous\""
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp5_singular_limit/phaseB.py",
+      "line": 28,
+      "reference": "SCR = \"/mnt/linux-research/research-scratch/2026-11-25_gowdy/exp5_singular_limit\""
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp5_singular_limit/run_phaseB_finish.sh",
+      "line": 3,
+      "reference": ". /home/parallels/codex-p344-audit-venv/bin/activate"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp5_singular_limit/run_phaseB_finish.sh",
+      "line": 4,
+      "reference": "cd /mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp5_singular_limit"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp5_singular_limit/run_phaseB_observe.sh",
+      "line": 3,
+      "reference": ". /home/parallels/codex-p344-audit-venv/bin/activate"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp5_singular_limit/run_phaseB_observe.sh",
+      "line": 4,
+      "reference": "cd /mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp5_singular_limit"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp5_singular_limit/run_phaseB_analysis.sh",
+      "line": 3,
+      "reference": ". /home/parallels/codex-p344-audit-venv/bin/activate"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp5_singular_limit/run_phaseB_analysis.sh",
+      "line": 4,
+      "reference": "cd /mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp5_singular_limit"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/baseline/run_baseline.sh",
+      "line": 14,
+      "reference": ". /home/parallels/codex-p344-audit-venv/bin/activate"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/baseline/run_baseline.sh",
+      "line": 20,
+      "reference": ". /home/parallels/codex-p344-audit-venv/bin/activate"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/chain_cpu10_b.sh",
+      "line": 2,
+      "reference": "cd /mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp4_noise"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/chain_cpu10_b.sh",
+      "line": 3,
+      "reference": ". /home/parallels/codex-p344-audit-venv/bin/activate"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/chain_cpu10_b.sh",
+      "line": 6,
+      "reference": "taskset -c 10 python -B e3_nonlinear.py resonance_lite /mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp4_noise/e3_resonance_lite.jsonl 1 > logs/e3_resonance_lite.log 2>&1"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/u1_chain4.sh",
+      "line": 2,
+      "reference": "cd /mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp4_noise"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/u1_chain4.sh",
+      "line": 3,
+      "reference": ". /home/parallels/codex-p344-audit-venv/bin/activate"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/chain_cpu11_c.sh",
+      "line": 2,
+      "reference": "cd /mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp4_noise"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/chain_cpu11_c.sh",
+      "line": 3,
+      "reference": ". /home/parallels/codex-p344-audit-venv/bin/activate"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/chain_cpu11_c.sh",
+      "line": 6,
+      "reference": "taskset -c 11 python -B e3_nonlinear.py eps_scan /mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp4_noise/e3_eps_scan.jsonl 1 > logs/e3_eps_scan.log 2>&1"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/chain_cpu11_c.sh",
+      "line": 7,
+      "reference": "taskset -c 11 python -B e3_nonlinear.py refine /mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp4_noise/e3_refine.jsonl 1 > logs/e3_refine.log 2>&1"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/u1_chain.sh",
+      "line": 2,
+      "reference": "cd /mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp4_noise"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/u1_chain.sh",
+      "line": 3,
+      "reference": ". /home/parallels/codex-p344-audit-venv/bin/activate"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/chain_cpu10_c.sh",
+      "line": 2,
+      "reference": "cd /mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp4_noise"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/chain_cpu10_c.sh",
+      "line": 3,
+      "reference": ". /home/parallels/codex-p344-audit-venv/bin/activate"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/chain_cpu10_c.sh",
+      "line": 6,
+      "reference": "taskset -c 10 python -B e3_nonlinear.py N_scan /mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp4_noise/e3_N_scan.jsonl 1 > logs/e3_N_scan.log 2>&1"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/u1_chain5.sh",
+      "line": 3,
+      "reference": "cd /mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp4_noise"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/u1_chain5.sh",
+      "line": 4,
+      "reference": ". /home/parallels/codex-p344-audit-venv/bin/activate"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/chain_cpu10_d.sh",
+      "line": 2,
+      "reference": "cd /mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp4_noise"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/chain_cpu10_d.sh",
+      "line": 3,
+      "reference": ". /home/parallels/codex-p344-audit-venv/bin/activate"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/chain_cpu10_d.sh",
+      "line": 5,
+      "reference": "taskset -c 10 python -B e3_nonlinear.py N_scan /mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp4_noise/e3_N_scan.jsonl 1 >> logs/e3_N_scan.log 2>&1"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/u1_chain2.sh",
+      "line": 2,
+      "reference": "cd /mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp4_noise"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/u1_chain2.sh",
+      "line": 3,
+      "reference": ". /home/parallels/codex-p344-audit-venv/bin/activate"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/u1_chain6.sh",
+      "line": 3,
+      "reference": "cd /mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp4_noise"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/u1_chain6.sh",
+      "line": 4,
+      "reference": ". /home/parallels/codex-p344-audit-venv/bin/activate"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/u1_chain7.sh",
+      "line": 3,
+      "reference": "cd /mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp4_noise"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/u1_chain7.sh",
+      "line": 4,
+      "reference": ". /home/parallels/codex-p344-audit-venv/bin/activate"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/chain_cpu11_d.sh",
+      "line": 2,
+      "reference": "cd /mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp4_noise"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/chain_cpu11_d.sh",
+      "line": 3,
+      "reference": ". /home/parallels/codex-p344-audit-venv/bin/activate"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/chain_cpu11_d.sh",
+      "line": 6,
+      "reference": "taskset -c 11 python -B e3_nonlinear.py K2047_refine /mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp4_noise/e3_K2047_refine.jsonl 1 > logs/e3_K2047_refine.log 2>&1"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/u1_chain3.sh",
+      "line": 2,
+      "reference": "cd /mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo/research/2026-11-25_two_metric_slice_investigation/exp4_noise"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp4_noise/logs/u1_chain3.sh",
+      "line": 3,
+      "reference": ". /home/parallels/codex-p344-audit-venv/bin/activate"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp1_prior_art/scripts/make_patch.sh",
+      "line": 4,
+      "reference": "REPO=/mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp1_prior_art/scripts/make_patch.sh",
+      "line": 6,
+      "reference": "SC=/mnt/linux-research/research-scratch/2026-11-25_gowdy/exp1_prior_art"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp1_prior_art/scripts/make_patch.sh",
+      "line": 32,
+      "reference": ". /home/parallels/codex-p344-audit-venv/bin/activate"
+    },
+    {
+      "source": "research/2026-11-25_two_metric_slice_investigation/exp1_prior_art/scripts/apply_attribution_edits.py",
+      "line": 13,
+      "reference": "CLONE = \"/mnt/linux-research/research-runs/2026-11-25_gowdy_two_metric_slices/repo\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/check_columns.py",
+      "line": 18,
+      "reference": "V1_SCRATCH = \"/mnt/linux-research/research-scratch/2026-11-25_gowdy/exp3_inhomogeneous\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/config_jacobian.py",
+      "line": 22,
+      "reference": "V1_EXP4 = os.environ.get(\"V1_EXP4\", \"/media/psf/line-e-boundary-state-paper/research/\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/config_ladder.py",
+      "line": 31,
+      "reference": "V1_SCRATCH = \"/mnt/linux-research/research-scratch/2026-11-25_gowdy/exp3_inhomogeneous\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/sideband_check.py",
+      "line": 26,
+      "reference": "V1_PHASEB = \"/mnt/linux-research/research-scratch/2026-11-25_gowdy/exp5_singular_limit\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/probe_map.py",
+      "line": 12,
+      "reference": "V1 = \"/media/psf/line-e-boundary-state-paper/research/2026-11-25_two_metric_slice_investigation/exp3_inhomogeneous\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route6a_free_envelope/run_probes.sh",
+      "line": 4,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route6a_free_envelope/run_probes.sh",
+      "line": 5,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route6a"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route6a_free_envelope/run_disc.sh",
+      "line": 3,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route6a_free_envelope/run_disc.sh",
+      "line": 4,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route6a"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route6b_pi2_floor/run_big2.sh",
+      "line": 3,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route6b_pi2_floor/run_big2.sh",
+      "line": 4,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route6b"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route6b_pi2_floor/run_p2b.sh",
+      "line": 2,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route6b_pi2_floor/run_p2b.sh",
+      "line": 3,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route6b"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route6b_pi2_floor/run_p2.sh",
+      "line": 3,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route6b_pi2_floor/run_p2.sh",
+      "line": 4,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route6b"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route6b_pi2_floor/run_controls.sh",
+      "line": 3,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route6b_pi2_floor/run_controls.sh",
+      "line": 4,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route6b"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route6b_pi2_floor/run_big.sh",
+      "line": 3,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route6b_pi2_floor/run_big.sh",
+      "line": 4,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route6b"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route2_ernst_delay/chain_B2.sh",
+      "line": 2,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route2_ernst_delay/chain_A2.sh",
+      "line": 3,
+      "reference": "exec /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route2_ernst_delay/kernel/batch3.sh"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route2_ernst_delay/chain_B.sh",
+      "line": 2,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route2_ernst_delay/chain_B.sh",
+      "line": 3,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route2_ernst_delay"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route2_ernst_delay/chain_A.sh",
+      "line": 3,
+      "reference": "exec /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route2_ernst_delay/kernel/batch2.sh"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route2_ernst_delay/cert_delay.py",
+      "line": 50,
+      "reference": "SCRATCH = \"/mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route2\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route2_ernst_delay/rerun/rerun.sh",
+      "line": 3,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route2_ernst_delay/rerun/rerun.sh",
+      "line": 4,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route2_ernst_delay"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route2_ernst_delay/rerun/rerun_gauge.sh",
+      "line": 2,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route2_ernst_delay/rerun/rerun_gauge.sh",
+      "line": 3,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route2_ernst_delay"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route2_ernst_delay/kernel/batch4.sh",
+      "line": 3,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route2_ernst_delay/kernel/batch5.sh",
+      "line": 3,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route2_ernst_delay/kernel/batch5.sh",
+      "line": 4,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route2_ernst_delay"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route2_ernst_delay/kernel/batch1.sh",
+      "line": 3,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route2_ernst_delay/kernel/batch2.sh",
+      "line": 3,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route2_ernst_delay/kernel/batch3.sh",
+      "line": 3,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_w2scan_1e-4.sh",
+      "line": 2,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_w2scan_1e-4.sh",
+      "line": 3,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_w2h128.sh",
+      "line": 3,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_w2h128.sh",
+      "line": 4,
+      "reference": "/usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B delay_points.py halfpi128 wave2/halfpi128.json > logs/w2_halfpi128.out 2> logs/w2_halfpi128.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_w2h128b.sh",
+      "line": 2,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_w2h128b.sh",
+      "line": 3,
+      "reference": "HALFPI128_ONLY=128:0.0003 /usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B delay_points.py halfpi128 wave2/halfpi128.json > logs/w2_halfpi128b.out 2> logs/w2_halfpi128b.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_w2res.sh",
+      "line": 3,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_w2res.sh",
+      "line": 4,
+      "reference": "/usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B delay_points.py resonances wave2/resonances.json > logs/w2_resonances.out 2> logs/w2_resonances.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_w2half.sh",
+      "line": 3,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_w2half.sh",
+      "line": 4,
+      "reference": "/usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B delay_points.py halfpi wave2/halfpi.json > logs/w2_halfpi.out 2> logs/w2_halfpi.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_r1sideband.sh",
+      "line": 3,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_r1sideband.sh",
+      "line": 4,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_w2scan_3e-4.sh",
+      "line": 2,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_w2scan_3e-4.sh",
+      "line": 3,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/w4_lane2.sh",
+      "line": 2,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/w4_lane2.sh",
+      "line": 3,
+      "reference": "for E in 0.01 0.003; do for KN in '16 64' '32 128' '64 256'; do set -- $KN; /usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B w4_scan.py floor $E $1 $2 wave4/floor_e${E}_K$1.json > logs/w4_floor_e${E}_K$1.out 2> logs/w4_floor_e${E}_K$1.stderr; done; done"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_w2pi.sh",
+      "line": 3,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_w2pi.sh",
+      "line": 4,
+      "reference": "/usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B delay_points.py pi wave2/pi.json > logs/w2_pi.out 2> logs/w2_pi.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_power.sh",
+      "line": 2,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_power.sh",
+      "line": 3,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_power.sh",
+      "line": 4,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route34"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_noise_Nmore.sh",
+      "line": 2,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_noise_Nmore.sh",
+      "line": 3,
+      "reference": "/usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B noise_study.py Nmore noise_Nmore.jsonl noise_Nmore_summary.json > logs/noise_Nmore.out 2> logs/noise_Nmore.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_r1noise_3e-4.sh",
+      "line": 2,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_r1noise_3e-4.sh",
+      "line": 3,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_w2ld16.sh",
+      "line": 3,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_w2ld16.sh",
+      "line": 4,
+      "reference": "/usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B halfpi_ld.py wave2/halfpi_ld_K16.json 16 64 1.5707963267948966 > logs/w2_halfpi_ld16.out 2> logs/w2_halfpi_ld16.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/w4_lane3.sh",
+      "line": 2,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/w4_lane3.sh",
+      "line": 3,
+      "reference": "/usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B w4_scan.py local 1e-4 128 512 wave4/local_e1e-4_K128.json /mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route34/w4_rows_e1e-4_K128.npz > logs/w4_local_e1e-4_K128.out 2> logs/w4_local_e1e-4_K128.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/w4_lane3.sh",
+      "line": 4,
+      "reference": "/usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B w4_scan.py local 1e-4 64 256 wave4/local_e1e-4_K64.json /mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route34/w4_rows_e1e-4_K64.npz > logs/w4_local_e1e-4_K64.out 2> logs/w4_local_e1e-4_K64.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_w2ld.sh",
+      "line": 3,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_w2ld.sh",
+      "line": 4,
+      "reference": "/usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B halfpi_ld.py wave2/halfpi_ld.json 8 32 1.5707963267948966 0.7853981633974483 > logs/w2_halfpi_ld.out 2> logs/w2_halfpi_ld.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_w2p1.sh",
+      "line": 2,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_w2p1.sh",
+      "line": 3,
+      "reference": "/usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B delay_points.py p1zero wave2/p1zero.json > logs/w2_p1zero.out 2> logs/w2_p1zero.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_r1sideband.sh",
+      "line": 3,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_r1sideband.sh",
+      "line": 4,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_radius.sh",
+      "line": 2,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_radius.sh",
+      "line": 3,
+      "reference": "/usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B local_radius.py 16 256 local_radius_K16_n256.json 1 > logs/local_radius_K16.out 2> logs/local_radius_K16.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_radius.sh",
+      "line": 4,
+      "reference": "/usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B local_radius.py 32 256 local_radius_K32_n256.json 0 > logs/local_radius_K32.out 2> logs/local_radius_K32.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/w4_lane4.sh",
+      "line": 2,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/w4_lane4.sh",
+      "line": 3,
+      "reference": "/usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B w4_scan.py local 3e-4 128 512 wave4/local_e3e-4_K128.json /mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route34/w4_rows_e3e-4_K128.npz > logs/w4_local_e3e-4_K128.out 2> logs/w4_local_e3e-4_K128.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/w4_lane4.sh",
+      "line": 4,
+      "reference": "/usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B w4_scan.py local 3e-4 64 256 wave4/local_e3e-4_K64.json /mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route34/w4_rows_e3e-4_K64.npz > logs/w4_local_e3e-4_K64.out 2> logs/w4_local_e3e-4_K64.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/w4_lane1.sh",
+      "line": 2,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/w4_lane1.sh",
+      "line": 3,
+      "reference": "for E in 0.1 0.03; do for KN in '16 64' '32 128' '64 256'; do set -- $KN; /usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B w4_scan.py floor $E $1 $2 wave4/floor_e${E}_K$1.json > logs/w4_floor_e${E}_K$1.out 2> logs/w4_floor_e${E}_K$1.stderr; done; done"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_w2points.sh",
+      "line": 3,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_w2points.sh",
+      "line": 4,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/w4_lane4b.sh",
+      "line": 4,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/w4_lane4b.sh",
+      "line": 5,
+      "reference": "/usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B w4_sequence.py wave4/sequence.json /mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route34/w4_rows_e1e-4_K128.npz /mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route34/w4_rows_e3e-4_K128.npz /mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route34/w4_rows_e1e-4_K64.npz /mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route34/w4_rows_e3e-4_K64.npz > logs/w4_sequence.out 2> logs/w4_sequence.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_noise_sigma.sh",
+      "line": 2,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_noise_sigma.sh",
+      "line": 3,
+      "reference": "/usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B noise_study.py sigma noise_sigma.jsonl noise_sigma_summary.json > logs/noise_sigma.out 2> logs/noise_sigma.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_stalled.sh",
+      "line": 2,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_stalled.sh",
+      "line": 3,
+      "reference": "/usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B stalled_replay.py stalled_replay.json /mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route34 > logs/stalled_replay.out 2> logs/stalled_replay.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_w2points.sh",
+      "line": 3,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_w2points.sh",
+      "line": 4,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_r1noise_1e-4.sh",
+      "line": 2,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_r1noise_1e-4.sh",
+      "line": 3,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_noise_KN.sh",
+      "line": 2,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_noise_KN.sh",
+      "line": 4,
+      "reference": "/usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B noise_study.py $P noise_$P.jsonl noise_${P}_summary.json > logs/noise_$P.out 2> logs/noise_$P.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_radius32.sh",
+      "line": 2,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_radius32.sh",
+      "line": 3,
+      "reference": "/usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B local_radius.py 32 256 local_radius_K32_n256_tensor.json 1 > logs/local_radius_K32_tensor.out 2> logs/local_radius_K32_tensor.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_noise_tik.sh",
+      "line": 2,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_noise_tik.sh",
+      "line": 3,
+      "reference": "/usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B noise_study.py tik noise_tik.jsonl noise_tik_summary.json > logs/noise_tik.out 2> logs/noise_tik.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/w4_lane2b.sh",
+      "line": 3,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/w4_lane2b.sh",
+      "line": 4,
+      "reference": "/usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B w4_scan.py zero 0.003 128 512 wave4/zero_e0.003_K128.json > logs/w4_zero_e0.003_K128.out 2> logs/w4_zero_e0.003_K128.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/w4_lane2b.sh",
+      "line": 5,
+      "reference": "W4_METHOD=GBS /usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B w4_scan.py zero 0.01 32 128 wave4/zero_e0.01_K32_gbs.json > logs/w4_zero_e0.01_K32_gbs.out 2> logs/w4_zero_e0.01_K32_gbs.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/w4_lane2b.sh",
+      "line": 6,
+      "reference": "W4_METHOD=GBS /usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B w4_scan.py zero 0.1 32 128 wave4/zero_e0.1_K32_gbs.json > logs/w4_zero_e0.1_K32_gbs.out 2> logs/w4_zero_e0.1_K32_gbs.stderr"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_power.sh",
+      "line": 2,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_power.sh",
+      "line": 3,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_power.sh",
+      "line": 4,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route34"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_sideband_w4_multistart.sh",
+      "line": 2,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane2_sideband_w4_multistart.sh",
+      "line": 3,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_ladders.sh",
+      "line": 2,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/lane1_ladders.sh",
+      "line": 3,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/w4_lane1b.sh",
+      "line": 3,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route34_measurements_noise"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v2/route34_measurements_noise/logs/w4_lane1b.sh",
+      "line": 4,
+      "reference": "for E in 0.01 0.03; do /usr/bin/time -v /home/parallels/codex-p344-audit-venv/bin/python -B w4_scan.py zero $E 128 512 wave4/zero_e${E}_K128.json > logs/w4_zero_e${E}_K128.out 2> logs/w4_zero_e${E}_K128.stderr; done"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/c1w_c1_step/c1w_monotone.py",
+      "line": 13,
+      "reference": "R1 = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route1_common_background\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/n4_noise_estimators/runner_maps.sh",
+      "line": 4,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/n4_noise_estimators"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/n4_noise_estimators/runner_maps.sh",
+      "line": 5,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/n4_noise_estimators/runner_maps.sh",
+      "line": 6,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/n4"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/n4_noise_estimators/n4_analyze.py",
+      "line": 23,
+      "reference": "T1_DIR = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/n4_noise_estimators/n4_analyze.py",
+      "line": 27,
+      "reference": "SCR = \"/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/n4\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/n4_noise_estimators/n4_analyze.py",
+      "line": 621,
+      "reference": "T1_SCR = \"/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/t1\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/n4_noise_estimators/run_analysis.sh",
+      "line": 5,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/n4_noise_estimators"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/n4_noise_estimators/run_analysis.sh",
+      "line": 6,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/n4_noise_estimators/run_analysis.sh",
+      "line": 7,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/n4"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/n4_noise_estimators/b6_xcheck.py",
+      "line": 11,
+      "reference": "p = f\"/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/b6/maps_e{e}_K64.npz\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/n4_noise_estimators/run_R.sh",
+      "line": 4,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/n4_noise_estimators"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/n4_noise_estimators/run_R.sh",
+      "line": 5,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/n4_noise_estimators/n4_maps.py",
+      "line": 27,
+      "reference": "T1_DIR = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/n4_noise_estimators/runner_mapsR.sh",
+      "line": 4,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/n4_noise_estimators"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/n4_noise_estimators/runner_mapsR.sh",
+      "line": 5,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/n4_noise_estimators/runner_mapsR.sh",
+      "line": 6,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/n4"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/b1_hs_localized/b1_qb_packet_loc.py",
+      "line": 47,
+      "reference": "H2C = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/h2c_composition\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/b1_hs_localized/b1_qb_bracket_sharp.py",
+      "line": 23,
+      "reference": "H2C = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/h2c_composition\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/b1_hs_localized/b1_bf_transfer.py",
+      "line": 24,
+      "reference": "H2C = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/h2c_composition\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/b1_hs_localized/b1_qturn_cert.py",
+      "line": 27,
+      "reference": "H2C = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/h2c_composition\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/b1_hs_localized/b1_qb_transfer.py",
+      "line": 26,
+      "reference": "H2C = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/h2c_composition\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/b1_hs_localized/b1_bf_second_order.py",
+      "line": 35,
+      "reference": "H2C = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/h2c_composition\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/b1_hs_localized/b1_bf_lowernorm_budget.py",
+      "line": 26,
+      "reference": "H2C = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/h2c_composition\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/b1_hs_localized/b1_dn_jets.py",
+      "line": 18,
+      "reference": "H2C = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/h2c_composition\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/b1_hs_localized/b1_qturn_constants.py",
+      "line": 18,
+      "reference": "H2C = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/h2c_composition\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/b1_hs_localized/b1_constants.py",
+      "line": 34,
+      "reference": "H2C = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/h2c_composition\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/b1_hs_localized/b1_bf_jets.py",
+      "line": 18,
+      "reference": "H2C = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/h2c_composition\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/b1_hs_localized/b1_qb_bracket.py",
+      "line": 29,
+      "reference": "H2C = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/h2c_composition\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/b1_hs_localized/b1_qb_first_order.py",
+      "line": 23,
+      "reference": "H2C = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/h2c_composition\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/b1_hs_localized/b1_qb_packet_cert.py",
+      "line": 29,
+      "reference": "H2C = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/h2c_composition\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/cp_single_harmonic_composition/cp_radius.py",
+      "line": 20,
+      "reference": "H2C = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/h2c_composition\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/cp_single_harmonic_composition/cp_commutator.py",
+      "line": 34,
+      "reference": "H2C = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/h2c_composition\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/cp_single_harmonic_composition/cp_qb_check.py",
+      "line": 23,
+      "reference": "H2C = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/h2c_composition\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/cp_single_harmonic_composition/cp_qb_check.py",
+      "line": 24,
+      "reference": "B1 = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/b1_hs_localized\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/cp_single_harmonic_composition/cp_tail.py",
+      "line": 19,
+      "reference": "H2C = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/h2c_composition\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_ri1.py",
+      "line": 27,
+      "reference": "V3S = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_modes.sh",
+      "line": 4,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_modes.sh",
+      "line": 5,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_queueE.sh",
+      "line": 5,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_queueE.sh",
+      "line": 6,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_queueE.sh",
+      "line": 7,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/s"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_ub3.sh",
+      "line": 4,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python; SC=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/s"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_ub3.sh",
+      "line": 5,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_ri.py",
+      "line": 22,
+      "reference": "V3S = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_queueD.sh",
+      "line": 5,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_queueD.sh",
+      "line": 6,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_queueD.sh",
+      "line": 7,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/s"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_queueD.sh",
+      "line": 8,
+      "reference": "T1S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/t1"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_queueD.sh",
+      "line": 9,
+      "reference": "V2=/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_hiband.py",
+      "line": 36,
+      "reference": "V2 = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_packets.py",
+      "line": 30,
+      "reference": "V3 = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_packets_3e-4.sh",
+      "line": 4,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_packets_3e-4.sh",
+      "line": 5,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_packets_3e-4.sh",
+      "line": 6,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/s"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_hiband1y.py",
+      "line": 22,
+      "reference": "V3S = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_resid_diag.py",
+      "line": 4,
+      "reference": "V3 = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_lftime.py",
+      "line": 6,
+      "reference": "V3S = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_packets_1e-4.sh",
+      "line": 4,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_packets_1e-4.sh",
+      "line": 5,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_packets_1e-4.sh",
+      "line": 6,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/s"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_theta.py",
+      "line": 20,
+      "reference": "V3 = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_ub3.py",
+      "line": 15,
+      "reference": "V3S = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_elim3.py",
+      "line": 20,
+      "reference": "V3S = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_diag_max.py",
+      "line": 6,
+      "reference": "V3 = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_bound_sharp.py",
+      "line": 91,
+      "reference": "sys.path.insert(0, \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/referee_route1/two_ended\")"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_ri1y.py",
+      "line": 35,
+      "reference": "V3S = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_symcheck.py",
+      "line": 8,
+      "reference": "SC = \"/mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route6b\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_cfloor.py",
+      "line": 25,
+      "reference": "V3 = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_ri3b.py",
+      "line": 26,
+      "reference": "V3S = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_num1.py",
+      "line": 11,
+      "reference": "V3S = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_gap.py",
+      "line": 19,
+      "reference": "V2 = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_band_delta.py",
+      "line": 23,
+      "reference": "V3 = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_mh3.py",
+      "line": 12,
+      "reference": "V3S = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_bound_tele.py",
+      "line": 98,
+      "reference": "sys.path.insert(0, \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/referee_route1/two_ended\")"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_lowcache.py",
+      "line": 10,
+      "reference": "V3S = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_threepiece.py",
+      "line": 20,
+      "reference": "V3 = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_queueH.sh",
+      "line": 5,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_queueH.sh",
+      "line": 6,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_queueH.sh",
+      "line": 7,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/s"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_lowfields.py",
+      "line": 24,
+      "reference": "V2 = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_lowfields.py",
+      "line": 25,
+      "reference": "V3S = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_queueG.sh",
+      "line": 5,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_queueG.sh",
+      "line": 6,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_queueG.sh",
+      "line": 7,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/s"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_modes.py",
+      "line": 25,
+      "reference": "SH = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_ri3.py",
+      "line": 35,
+      "reference": "V3S = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_ri_ldl.py",
+      "line": 21,
+      "reference": "V3S = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_hiband1.py",
+      "line": 30,
+      "reference": "V3S = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_richeck.py",
+      "line": 14,
+      "reference": "V3S = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_diag2.py",
+      "line": 22,
+      "reference": "V3 = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_diag2.py",
+      "line": 28,
+      "reference": "S = \"/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/s\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_queueF.sh",
+      "line": 4,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_queueF.sh",
+      "line": 5,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_weff.py",
+      "line": 24,
+      "reference": "V3 = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_eigcert3.py",
+      "line": 18,
+      "reference": "V3S = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/h2c_composition/h2c_lib.py",
+      "line": 16,
+      "reference": "ROUTE1 = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route1_common_background\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/h2c_composition/h2c_compose.py",
+      "line": 28,
+      "reference": "TAIL = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/h2_two_harmonic_cert/out/tail_lam0.03.json\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/final.sh",
+      "line": 3,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/final.sh",
+      "line": 4,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/final.sh",
+      "line": 5,
+      "reference": "SH=/media/psf/line-e-boundary-state-paper"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/b6_speed_delay_set/run_q4.sh",
+      "line": 4,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/b6_speed_delay_set/run_q4.sh",
+      "line": 5,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/b6"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/b6_speed_delay_set/run_q1.sh",
+      "line": 4,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/b6_speed_delay_set/run_q1.sh",
+      "line": 5,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/b6"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/b6_speed_delay_set/run_q2.sh",
+      "line": 4,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/b6_speed_delay_set/run_q2.sh",
+      "line": 5,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/b6"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/b6_speed_delay_set/run_q3.sh",
+      "line": 4,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/b6_speed_delay_set/run_q3.sh",
+      "line": 5,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/b6"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/b6_speed_delay_set/b6_kernel_xcheck.py",
+      "line": 13,
+      "reference": "sys.path.insert(0, \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/referee_route6\")"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/h2_two_harmonic_cert/final.sh",
+      "line": 3,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/h2_two_harmonic_cert"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/h2_two_harmonic_cert/final.sh",
+      "line": 4,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/h2_two_harmonic_cert/final.sh",
+      "line": 5,
+      "reference": "SH=/media/psf/line-e-boundary-state-paper"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/h2_two_harmonic_cert/h2_homog.py",
+      "line": 26,
+      "reference": "ROUTE1 = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route1_common_background\"  # H2 copy: absolute path to route 1 (read-only)"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets/run_k128.sh",
+      "line": 4,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets/run_k128.sh",
+      "line": 5,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets/run_k128.sh",
+      "line": 6,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/t1"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets/run_q4.sh",
+      "line": 4,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets/run_q4.sh",
+      "line": 5,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets/run_q4.sh",
+      "line": 6,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/t1"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets/run_q5.sh",
+      "line": 6,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets/run_q5.sh",
+      "line": 7,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets/run_q5.sh",
+      "line": 8,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/t1"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets/run_q5.sh",
+      "line": 9,
+      "reference": "R6B=/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route6b_pi2_floor"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets/run_main.sh",
+      "line": 4,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets/run_main.sh",
+      "line": 5,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets/run_main.sh",
+      "line": 6,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/t1"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets/run_q6.sh",
+      "line": 4,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets/run_q6.sh",
+      "line": 5,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets/run_q6.sh",
+      "line": 6,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/t1"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets/run_q3.sh",
+      "line": 4,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets/run_q3.sh",
+      "line": 5,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets/run_q3.sh",
+      "line": 6,
+      "reference": "S=/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/t1"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets/run_q3.sh",
+      "line": 7,
+      "reference": "R6B=/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route6b_pi2_floor"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/t1_asymptotic_targets/t1_big_speed.py",
+      "line": 31,
+      "reference": "SC = \"/mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route6b\""
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/h2_two_harmonic_cert/logs/final_rerun.sh",
+      "line": 2,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/h2_two_harmonic_cert/logs/covers2.sh",
+      "line": 2,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/h2_two_harmonic_cert/logs/tail_scan.sh",
+      "line": 2,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/h2_two_harmonic_cert/logs/tail_scan.sh",
+      "line": 3,
+      "reference": "R1=/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route1_common_background"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/h2_two_harmonic_cert/logs/lam_scan_v3.sh",
+      "line": 2,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/h2_two_harmonic_cert/logs/lam_scan.sh",
+      "line": 2,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/h2_two_harmonic_cert/logs/smalllam.sh",
+      "line": 2,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/h2_two_harmonic_cert/logs/v3_rerun.sh",
+      "line": 2,
+      "reference": "PY=/home/parallels/codex-p344-audit-venv/bin/python"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/done/16_terminal.sh",
+      "line": 1,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic && /home/parallels/codex-p344-audit-venv/bin/python -B m2_terminal.py out/terminal_tangent.json out/terminal_tangent.csv"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/done/14_scan_e3e-4_K64.sh",
+      "line": 1,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic && /home/parallels/codex-p344-audit-venv/bin/python -B m2_scan.py 3e-4 64 256 out/scan_e3e-4_K64.json 0,0.01,0.03,0.1,0.3,1"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/done/13_scan_e1e-4_K32.sh",
+      "line": 1,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic && /home/parallels/codex-p344-audit-venv/bin/python -B m2_scan.py 1e-4 32 128 out/scan_e1e-4_K32.json 0,0.01,0.03,0.1,0.3,1"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/done/19_scan_e0.01_K64_fine.sh",
+      "line": 1,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic && /home/parallels/codex-p344-audit-venv/bin/python -B m2_scan.py 0.01 64 256 out/scan_e0.01_K64_fine.json 0.001,0.003,0.005,0.02,0.05"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/done/18_scan_e0.01_K32_fine.sh",
+      "line": 1,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic && /home/parallels/codex-p344-audit-venv/bin/python -B m2_scan.py 0.01 32 128 out/scan_e0.01_K32_fine.json 0.001,0.003,0.005,0.02,0.05"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/done/23_scan_rstar.sh",
+      "line": 1,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic && /home/parallels/codex-p344-audit-venv/bin/python -B m2_scan.py 3e-4 32 128 out/scan_e3e-4_K32_rstar.json 0.05,0.0747,0.08 && /home/parallels/codex-p344-audit-venv/bin/python -B m2_scan.py 1e-4 32 128 out/scan_e1e-4_K32_rstar.json 0.05,0.0747,0.08 && /home/parallels/codex-p344-audit-venv/bin/python -B m2_scan.py 3e-4 64 256 out/scan_e3e-4_K64_rstar.json 0.05,0.0747,0.08"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/done/11_scan_e0.01_K64.sh",
+      "line": 1,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic && /home/parallels/codex-p344-audit-venv/bin/python -B m2_scan.py 0.01 64 256 out/scan_e0.01_K64.json 0,0.01,0.03,0.1,0.3,1"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/done/20_kappaD.sh",
+      "line": 1,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic && /home/parallels/codex-p344-audit-venv/bin/python -B m2_kappaD.py out/kappaD.json out/kappaD.csv"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/done/306_scan_neg_K96.sh",
+      "line": 1,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic && if [ $(date -u +%H%M) -lt 1325 ]; then /home/parallels/codex-p344-audit-venv/bin/python -B m2_scan.py 0.01 96 384 out/scan_e0.01_K96_neg.json -0.0045; else echo skipped_after_1325; fi"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/done/17_tail.sh",
+      "line": 1,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic && /home/parallels/codex-p344-audit-venv/bin/python -B m2_tail_smallness.py /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route1_common_background out/tail_smallness.json"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/done/12_scan_e3e-4_K32.sh",
+      "line": 1,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic && /home/parallels/codex-p344-audit-venv/bin/python -B m2_scan.py 3e-4 32 128 out/scan_e3e-4_K32.json 0,0.01,0.03,0.1,0.3,1"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/done/24_scan_neg_K32.sh",
+      "line": 1,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic && /home/parallels/codex-p344-audit-venv/bin/python -B m2_scan.py 0.01 32 128 out/scan_e0.01_K32_neg.json -0.001,-0.002,-0.003,-0.004,-0.005,-0.006,-0.008,-0.012,-0.02"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/done/30_scan_e0.01_K128.sh",
+      "line": 1,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic && M2_STOP_AT_EPOCH=1795698720 /home/parallels/codex-p344-audit-venv/bin/python -B m2_scan.py 0.01 128 512 out/scan_e0.01_K128.json 0,0.3,0.03"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/done/15_scan_e1e-4_K64.sh",
+      "line": 1,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic && /home/parallels/codex-p344-audit-venv/bin/python -B m2_scan.py 1e-4 64 256 out/scan_e1e-4_K64.json 0,0.01,0.03,0.1,0.3,1"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/done/22_spectrum_e0.01_K64.sh",
+      "line": 1,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic && /home/parallels/codex-p344-audit-venv/bin/python -B m2_spectrum.py 0.01 64 256 out/spectrum_e0.01_K64.json 0.05,0.1,0.2"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/done/155_window_smoke.sh",
+      "line": 1,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic && /home/parallels/codex-p344-audit-venv/bin/python -B m2_window.py 0.01 8 32 /mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/m2/window_smoke.json 40,80 0,0.3"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/done/307_scan_neg_K128.sh",
+      "line": 1,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic && if [ $(date -u +%H%M) -lt 1320 ]; then /home/parallels/codex-p344-audit-venv/bin/python -B m2_scan.py 0.01 128 512 out/scan_e0.01_K128_neg.json -0.0045; else echo skipped_after_1320; fi"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/done/21_spectrum_e0.01_K32.sh",
+      "line": 1,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic && /home/parallels/codex-p344-audit-venv/bin/python -B m2_spectrum.py 0.01 32 128 out/spectrum_e0.01_K32.json 0,0.01,0.02,0.03,0.05,0.08,0.1,0.12,0.15,0.2,0.3,0.6,1"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/done/305_scan_neg_K64.sh",
+      "line": 1,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic && /home/parallels/codex-p344-audit-venv/bin/python -B m2_scan.py 0.01 64 256 out/scan_e0.01_K64_neg.json -0.004,-0.0045,-0.005"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/done/10_scan_e0.01_K32.sh",
+      "line": 1,
+      "reference": "cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic && /home/parallels/codex-p344-audit-venv/bin/python -B m2_scan.py 0.01 32 128 out/scan_e0.01_K32.json 0,0.01,0.03,0.1,0.3,1"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/done/40_final.sh",
+      "line": 1,
+      "reference": "bash /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/final.sh"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/done/41_final.sh",
+      "line": 1,
+      "reference": "bash /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic/final.sh"
+    },
+    {
+      "source": "research/2026-11-26_two_metric_slice_v3/h2c_composition/inputs/h2_homog.py",
+      "line": 26,
+      "reference": "ROUTE1 = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route1_common_background\"  # H2 copy: absolute path to route 1 (read-only)"
+    }
+  ]
+}
