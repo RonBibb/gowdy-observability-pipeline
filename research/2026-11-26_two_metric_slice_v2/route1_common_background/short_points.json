@@ -1,0 +1,101 @@
+{
+ "rows": [
+  {
+   "delay": "1/100",
+   "eps_max": "3/10000",
+   "holds": false,
+   "note": "s_2d bound >= 1: remainder term 2 eps r*/min|L| exceeds 1 - s0"
+  },
+  {
+   "delay": "1/100",
+   "eps_max": "1/10000",
+   "holds": false,
+   "note": "s_2d bound >= 1: remainder term 2 eps r*/min|L| exceeds 1 - s0"
+  },
+  {
+   "delay": "1/100",
+   "eps_max": "1/100000",
+   "s0_upper": 0.999865765615618,
+   "s_2d_upper": 0.9999157638959203,
+   "ratio_lower": 249.7962789389313,
+   "holds": true,
+   "eps_times_C_lam": 154.83339395557994
+  },
+  {
+   "delay": "1/100",
+   "eps_max": "1/1000000",
+   "s0_upper": 0.999865765615618,
+   "s_2d_upper": 0.9998707653980811,
+   "ratio_lower": 320.2815688987844,
+   "holds": true,
+   "eps_times_C_lam": 124.98859024251584
+  },
+  {
+   "delay": "1/50",
+   "eps_max": "3/10000",
+   "holds": false,
+   "note": "s_2d bound >= 1: remainder term 2 eps r*/min|L| exceeds 1 - s0"
+  },
+  {
+   "delay": "1/50",
+   "eps_max": "1/10000",
+   "s0_upper": 0.9994588823289413,
+   "s_2d_upper": 0.9999699711296107,
+   "ratio_lower": 32.376994710849054,
+   "holds": true,
+   "eps_times_C_lam": 265.5942447805864
+  },
+  {
+   "delay": "1/50",
+   "eps_max": "1/100000",
+   "s0_upper": 0.9994588823289413,
+   "s_2d_upper": 0.9995099864892578,
+   "ratio_lower": 153.50311292046112,
+   "holds": true,
+   "eps_times_C_lam": 64.504310441074
+  },
+  {
+   "delay": "1/50",
+   "eps_max": "1/1000000",
+   "s0_upper": 0.9994588823289413,
+   "s_2d_upper": 0.999463992697778,
+   "ratio_lower": 163.38265736225352,
+   "holds": true,
+   "eps_times_C_lam": 61.67150773453439
+  },
+  {
+   "delay": "3/100",
+   "eps_max": "3/10000",
+   "holds": false,
+   "note": "s_2d bound >= 1: remainder term 2 eps r*/min|L| exceeds 1 - s0"
+  },
+  {
+   "delay": "3/100",
+   "eps_max": "1/10000",
+   "s0_upper": 0.9987758328764899,
+   "s_2d_upper": 0.9992981156539835,
+   "ratio_lower": 73.57178867848434,
+   "holds": true,
+   "eps_times_C_lam": 54.25604878615676
+  },
+  {
+   "delay": "3/100",
+   "eps_max": "1/100000",
+   "s0_upper": 0.9987758328764899,
+   "s_2d_upper": 0.9988280562640351,
+   "ratio_lower": 106.18264425085495,
+   "holds": true,
+   "eps_times_C_lam": 41.91916367660146
+  },
+  {
+   "delay": "3/100",
+   "eps_max": "1/1000000",
+   "s0_upper": 0.9987758328764899,
+   "s_2d_upper": 0.9987810551663451,
+   "ratio_lower": 109.57183807145681,
+   "holds": true,
+   "eps_times_C_lam": 41.10017749897047
+  }
+ ],
+ "wall_seconds": 57.0315375328064
+}

@@ -1,0 +1,28 @@
+{
+ "rows": [
+  {
+   "d": 0.001,
+   "M": 1024,
+   "flat_sup_bound": 2.3790151856627626e-05,
+   "flat_hf_gain": 0.00397642257774927,
+   "transported_sup_bound": 0.0,
+   "transported_hf_gain": 0.003976493382949043,
+   "chi_flat": 3.141592653589793,
+   "chi_transported": 3.141592653589793,
+   "lam_flat": 1.581193651683415e-05,
+   "lam_transported": 1.5812499624637527e-05
+  },
+  {
+   "d": 0.008,
+   "M": 1024,
+   "flat_sup_bound": 0.0015262762316181192,
+   "flat_hf_gain": 0.03154108268028645,
+   "transported_sup_bound": 0.0013070276547636009,
+   "transported_hf_gain": 0.03154146842277435,
+   "chi_flat": 0.0,
+   "chi_transported": 0.0,
+   "lam_flat": 0.000994839896644666,
+   "lam_transported": 0.0009948642302648717
+  }
+ ]
+}

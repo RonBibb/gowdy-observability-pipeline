@@ -1,0 +1,37 @@
+{
+ "K0_file": "/mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route6b/exp_K1024_pi2.npz",
+ "chunks": [
+  "/mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route6b/chunk_1025_1280.npz",
+  "/mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route6b/chunk_1281_1536.npz",
+  "/mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route6b/chunk_1537_1792.npz",
+  "/mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route6b/chunk_1793_2048.npz"
+ ],
+ "cases": [
+  {
+   "eps": 0.0001,
+   "K": 1536,
+   "sector": "E",
+   "gain": 1.240985847873233e-07,
+   "gain_over_eps2": 12.40985847873233,
+   "next": [
+    2.1092718261321677e-07,
+    3.020013548504508e-07
+   ],
+   "max_imag_real_basis": 1.0408340855860843e-17,
+   "wall_s": 17.5
+  },
+  {
+   "eps": 0.0001,
+   "K": 2048,
+   "sector": "E",
+   "gain": 8.676699049411516e-08,
+   "gain_over_eps2": 8.676699049411516,
+   "next": [
+    1.298681605930246e-07,
+    1.7833785108139728e-07
+   ],
+   "max_imag_real_basis": 1.0408340855860843e-17,
+   "wall_s": 42.4
+  }
+ ]
+}

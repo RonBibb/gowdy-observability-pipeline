@@ -1,0 +1,21 @@
+{
+ "N": 20000,
+ "I": [
+  "0.60264735859251978181",
+  "0.60264736155435917878"
+ ],
+ "rho_P": [
+  "1.0409674543746946268",
+  "1.0409674594907519253"
+ ],
+ "Ra_part_of_T2": [
+  "17.337811857077311032",
+  "17.337812027498084009"
+ ],
+ "quadrature_error_bound": "1.4809e-9",
+ "numerical_k500": {
+  "rho_P": 1.04097,
+  "Ra_part": 17.337812
+ },
+ "label": "interval-certified value of the closed-form expression; the expression is the formal k -> infinity (WKB) limit, confirmed numerically to 7 digits, not proved with explicit O(1/k) bounds"
+}

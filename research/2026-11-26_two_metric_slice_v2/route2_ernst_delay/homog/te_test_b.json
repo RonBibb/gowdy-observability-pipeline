@@ -1,0 +1,41 @@
+{
+ "meta": {
+  "platform": "Linux-7.0.0-42-generic-aarch64-with-glibc2.43",
+  "mpmath": "1.3.0",
+  "iv_dps": 40,
+  "eps_set": "(0, 3/10000]",
+  "nsub": 8,
+  "method": "two-ended free bound (DERIVATION_two_ended.md), homogeneous reference, sup-norm bootstrap"
+ },
+ "cells": [
+  {
+   "cell": [
+    "31/20",
+    "311/200"
+   ],
+   "d": [
+    1.55,
+    1.555
+   ],
+   "D1_upper": 0.0007330623972006509,
+   "D0r_upper": 0.00011131689148346699,
+   "B": 1.648721270700128,
+   "Delta_S": 0.016813821763378357,
+   "Delta_C": 0.05088095779265316,
+   "Delta_C_k": 0,
+   "Delta_tot": 0.05358709236549795,
+   "rhs_upper": 0.0038347266405616607,
+   "kappa_info": {
+    "evaluations": 2048,
+    "min_V0_lower": 0.011112559524029411,
+    "rho_max": 0.0005836117817385133,
+    "min_U_over_eps_lower": 0.0105289477422909
+   },
+   "kappa_D_lower": 0.49925940865914786,
+   "lhs_lower": 0.4456723162936499,
+   "ratio_lower": 116.22010069233347,
+   "holds": true,
+   "wall_seconds": 9.27023696899414
+  }
+ ]
+}

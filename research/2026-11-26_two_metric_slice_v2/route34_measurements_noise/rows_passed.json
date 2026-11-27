@@ -1,0 +1,292 @@
+{
+ "linear_ladder_bloch_rows": {
+  "O": {
+   "channels": [
+    "OP",
+    "OQ"
+   ],
+   "per_class_rows": {
+    "0": {
+     "OP": 1152,
+     "OQ": 1152
+    },
+    "1": {
+     "OP": 1152,
+     "OQ": 1152
+    },
+    "2": {
+     "OP": 1152,
+     "OQ": 1152
+    }
+   }
+  },
+  "A": {
+   "channels": [
+    "OP",
+    "OQ",
+    "Rc"
+   ],
+   "per_class_rows": {
+    "0": {
+     "OP": 1152,
+     "OQ": 1152,
+     "Rc": 1152
+    },
+    "1": {
+     "OP": 1152,
+     "OQ": 1152,
+     "Rc": 1152
+    },
+    "2": {
+     "OP": 1152,
+     "OQ": 1152,
+     "Rc": 1152
+    }
+   }
+  },
+  "B": {
+   "channels": [
+    "OP",
+    "OQ",
+    "Lam"
+   ],
+   "per_class_rows": {
+    "0": {
+     "OP": 1152,
+     "OQ": 1152,
+     "Lam": 1
+    },
+    "1": {
+     "OP": 1152,
+     "OQ": 1152,
+     "Lam": 1
+    },
+    "2": {
+     "OP": 1152,
+     "OQ": 1152,
+     "Lam": 1
+    }
+   }
+  },
+  "C": {
+   "channels": [
+    "OP",
+    "OQ",
+    "Rc",
+    "Lam"
+   ],
+   "per_class_rows": {
+    "0": {
+     "OP": 1152,
+     "OQ": 1152,
+     "Rc": 1152,
+     "Lam": 1
+    },
+    "1": {
+     "OP": 1152,
+     "OQ": 1152,
+     "Rc": 1152,
+     "Lam": 1
+    },
+    "2": {
+     "OP": 1152,
+     "OQ": 1152,
+     "Rc": 1152,
+     "Lam": 1
+    }
+   }
+  },
+  "D": {
+   "channels": [
+    "OP",
+    "OQ",
+    "Rc",
+    "Lam",
+    "Ra"
+   ],
+   "per_class_rows": {
+    "0": {
+     "OP": 1152,
+     "OQ": 1152,
+     "Rc": 1152,
+     "Lam": 1,
+     "Ra": 1152
+    },
+    "1": {
+     "OP": 1152,
+     "OQ": 1152,
+     "Rc": 1152,
+     "Lam": 1,
+     "Ra": 1152
+    },
+    "2": {
+     "OP": 1152,
+     "OQ": 1152,
+     "Rc": 1152,
+     "Lam": 1,
+     "Ra": 1152
+    }
+   }
+  }
+ },
+ "nonlinear_inverse_rows_K16_n256": {
+  "O": {
+   "blocks": [
+    "P",
+    "eQ"
+   ],
+   "rows": 322,
+   "unknowns": 65,
+   "detail": [
+    "re k=0..80, im k=1..80 of dP(c) (161 rows)",
+    "re k=0..80, im k=1..80 of e^(P_bg(c)) dQ(c) (161 rows)"
+   ]
+  },
+  "A": {
+   "blocks": [
+    "P",
+    "eQ",
+    "lam_c_grad"
+   ],
+   "rows": 482,
+   "unknowns": 65,
+   "detail": [
+    "re k=0..80, im k=1..80 of dP(c) (161 rows)",
+    "re k=0..80, im k=1..80 of e^(P_bg(c)) dQ(c) (161 rows)",
+    "re/im k=1..80 of dlambda(c) = dlambda_theta(c)/(ik) (160 rows)"
+   ]
+  },
+  "B": {
+   "blocks": [
+    "P",
+    "eQ",
+    "lam_c_mean"
+   ],
+   "rows": 323,
+   "unknowns": 65,
+   "detail": [
+    "re k=0..80, im k=1..80 of dP(c) (161 rows)",
+    "re k=0..80, im k=1..80 of e^(P_bg(c)) dQ(c) (161 rows)",
+    "k=0 row of dlambda(c) = dLambda(c), anchor at a (1 row)"
+   ]
+  },
+  "C": {
+   "blocks": [
+    "P",
+    "eQ",
+    "lam_c_grad",
+    "lam_c_mean"
+   ],
+   "rows": 483,
+   "unknowns": 65,
+   "detail": [
+    "re k=0..80, im k=1..80 of dP(c) (161 rows)",
+    "re k=0..80, im k=1..80 of e^(P_bg(c)) dQ(c) (161 rows)",
+    "re/im k=1..80 of dlambda(c) = dlambda_theta(c)/(ik) (160 rows)",
+    "k=0 row of dlambda(c) = dLambda(c), anchor at a (1 row)"
+   ]
+  },
+  "D": {
+   "blocks": [
+    "P",
+    "eQ",
+    "lam_c_grad",
+    "lam_c_mean",
+    "lam_a_grad"
+   ],
+   "rows": 643,
+   "unknowns": 65,
+   "detail": [
+    "re k=0..80, im k=1..80 of dP(c) (161 rows)",
+    "re k=0..80, im k=1..80 of e^(P_bg(c)) dQ(c) (161 rows)",
+    "re/im k=1..80 of dlambda(c) = dlambda_theta(c)/(ik) (160 rows)",
+    "k=0 row of dlambda(c) = dLambda(c), anchor at a (1 row)",
+    "re/im k=1..80 of dlambda(a) = dlambda_theta(a)/(ik) (160 rows)"
+   ]
+  }
+ },
+ "noise_inverse_rows": {
+  "setting": {
+   "K": 64,
+   "n_obs": 1024,
+   "n_sim": 1024,
+   "K_data": 128
+  },
+  "rows": {
+   "O": {
+    "blocks": [
+     "P",
+     "eQ"
+    ],
+    "rows": 514,
+    "unknowns": 257,
+    "detail": [
+     "re k=0..128, im k=1..128 of dP(c) (257 rows)",
+     "re k=0..128, im k=1..128 of e^(P_bg(c)) dQ(c) (257 rows)"
+    ]
+   },
+   "A": {
+    "blocks": [
+     "P",
+     "eQ",
+     "lam_c_grad"
+    ],
+    "rows": 770,
+    "unknowns": 257,
+    "detail": [
+     "re k=0..128, im k=1..128 of dP(c) (257 rows)",
+     "re k=0..128, im k=1..128 of e^(P_bg(c)) dQ(c) (257 rows)",
+     "re/im k=1..128 of dlambda(c) = dlambda_theta(c)/(ik) (256 rows)"
+    ]
+   },
+   "B": {
+    "blocks": [
+     "P",
+     "eQ",
+     "lam_c_mean"
+    ],
+    "rows": 515,
+    "unknowns": 257,
+    "detail": [
+     "re k=0..128, im k=1..128 of dP(c) (257 rows)",
+     "re k=0..128, im k=1..128 of e^(P_bg(c)) dQ(c) (257 rows)",
+     "k=0 row of dlambda(c) = dLambda(c), anchor at a (1 row)"
+    ]
+   },
+   "C": {
+    "blocks": [
+     "P",
+     "eQ",
+     "lam_c_grad",
+     "lam_c_mean"
+    ],
+    "rows": 771,
+    "unknowns": 257,
+    "detail": [
+     "re k=0..128, im k=1..128 of dP(c) (257 rows)",
+     "re k=0..128, im k=1..128 of e^(P_bg(c)) dQ(c) (257 rows)",
+     "re/im k=1..128 of dlambda(c) = dlambda_theta(c)/(ik) (256 rows)",
+     "k=0 row of dlambda(c) = dLambda(c), anchor at a (1 row)"
+    ]
+   },
+   "D": {
+    "blocks": [
+     "P",
+     "eQ",
+     "lam_c_grad",
+     "lam_c_mean",
+     "lam_a_grad"
+    ],
+    "rows": 1027,
+    "unknowns": 257,
+    "detail": [
+     "re k=0..128, im k=1..128 of dP(c) (257 rows)",
+     "re k=0..128, im k=1..128 of e^(P_bg(c)) dQ(c) (257 rows)",
+     "re/im k=1..128 of dlambda(c) = dlambda_theta(c)/(ik) (256 rows)",
+     "k=0 row of dlambda(c) = dLambda(c), anchor at a (1 row)",
+     "re/im k=1..128 of dlambda(a) = dlambda_theta(a)/(ik) (256 rows)"
+    ]
+   }
+  }
+ }
+}

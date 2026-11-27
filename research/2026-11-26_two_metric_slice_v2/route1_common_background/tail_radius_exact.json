@@ -1,0 +1,16 @@
+{
+ "1/10000": {
+  "Z_bg_H3_upper": 0.0006316319574665248,
+  "delta_lower": 0.0020399725307308336,
+  "tail_radius_velocity_H3_lower": 0.0009698619742575962,
+  "previous_conservative_radius": 0.0007041702866321545,
+  "identity": "at fixed initial position Delta Z(tau0) = (-a Delta f_1, 0, -a Delta f_2, 0) and Z_bg(tau0) = (0, W, 0, Y), so ||Z||^2 = ||Z_bg||^2 + a^2 ||Delta f||^2 in H^3"
+ },
+ "3/10000": {
+  "Z_bg_H3_upper": 0.0018961650886934614,
+  "delta_lower": 0.0020399725307308336,
+  "tail_radius_velocity_H3_lower": 0.00037618010399158574,
+  "previous_conservative_radius": 7.19037210186863e-05,
+  "identity": "at fixed initial position Delta Z(tau0) = (-a Delta f_1, 0, -a Delta f_2, 0) and Z_bg(tau0) = (0, W, 0, Y), so ||Z||^2 = ||Z_bg||^2 + a^2 ||Delta f||^2 in H^3"
+ }
+}

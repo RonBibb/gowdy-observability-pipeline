@@ -1,0 +1,35 @@
+{
+ "source_revision": "136049f08c01fb8961fef21e3b731c1c44899a40",
+ "v1_modules_imported": {
+  "gowdy_core.py": "16924b76422bbbd0ce5c651baf2ea6c23b284e99daa72f7732ff78f3c23f10e5",
+  "pipeline.py": "2c05604a99c249cf3fb02e8c115ef3a9453894b6e8690b528e349d1a96280379",
+  "ernst_bg.py": "2a1d9ee2aad7ffbd399a4a776cbd29994b65e59733064215121b1696695a5f73",
+  "u1_probe.py": "e666086ba0b270273683365c4e7d18df7be96d8f1bacbb24ce53ee26caf29532",
+  "u1_localmin.py": "3ba1f1c5253a6edd7c1280a4197e4623521819c8bae76fc4d46805eba2ac8d2b"
+ },
+ "v1_files_read": {
+  "exp3_inhomogeneous/probes_d16_rtol12.json": "de1b9330efc803d416c993330d21592cb6937907c6fc061ab1d7c6547e90843f",
+  "exp3_inhomogeneous/probes_d48_rtol12.json": "0bdb4f639df1f3f28fe7a51064367abffd9eac00f7758706f8fb1139f38586cc",
+  "exp3_inhomogeneous/probes_d16_eps003_rtol12.json": "228ac8986fbff5b416bddf2cd20941bb19e2a2befab0b9d70370cc556388aac2",
+  "exp3_inhomogeneous/linearized_observation.py": "f99288c00d1cb68fc0d71b4d20eb767192cfa7646d9ffce6ce361673c261b7bb",
+  "exp3_inhomogeneous/ladder_analyze.py": "925208fce9772abe9e8d01d8bad3b7a998ee2774d0d755f0de23743ad184a350",
+  "exp4_noise/u1_localmin.json": "f211fd6c33f31bd5af4bee233a8e27dccb792ff947786a1971a6b595db947036"
+ },
+ "v1_scratch_files_read": {
+  "exp5_singular_limit/obs_d1.npz": "f07b48d48524e0c0dd8a0f45114c1fe7eaf75e59e745971df761037a052604d3"
+ },
+ "v1_ladder_columns": "sha256 of each class's concatenated npz files is recorded under rows_record_by_class.*.input_files_sha256 in config_ladder_*.json",
+ "v1_sha256sums_match": {
+  "gowdy_core.py": true,
+  "pipeline.py": true,
+  "ernst_bg.py": true,
+  "u1_probe.py": true,
+  "u1_localmin.py": true,
+  "exp3_inhomogeneous/probes_d16_rtol12.json": true,
+  "exp3_inhomogeneous/probes_d48_rtol12.json": true,
+  "exp3_inhomogeneous/probes_d16_eps003_rtol12.json": true,
+  "exp3_inhomogeneous/linearized_observation.py": true,
+  "exp3_inhomogeneous/ladder_analyze.py": true,
+  "exp4_noise/u1_localmin.json": true
+ }
+}

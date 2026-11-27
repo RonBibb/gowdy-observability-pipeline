@@ -1,0 +1,529 @@
+{
+ "arxiv": {
+  "1810.00512": {
+   "id_url": "http://arxiv.org/abs/1810.00512v3",
+   "latest_version": "v3",
+   "published": "2018-10-01T03:07:04Z",
+   "updated": "2020-02-29T03:02:36Z",
+   "title": "On the Observability Inequality of Coupled Wave Equations: the Case without Boundary",
+   "authors": [
+    "Yan Cui",
+    "Camille Laurent",
+    "Zhiqiang Wang"
+   ],
+   "journal_ref": null,
+   "doi": null,
+   "comment": null,
+   "checks": {
+    "version": true,
+    "title": true,
+    "authors_in_order": true
+   }
+  },
+  "gr-qc/0004044": {
+   "id_url": "http://arxiv.org/abs/gr-qc/0004044v1",
+   "latest_version": "v1",
+   "published": "2000-04-14T08:57:23Z",
+   "updated": "2000-04-14T08:57:23Z",
+   "title": "Fuchsian analysis of singularities in Gowdy spacetimes beyond analyticity",
+   "authors": [
+    "Alan D. Rendall"
+   ],
+   "journal_ref": "Class.Quant.Grav. 17 (2000) 3305-3316",
+   "doi": "10.1088/0264-9381/17/16/313",
+   "comment": "14 pages",
+   "checks": {
+    "version": true,
+    "title": true,
+    "authors_in_order": true
+   }
+  },
+  "gr-qc/0303051": {
+   "id_url": "http://arxiv.org/abs/gr-qc/0303051v1",
+   "latest_version": "v1",
+   "published": "2003-03-12T14:33:33Z",
+   "updated": "2003-03-12T14:33:33Z",
+   "title": "Asymptotic expansions close to the singularity in Gowdy spacetimes",
+   "authors": [
+    "Hans Ringstrom"
+   ],
+   "journal_ref": "Class.Quant.Grav. 21 (2004) S305-S322",
+   "doi": "10.1088/0264-9381/21/3/019",
+   "comment": "18 pages, no figures",
+   "checks": {
+    "version": true,
+    "title": true,
+    "authors_in_order": true
+   }
+  },
+  "2507.13257": {
+   "id_url": "http://arxiv.org/abs/2507.13257v1",
+   "latest_version": "v1",
+   "published": "2025-07-17T16:07:46Z",
+   "updated": "2025-07-17T16:07:46Z",
+   "title": "The Snapshot Problem for the Euler-Poisson-Darboux Equation",
+   "authors": [
+    "Fulton Gonzalez",
+    "Jue Wang",
+    "Jens Christensen",
+    "Tomoyuki Kakehi"
+   ],
+   "journal_ref": null,
+   "doi": null,
+   "comment": null,
+   "checks": {
+    "version": true,
+    "title": true,
+    "authors_in_order": true
+   }
+  },
+  "1305.6461": {
+   "id_url": "http://arxiv.org/abs/1305.6461v1",
+   "latest_version": "v1",
+   "published": "2013-05-28T12:00:23Z",
+   "updated": "2013-05-28T12:00:23Z",
+   "title": "Observation of vibrating systems at different time instants",
+   "authors": [
+    "Ambroise Vest"
+   ],
+   "journal_ref": null,
+   "doi": null,
+   "comment": "14 pages",
+   "checks": {
+    "version": true,
+    "title": true,
+    "authors_in_order": true
+   }
+  },
+  "1006.2525": {
+   "id_url": "http://arxiv.org/abs/1006.2525v2",
+   "latest_version": "v2",
+   "published": "2010-06-13T11:03:08Z",
+   "updated": "2011-01-10T20:57:19Z",
+   "title": "Second-order hyperbolic Fuchsian systems. Gowdy spacetimes and the Fuchsian numerical algorithm",
+   "authors": [
+    "Florian Beyer",
+    "Philippe G. LeFloch"
+   ],
+   "journal_ref": null,
+   "doi": null,
+   "comment": "22 pages. A shortened version is included in: F. Beyer and P.G. LeFloch, Second-order hyperbolic Fuchsian systems and applications, Class. Quantum Grav. 27 (2010), 245012",
+   "checks": {
+    "version": true,
+    "title": true,
+    "authors_in_order": true
+   }
+  },
+  "gr-qc/0307050": {
+   "id_url": "http://arxiv.org/abs/gr-qc/0307050v1",
+   "latest_version": "v1",
+   "published": "2003-07-10T13:42:15Z",
+   "updated": "2003-07-10T13:42:15Z",
+   "title": "Embedding spherical spacelike slices in a Schwarzschild solution",
+   "authors": [
+    "Niall Ó Murchadha",
+    "Krzysztof Roszkowski"
+   ],
+   "journal_ref": "Class.Quant.Grav. 23 (2006) 539-548",
+   "doi": "10.1088/0264-9381/23/2/017",
+   "comment": null,
+   "checks": {
+    "version": true,
+    "title": true,
+    "authors_in_order": true
+   }
+  },
+  "2512.09873": {
+   "id_url": "http://arxiv.org/abs/2512.09873v2",
+   "latest_version": "v2",
+   "published": "2025-12-10T17:58:22Z",
+   "updated": "2026-01-26T17:02:52Z",
+   "title": "Symmetry conditions for spacetime observability of wave equations on the torus",
+   "authors": [
+    "Jingrui Niu",
+    "Ming Wang",
+    "Shengquan Xiang"
+   ],
+   "journal_ref": null,
+   "doi": null,
+   "comment": null,
+   "checks": {
+    "version": true,
+    "title": true,
+    "authors_in_order": true
+   }
+  },
+  "2401.08437": {
+   "id_url": "http://arxiv.org/abs/2401.08437v1",
+   "latest_version": "v1",
+   "published": "2024-01-16T15:32:48Z",
+   "updated": "2024-01-16T15:32:48Z",
+   "title": "Scattering towards the singularity for the wave equation and the linearized Einstein-scalar field system in Kasner spacetimes",
+   "authors": [
+    "Warren Li"
+   ],
+   "journal_ref": "Analysis & PDE 19 (2026) 1459-1546",
+   "doi": "10.2140/apde.2026.19.1459",
+   "comment": "96 pages, all comments welcome!",
+   "checks": {
+    "version": true,
+    "title": true,
+    "authors_in_order": true
+   }
+  },
+  "2308.12208": {
+   "id_url": "http://arxiv.org/abs/2308.12208v1",
+   "latest_version": "v1",
+   "published": "2023-08-23T15:44:29Z",
+   "updated": "2023-08-23T15:44:29Z",
+   "title": "The Snapshot Problem for the Wave equation",
+   "authors": [
+    "Fulton Gonzalez",
+    "Tomoyuki Kakehi",
+    "Jens Christensen",
+    "Jue Wang"
+   ],
+   "journal_ref": null,
+   "doi": null,
+   "comment": "47 pages",
+   "checks": {
+    "version": true,
+    "title": true,
+    "authors_in_order": true
+   }
+  },
+  "0910.5782": {
+   "id_url": "http://arxiv.org/abs/0910.5782v2",
+   "latest_version": "v2",
+   "published": "2009-10-30T05:14:16Z",
+   "updated": "2010-04-17T02:04:10Z",
+   "title": "Two-point boundary value problems and exact controllability for several kinds of linear and nonlinear wave equations",
+   "authors": [
+    "De-Xing Kong",
+    "Qing-You Sun"
+   ],
+   "journal_ref": null,
+   "doi": null,
+   "comment": "36 pages, 1 figure",
+   "checks": {
+    "version": true,
+    "title": true,
+    "authors_in_order": true
+   }
+  },
+  "gr-qc/9304004": {
+   "id_url": "http://arxiv.org/abs/gr-qc/9304004v1",
+   "latest_version": "v1",
+   "published": "1993-04-04T23:49:15Z",
+   "updated": "1993-04-04T23:49:15Z",
+   "title": "Proof of the Thin Sandwich Conjecture",
+   "authors": [
+    "Robert Bartnik",
+    "Gyula Fodor"
+   ],
+   "journal_ref": "Phys.Rev. D48 (1993) 3596-3599",
+   "doi": "10.1103/PhysRevD.48.3596",
+   "comment": "8 pages",
+   "checks": {
+    "version": true,
+    "title": true,
+    "authors_in_order": true
+   }
+  },
+  "2408.12427": {
+   "id_url": "http://arxiv.org/abs/2408.12427v1",
+   "latest_version": "v1",
+   "published": "2024-08-22T14:21:02Z",
+   "updated": "2024-08-22T14:21:02Z",
+   "title": "BKL bounces outside homogeneity: Gowdy symmetric spacetimes",
+   "authors": [
+    "Warren Li"
+   ],
+   "journal_ref": null,
+   "doi": null,
+   "comment": "43 pages, 2 figures. This paper was written in parallel with our companion article \"BKL bounces outside homogeneity: Einstein-Maxwell-scalar field in surface symmetry\", and shares many structural features including some text overlap. The two papers can be read independently",
+   "checks": {
+    "version": true,
+    "title": true,
+    "authors_in_order": true
+   }
+  }
+ },
+ "arxiv_missing": [],
+ "crossref": {
+  "10.1051/cocv/2020004": {
+   "doi": "10.1051/cocv/2020004",
+   "title": "On the observability inequality of coupled wave equations: the case without boundary",
+   "container": "ESAIM: Control, Optimisation and Calculus of Variations",
+   "volume": "26",
+   "issue": null,
+   "page": "14",
+   "issued_year": 2020,
+   "authors": [
+    "Yan Cui",
+    "Camille Laurent",
+    "Zhiqiang Wang"
+   ],
+   "checks": {
+    "doi": true,
+    "title": true,
+    "container": true,
+    "volume": true,
+    "page": true,
+    "year": true
+   }
+  },
+  "10.1088/1742-6596/290/1/012008": {
+   "doi": "10.1088/1742-6596/290/1/012008",
+   "title": "Two-point boundary value problems and exact controllability for several kinds of linear and nonlinear wave equations",
+   "container": "Journal of Physics: Conference Series",
+   "volume": "290",
+   "issue": null,
+   "page": "012008",
+   "issued_year": 2011,
+   "authors": [
+    "De-Xing Kong",
+    "Qing-You Sun"
+   ],
+   "checks": {
+    "doi": true,
+    "title": true,
+    "container": true,
+    "volume": true,
+    "page": true,
+    "year": true
+   }
+  },
+  "10.1088/0264-9381/27/24/245012": {
+   "doi": "10.1088/0264-9381/27/24/245012",
+   "title": "Second-order hyperbolic Fuchsian systems and applications",
+   "container": "Classical and Quantum Gravity",
+   "volume": "27",
+   "issue": "24",
+   "page": "245012",
+   "issued_year": 2010,
+   "authors": [
+    "Florian Beyer",
+    "Philippe G LeFloch"
+   ],
+   "checks": {
+    "doi": true,
+    "title": true,
+    "container": true,
+    "volume": true,
+    "page": true,
+    "year": true
+   }
+  },
+  "10.1088/0264-9381/21/3/019": {
+   "doi": "10.1088/0264-9381/21/3/019",
+   "title": "Asymptotic expansions close to the singularity in Gowdy spacetimes",
+   "container": "Classical and Quantum Gravity",
+   "volume": "21",
+   "issue": "3",
+   "page": "S305-S322",
+   "issued_year": 2004,
+   "authors": [
+    "Hans Ringström"
+   ],
+   "checks": {
+    "doi": true,
+    "title": true,
+    "container": true,
+    "volume": true,
+    "page": true,
+    "year": true
+   }
+  },
+  "10.14232/ejqtde.2014.1.14": {
+   "doi": "10.14232/ejqtde.2014.1.14",
+   "title": "Observation of vibrating systems at different time instants",
+   "container": "Electronic Journal of Qualitative Theory of Differential Equations",
+   "volume": null,
+   "issue": "14",
+   "page": "1-15",
+   "issued_year": 2014,
+   "authors": [
+    "Ambroise Vest"
+   ],
+   "checks": {
+    "doi": true,
+    "title": true,
+    "container": true,
+    "volume": true,
+    "page": true,
+    "year": true
+   }
+  },
+  "10.14232/ejqtde.2012.1.7": {
+   "doi": "10.14232/ejqtde.2012.1.7",
+   "title": "Observation problems posed for the Klein-Gordon equation",
+   "container": "Electronic Journal of Qualitative Theory of Differential Equations",
+   "volume": null,
+   "issue": "7",
+   "page": "1-13",
+   "issued_year": 2012,
+   "authors": [
+    "András Szijártó",
+    "Jenő Hegedűs"
+   ],
+   "checks": {
+    "doi": true,
+    "title": true,
+    "container": true,
+    "volume": true,
+    "page": true,
+    "year": true
+   }
+  },
+  "10.14232/ejqtde.2013.1.77": {
+   "doi": "10.14232/ejqtde.2013.1.77",
+   "title": "Observability of string vibrations",
+   "container": "Electronic Journal of Qualitative Theory of Differential Equations",
+   "volume": null,
+   "issue": "77",
+   "page": "1-16",
+   "issued_year": 2013,
+   "authors": [
+    "András Szijártó",
+    "Jenő Hegedűs"
+   ],
+   "checks": {
+    "doi": true,
+    "title": true,
+    "container": true,
+    "volume": true,
+    "page": true,
+    "year": true
+   }
+  },
+  "10.1090/S0002-9904-1939-07103-6": {
+   "doi": "10.1090/s0002-9904-1939-07103-6",
+   "title": "The Dirichlet problem for the vibrating string equation",
+   "container": "Bulletin of the American Mathematical Society",
+   "volume": "45",
+   "issue": "12",
+   "page": "851-858",
+   "issued_year": 1939,
+   "authors": [
+    "D. G. Bourgin",
+    "R. Duffin"
+   ],
+   "checks": {
+    "doi": true,
+    "title": true,
+    "container": true,
+    "volume": true,
+    "page": true,
+    "year": true
+   }
+  },
+  "10.1016/j.aim.2024.109629": {
+   "doi": "10.1016/j.aim.2024.109629",
+   "title": "The snapshot problem for the wave equation",
+   "container": "Advances in Mathematics",
+   "volume": "444",
+   "issue": null,
+   "page": "109629",
+   "issued_year": 2024,
+   "authors": [
+    "Jens Christensen",
+    "Fulton Gonzalez",
+    "Tomoyuki Kakehi",
+    "Jue Wang"
+   ],
+   "checks": {
+    "doi": true,
+    "title": true,
+    "container": true,
+    "volume": true,
+    "page": true,
+    "year": true
+   }
+  },
+  "10.1088/0264-9381/23/2/017": {
+   "doi": "10.1088/0264-9381/23/2/017",
+   "title": "Embedding spherical spacelike slices in a Schwarzschild solution",
+   "container": "Classical and Quantum Gravity",
+   "volume": "23",
+   "issue": "2",
+   "page": "539-547",
+   "issued_year": 2005,
+   "authors": [
+    "Niall Ó Murchadha",
+    "Krzysztof Roszkowski"
+   ],
+   "checks": {
+    "doi": true,
+    "title": true,
+    "container": true,
+    "volume": true,
+    "page": true,
+    "year": true
+   }
+  },
+  "10.1103/PhysRevD.48.3596": {
+   "doi": "10.1103/physrevd.48.3596",
+   "title": "On the restricted validity of the thin sandwich conjecture",
+   "container": "Physical Review D",
+   "volume": "48",
+   "issue": "8",
+   "page": "3596-3599",
+   "issued_year": 1993,
+   "authors": [
+    "Robert Bartnik",
+    "Gyula Fodor"
+   ],
+   "checks": {
+    "doi": true,
+    "title": true,
+    "container": true,
+    "volume": true,
+    "page": true,
+    "year": true
+   }
+  },
+  "10.2140/apde.2026.19.1459": {
+   "doi": "10.2140/apde.2026.19.1459",
+   "title": "Scattering towards the singularity for the wave equation and the linearized Einstein-scalar field system in Kasner spacetimes",
+   "container": "Analysis &amp; PDE",
+   "volume": "19",
+   "issue": "8",
+   "page": "1459-1546",
+   "issued_year": 2026,
+   "authors": [
+    "Warren Li"
+   ],
+   "checks": {
+    "doi": true,
+    "title": true,
+    "container": true,
+    "volume": true,
+    "page": true,
+    "year": true
+   }
+  },
+  "10.1088/0264-9381/17/16/313": {
+   "doi": "10.1088/0264-9381/17/16/313",
+   "title": "Fuchsian analysis of singularities in Gowdy spacetimes beyond analyticity",
+   "container": "Classical and Quantum Gravity",
+   "volume": "17",
+   "issue": "16",
+   "page": "3305-3316",
+   "issued_year": 2000,
+   "authors": [
+    "Alan D Rendall"
+   ],
+   "checks": {
+    "doi": true,
+    "title": true,
+    "container": true,
+    "volume": true,
+    "page": true,
+    "year": true
+   }
+  }
+ },
+ "all_checks_pass": true,
+ "failures": []
+}

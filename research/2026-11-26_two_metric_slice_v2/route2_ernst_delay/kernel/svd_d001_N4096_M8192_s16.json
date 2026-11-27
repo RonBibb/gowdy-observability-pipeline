@@ -1,0 +1,30 @@
+{
+ "d": 0.001,
+ "N": 4096,
+ "Mr": 8192,
+ "steps": 16,
+ "classes": "1",
+ "class_1": {
+  "sigma_min_true": 0.004000539605767302,
+  "sigma_max_true": 0.9999973155907522,
+  "sigma_min_free": 0.004000474468134125,
+  "sigma_max_free": 0.9999973320342936,
+  "sigma_min_gfree": 0.004000539619932856,
+  "sigma_max_gfree": 0.9999973319505582,
+  "sigma_min_gtrue": 0.004000539604984585,
+  "sigma_max_gtrue": 0.9999973155907516,
+  "weak_dir_theta_peak": 1.570412831597925,
+  "weak_dir_x_peak_mod_2pi": 6.2816513263917,
+  "weak_dir_mean_abs_kappa": 3141.587532582165,
+  "weak_dir_mean_kappa_d_over_pi": 0.9999983699326447,
+  "weak_dir_peak_fraction": 2.1325971082477246,
+  "corr_flat_opnorm": 2.9441935343610952e-05,
+  "corr_gauge_opnorm": 5.33619221452223e-08,
+  "n_columns": 2048,
+  "min_norm_U": 0.00016494801911208826,
+  "output_tail_max": 1.0400463777030476e-09
+ },
+ "sigma_min_true_over_classes": 0.004000539605767302,
+ "platform": "Linux-7.0.0-42-generic-aarch64-with-glibc2.43",
+ "wall_seconds": 362.43599247932434
+}

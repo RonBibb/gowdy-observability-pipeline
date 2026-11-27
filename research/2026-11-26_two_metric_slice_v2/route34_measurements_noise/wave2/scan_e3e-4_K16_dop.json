@@ -1,0 +1,73 @@
+{
+ "eps": 0.0003,
+ "K": 16,
+ "n": 64,
+ "method": "DOP853",
+ "H": null,
+ "inputs": 66,
+ "delays": 644,
+ "norms": "route 1, s = 0: velocity L2 (frame), orbit H^1, dlambda_theta in L2 unweighted; D adds dlambda_theta(a) and dLambda(c)",
+ "nfev": 9340,
+ "wall_s": 10.135424852371216,
+ "window_0.70_0.90": {
+  "O": {
+   "min_gain_adm": 9.78908517498563e-10,
+   "at_d_over_a": 0.785398163,
+   "min_gain_over_eps": 3.2630283916618767e-06,
+   "minimizer": null
+  },
+  "A": {
+   "min_gain_adm": 5.0698379110450655e-08,
+   "at_d_over_a": 0.785398163,
+   "min_gain_over_eps": 0.00016899459703483553,
+   "minimizer": "Q-2:0.215;Q2:0.215;Q6:0.167"
+  },
+  "D": {
+   "min_gain_adm": 0.0002395180927560544,
+   "at_d_over_a": 0.785398163,
+   "min_gain_over_eps": 0.7983936425201814,
+   "minimizer": null
+  }
+ },
+ "beyond_0.778": {
+  "O": {
+   "min_gain_adm": 9.78908517498563e-10,
+   "at_d_over_a": 0.785398163,
+   "min_gain_over_eps": 3.2630283916618767e-06,
+   "minimizer": null
+  },
+  "A": {
+   "min_gain_adm": 5.0698379110450655e-08,
+   "at_d_over_a": 0.785398163,
+   "min_gain_over_eps": 0.00016899459703483553,
+   "minimizer": "Q-2:0.215;Q2:0.215;Q6:0.167"
+  },
+  "D": {
+   "min_gain_adm": 0.0002395180927560544,
+   "at_d_over_a": 0.785398163,
+   "min_gain_over_eps": 0.7983936425201814,
+   "minimizer": null
+  }
+ },
+ "below_0.778": {
+  "O": {
+   "min_gain_adm": 5.075267249283239e-09,
+   "at_d_over_a": 0.392699082,
+   "min_gain_over_eps": 1.6917557497610797e-05,
+   "minimizer": null
+  },
+  "A": {
+   "min_gain_adm": 0.00010824264598229059,
+   "at_d_over_a": 0.714,
+   "min_gain_over_eps": 0.3608088199409687,
+   "minimizer": "Q-11:0.997;Q11:0.003;P-10:0.000"
+  },
+  "D": {
+   "min_gain_adm": 0.0010420242706998348,
+   "at_d_over_a": 0.714,
+   "min_gain_over_eps": 3.4734142356661164,
+   "minimizer": null
+  }
+ },
+ "max_fourier_tail": 7.977682741054482e-14
+}

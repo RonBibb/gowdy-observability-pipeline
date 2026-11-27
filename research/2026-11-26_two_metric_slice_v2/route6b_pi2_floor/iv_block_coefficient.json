@@ -1,0 +1,102 @@
+{
+ "block_coefficient": [
+  {
+   "K": 8,
+   "enclosure_120bit": [
+    "1.50973683699170588228544408624",
+    "1.50973683699170588228544408624"
+   ],
+   "enclosure_rational_outward_12digit": [
+    "1509736836991/1000000000000",
+    "11794819039/7812500000"
+   ]
+  },
+  {
+   "K": 16,
+   "enclosure_120bit": [
+    "0.848377452607503733035991431752",
+    "0.848377452607503733035991431752"
+   ],
+   "enclosure_rational_outward_12digit": [
+    "848377452607/1000000000000",
+    "13255897697/15625000000"
+   ]
+  },
+  {
+   "K": 32,
+   "enclosure_120bit": [
+    "0.450787314957564258336078341341",
+    "0.450787314957564258336078341341"
+   ],
+   "enclosure_rational_outward_12digit": [
+    "450787314957/1000000000000",
+    "225393657479/500000000000"
+   ]
+  },
+  {
+   "K": 64,
+   "enclosure_120bit": [
+    "0.23246673290265548616624695083",
+    "0.23246673290265548616624695083"
+   ],
+   "enclosure_rational_outward_12digit": [
+    "116233366451/500000000000",
+    "232466732903/1000000000000"
+   ]
+  },
+  {
+   "K": 128,
+   "enclosure_120bit": [
+    "0.118054660315566566434938809203",
+    "0.118054660315566566434938809203"
+   ],
+   "enclosure_rational_outward_12digit": [
+    "23610932063/200000000000",
+    "29513665079/250000000000"
+   ]
+  },
+  {
+   "K": 256,
+   "enclosure_120bit": [
+    "0.0594892264946484245336991407294",
+    "0.0594892264946484245336991407294"
+   ],
+   "enclosure_rational_outward_12digit": [
+    "29744613247/500000000000",
+    "11897845299/200000000000"
+   ]
+  },
+  {
+   "K": 512,
+   "enclosure_120bit": [
+    "0.0298609030454208721563912710644",
+    "0.0298609030454208721563912710644"
+   ],
+   "enclosure_rational_outward_12digit": [
+    "5972180609/200000000000",
+    "14930451523/500000000000"
+   ]
+  },
+  {
+   "K": 1024,
+   "enclosure_120bit": [
+    "0.0149596254818730301501069889014",
+    "0.0149596254818730301501069889014"
+   ],
+   "enclosure_rational_outward_12digit": [
+    "14959625481/1000000000000",
+    "7479812741/500000000000"
+   ]
+  }
+ ],
+ "note": "Route 6B: outward-rounded enclosures (mpmath.iv) of the first-order block coefficient 2a e^{1/5} sin(pi/(K+2)) and\nof the symbol value T(pi/2) = sqrt(b0 - 2 b2 + 2 b4) propagated from the computed band entries.\n\nThe block coefficient is the exact bottom of the first-order effective operator on the idealized block (even Q modes\n0 < |k| <= K, corrections on all odd modes); the enclosure certifies its value. The T(pi/2) interval only propagates the\nstated entry uncertainty through the formula: the entries come from non-validated ODE integration, so it is NOT a\ncertificate of c2.\n\nusage: python -B r6b_iv.py an_K512_pi2.json OUT.json\n",
+ "T_pi2_propagated": {
+  "k": 500,
+  "entry_halfwidth_assumed": 1e-06,
+  "T": [
+   "5.9407991553262089972819743314599085",
+   "5.9407999969637589136246619624015342"
+  ],
+  "label": "numerically observed (entries not validated)"
+ }
+}

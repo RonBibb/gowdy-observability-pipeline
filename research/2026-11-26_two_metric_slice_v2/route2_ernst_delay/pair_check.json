@@ -1,0 +1,35 @@
+{
+ "note": "P differs between the branches at c unless u(c) = 0 (a node of the seed)",
+ "rows": [
+  {
+   "d": 0.001,
+   "sup_abs_P_plus_minus_P_minus": 8.247400953494057e-05,
+   "leading_order_2_g_eps_u": 8.247400955604414e-05
+  },
+  {
+   "d": 0.004,
+   "sup_abs_P_plus_minus_P_minus": 0.0003295741226127498,
+   "leading_order_2_g_eps_u": 0.00032957412396277035
+  },
+  {
+   "d": 0.008,
+   "sup_abs_P_plus_minus_P_minus": 0.00065824311507193,
+   "leading_order_2_g_eps_u": 0.0006582431258280768
+  },
+  {
+   "d": 0.0098837,
+   "sup_abs_P_plus_minus_P_minus": 0.0008126853038273501,
+   "leading_order_2_g_eps_u": 0.0008126853240698542
+  },
+  {
+   "d": 0.0646178464212837,
+   "sup_abs_P_plus_minus_P_minus": 0.005168133426675452,
+   "leading_order_2_g_eps_u": 0.005168138632617634
+  },
+  {
+   "d": 0.18904719148586374,
+   "sup_abs_P_plus_minus_P_minus": 0.013376019910028087,
+   "leading_order_2_g_eps_u": 0.013376110168235204
+  }
+ ]
+}

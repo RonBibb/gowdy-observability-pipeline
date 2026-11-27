@@ -1,0 +1,29 @@
+{
+ "rows": [
+  {
+   "eps": 0.0001,
+   "max_abs_residual": 1.2753116193022727e-10,
+   "max_abs_residual_curvature_sign_flipped": 0.03675567204858947,
+   "scale_max_abs_Ztt": 2.7160918252995083,
+   "relative_residual": 4.695392134474842e-11,
+   "relative_flipped": 0.013532558695631122
+  },
+  {
+   "eps": 0.05,
+   "max_abs_residual": 1.2360508797049086e-10,
+   "max_abs_residual_curvature_sign_flipped": 0.042317226844130876,
+   "scale_max_abs_Ztt": 2.763191407687687,
+   "relative_residual": 4.4732727391450204e-11,
+   "relative_flipped": 0.015314620162178005
+  },
+  {
+   "eps": 0.2,
+   "max_abs_residual": 1.2840252298917942e-10,
+   "max_abs_residual_curvature_sign_flipped": 0.07126081684623874,
+   "scale_max_abs_Ztt": 2.883377894378804,
+   "relative_residual": 4.4531978704387794e-11,
+   "relative_flipped": 0.024714352213479528
+  }
+ ],
+ "wall_seconds": 4.179857969284058
+}
