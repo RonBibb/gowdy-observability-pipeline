@@ -10,7 +10,7 @@ The current mathematical investigation concerns local recovery from two full mar
 
 ## Layout
 
-- `research/`: selected computational source and machine-readable evidence from dated investigations. Original relative paths and file bytes are retained.
+- `research/`: selected computational source and machine-readable evidence from dated investigations. The export manifest records the exact version of each file.
 - `reproduction/inputs/`: selected frozen historical sources and data.
 - `verification/` and `reconstruction-adjudication/`: historical numerical controls and their saved outputs.
 - `EXPORT_MANIFEST.json`: exact exported file identities and byte sizes.
@@ -23,6 +23,10 @@ python3 tools/verify_export.py
 ```
 
 This uses only the Python standard library and does not require the private parent. It verifies all exported bytes and parses Python sources without running the scientific programs. It does not regenerate certificates or establish mathematical correctness.
+
+## Single-harmonic recovery at two fixed amplitudes
+
+From a clean Linux checkout, [replay the single-harmonic certificate](research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/REPLAY_COROLLARY.md). The replay starts with the two stored matrix enclosures, checks their positive lower bounds, and propagates them through band elimination to the stated recovery radii and five-field multipliers. The derivative-variation and tail bounds enter as saved inputs.
 
 ## Scientific execution
 

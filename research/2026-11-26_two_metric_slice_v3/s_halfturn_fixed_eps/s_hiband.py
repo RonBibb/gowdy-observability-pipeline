@@ -30,11 +30,12 @@ import math
 import sys
 import time
 from fractions import Fraction as Fr
+from pathlib import Path
 
 import numpy as np
 
-V2 = "/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2"
-sys.path.insert(0, f"{V2}/referee_route1/two_ended")
+V2 = Path(__file__).resolve().parents[2] / "2026-11-26_two_metric_slice_v2"
+sys.path.insert(0, str(V2 / "referee_route1" / "two_ended"))
 import ref_homog_cell as RC  # noqa: E402
 from mpmath import iv, mpf  # noqa: E402
 

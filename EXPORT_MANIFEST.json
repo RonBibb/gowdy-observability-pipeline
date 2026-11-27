@@ -1,5 +1,5 @@
 {
-  "description": "Byte-preserving selected source and saved evidence export; not a new scientific certification",
+  "description": "Selected scientific source and evidence. Includes the fixed-amplitude replay from the archived matrix enclosures and analytic bounds.",
   "files": [
     {
       "path": "reconstruction-adjudication/E1_RA1_RESULT.json",
@@ -1780,6 +1780,11 @@
       "path": "research/2026-11-25_two_metric_slice_investigation/verification/raw/crossref_10_14232_ejqtde_2012_1_7.json",
       "sha256": "cc6651515955db61d3077a211c37e3559640b4a73c88ef9a99ce1a5c1b19268f",
       "bytes": 1943
+    },
+    {
+      "path": "research/2026-11-26_two_metric_slice_v2/referee_route1/two_ended/ref_homog_cell.py",
+      "sha256": "664e67b35b47c49ee54383e53534a71c7ae93402b7867fb82be41601356818eb",
+      "bytes": 11398
     },
     {
       "path": "research/2026-11-26_two_metric_slice_v2/route1_common_background/ernst_constants.json",
@@ -5672,6 +5677,11 @@
       "bytes": 204548
     },
     {
+      "path": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/REPLAY_COROLLARY.md",
+      "sha256": "4eff0f34cc75082afbd3f69be1aef0889a18cc2c45457082abc8d9d8191935f4",
+      "bytes": 2784
+    },
+    {
       "path": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/evidence/band_delta_e1e-4.json",
       "sha256": "c3f95c3b2ecea38ef5b16f3075be2f91334a961b80b5c91e1634df4b60aa702d",
       "bytes": 3964
@@ -5982,6 +5992,11 @@
       "bytes": 2916
     },
     {
+      "path": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/evidence/replay_corollary/summary.json",
+      "sha256": "0f7fde8f3837c8d66415595666e42354134ab17723895482a28cb37c4b006d49",
+      "bytes": 8136
+    },
+    {
       "path": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/evidence/ri1_K12_e3e-4.json",
       "sha256": "13a42c99e69764058b7d5cc0f12656d3ef349ece29c4fbdde042080ba45c6646",
       "bytes": 1140
@@ -6237,6 +6252,11 @@
       "bytes": 568
     },
     {
+      "path": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/replay_corollary.py",
+      "sha256": "e40c2e1c5e2b9067d1b1e75bf9aa121308f6a59372424facd2ee8ef31efe9ef2",
+      "bytes": 13509
+    },
+    {
       "path": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/run_modes.sh",
       "sha256": "396b520d2c9026dce77dd1329114675b48c55f3886fdf7120beeb25e6aef2577",
       "bytes": 700
@@ -6333,13 +6353,13 @@
     },
     {
       "path": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_eigcert3.py",
-      "sha256": "ba6ac08289b928ff56615047a9b63034f758028a473483d8eb1bd2cf7c8e0604",
-      "bytes": 6036
+      "sha256": "96f87ca029c25b90eb4e1d5e7d4328fb96ed903c058f0a4f897529be6159a4f1",
+      "bytes": 13256
     },
     {
       "path": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_elim3.py",
-      "sha256": "06d37f15e2c5dc5d64b6b98a27ea69c3a65f88799dd0ad3ef75097e30a0a5223",
-      "bytes": 5211
+      "sha256": "e1077adbdcae8a4bc7b95613a67ee3fd2ad66840d2903e2e433c9a3a45277f9e",
+      "bytes": 5171
     },
     {
       "path": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_gap.py",
@@ -6348,8 +6368,8 @@
     },
     {
       "path": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_hiband.py",
-      "sha256": "e9c660e2403b49f77f1a599a17e5f283762fa1b5c6976bba108d62ccdaed6972",
-      "bytes": 30970
+      "sha256": "816f8cca036a17f33585a7aff820ec7ed9b88ace16c70dbcfd4ce257094968a5",
+      "bytes": 30993
     },
     {
       "path": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_hiband1.py",

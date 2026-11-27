@@ -16,9 +16,10 @@ usage: python -B s_elim3.py OUT.json RI3.json SA3.json SAH.json [sin_phi]
 """
 import json
 import sys
+from pathlib import Path
 
-V3S = "/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps"
-sys.path.insert(0, V3S)
+V3S = Path(__file__).resolve().parent
+sys.path.insert(0, str(V3S))
 import s_hiband as HB  # noqa: E402
 from mpmath import iv  # noqa: E402
 

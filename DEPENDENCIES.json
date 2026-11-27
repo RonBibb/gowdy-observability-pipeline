@@ -1082,11 +1082,6 @@
       "reference": "V2=/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2"
     },
     {
-      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_hiband.py",
-      "line": 36,
-      "reference": "V2 = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2\""
-    },
-    {
       "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_packets.py",
       "line": 30,
       "reference": "V3 = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3\""
@@ -1144,11 +1139,6 @@
     {
       "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_ub3.py",
       "line": 15,
-      "reference": "V3S = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps\""
-    },
-    {
-      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_elim3.py",
-      "line": 20,
       "reference": "V3S = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps\""
     },
     {
@@ -1305,11 +1295,6 @@
       "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_weff.py",
       "line": 24,
       "reference": "V3 = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3\""
-    },
-    {
-      "source": "research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps/s_eigcert3.py",
-      "line": 18,
-      "reference": "V3S = \"/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/s_halfturn_fixed_eps\""
     },
     {
       "source": "research/2026-11-26_two_metric_slice_v3/h2c_composition/h2c_lib.py",
