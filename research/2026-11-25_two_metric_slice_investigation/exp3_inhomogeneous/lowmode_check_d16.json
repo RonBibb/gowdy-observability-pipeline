@@ -1,0 +1,64 @@
+{
+ "platform": "Linux-7.0.0-42-generic-aarch64-with-glibc2.43",
+ "tag": "plus_d16_rtol12",
+ "channel_set": "two_full_metrics",
+ "rows": [
+  {
+   "N": 16,
+   "smallest_low_mode_sigma": 0.12072506148183851,
+   "class": 0,
+   "low_mass": 1.0000000000000009,
+   "dominant_mode": 16
+  },
+  {
+   "N": 32,
+   "smallest_low_mode_sigma": 0.12050878690571482,
+   "class": 0,
+   "low_mass": 0.99988406356658,
+   "dominant_mode": 16
+  },
+  {
+   "N": 64,
+   "smallest_low_mode_sigma": 0.1205087869057138,
+   "class": 0,
+   "low_mass": 0.9998840635665743,
+   "dominant_mode": 16
+  },
+  {
+   "N": 128,
+   "smallest_low_mode_sigma": 0.12050878690571175,
+   "class": 0,
+   "low_mass": 0.9998840635665737,
+   "dominant_mode": 16
+  },
+  {
+   "N": 256,
+   "smallest_low_mode_sigma": 0.12050878690571408,
+   "class": 0,
+   "low_mass": 0.999884063566574,
+   "dominant_mode": 16
+  },
+  {
+   "N": 512,
+   "smallest_low_mode_sigma": 0.1205087869057131,
+   "class": 0,
+   "low_mass": 0.9998840635665749,
+   "dominant_mode": 16
+  },
+  {
+   "N": 1024,
+   "smallest_low_mode_sigma": 0.12050878690571838,
+   "class": 0,
+   "low_mass": 0.9998840635665789,
+   "dominant_mode": 16
+  },
+  {
+   "N": 2048,
+   "smallest_low_mode_sigma": 0.12050878690570324,
+   "class": 0,
+   "low_mass": 0.9998840635665803,
+   "dominant_mode": 16
+  }
+ ],
+ "wall_seconds": 240.74623012542725
+}

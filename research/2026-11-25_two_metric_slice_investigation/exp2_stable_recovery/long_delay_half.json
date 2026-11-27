@@ -1,0 +1,72 @@
+{
+  "platform": "Linux-7.0.0-42-generic-aarch64-with-glibc2.43",
+  "a": "4.0",
+  "k0": 4,
+  "R_a": "0.32",
+  "delay_half_pi": "0.38277593258216949292",
+  "W": "1.5707963267948966192",
+  "terminal_R": "0.00925398133581879",
+  "probes": [
+    {
+      "k": 119,
+      "|cos(kd)|": "0.0027574963",
+      "orbit_plus_terminal_metric_gain": "0.002697118334",
+      "ratio_to_|cos(kd)|": "0.97810407",
+      "weak_vector_abs_(e_R,e_Phi)": [
+        "0.092510464",
+        "0.99571171"
+      ],
+      "both_full_metrics_gain": "0.07407992131",
+      "orbit_only_gain": "0.0026127953"
+    },
+    {
+      "k": 160,
+      "|cos(kd)|": "0.016906726",
+      "orbit_plus_terminal_metric_gain": "0.01650964566",
+      "ratio_to_|cos(kd)|": "0.97651345",
+      "weak_vector_abs_(e_R,e_Phi)": [
+        "0.49521878",
+        "0.8687683"
+      ],
+      "both_full_metrics_gain": "0.07591275422",
+      "orbit_only_gain": "0.01644460937"
+    },
+    {
+      "k": 316,
+      "|cos(kd)|": "0.0058774989",
+      "orbit_plus_terminal_metric_gain": "0.005926518143",
+      "ratio_to_|cos(kd)|": "1.0083402",
+      "weak_vector_abs_(e_R,e_Phi)": [
+        "0.19370448",
+        "0.98105992"
+      ],
+      "both_full_metrics_gain": "0.07426485606",
+      "orbit_only_gain": "0.005822608785"
+    },
+    {
+      "k": 554,
+      "|cos(kd)|": "0.0003625332",
+      "orbit_plus_terminal_metric_gain": "0.0003729821716",
+      "ratio_to_|cos(kd)|": "1.0288221",
+      "weak_vector_abs_(e_R,e_Phi)": [
+        "0.012168266",
+        "0.99992596"
+      ],
+      "both_full_metrics_gain": "0.07403375221",
+      "orbit_only_gain": "0.0003712411878"
+    },
+    {
+      "k": 1662,
+      "|cos(kd)|": "0.0010875994",
+      "orbit_plus_terminal_metric_gain": "0.00109125732",
+      "ratio_to_|cos(kd)|": "1.0033633",
+      "weak_vector_abs_(e_R,e_Phi)": [
+        "0.036538085",
+        "0.99933226"
+      ],
+      "both_full_metrics_gain": "0.07404085859",
+      "orbit_only_gain": "0.001088828181"
+    }
+  ],
+  "seconds": 21.0
+}

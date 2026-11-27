@@ -1,0 +1,30 @@
+{
+ "orbit_only_stagnation": {
+  "status": "stagnated",
+  "residual": 0.002311995541888412,
+  "distance_to_truth": 6.637678688406476,
+  "velocity_norm_P_component": 4.717926037838262,
+  "velocity_norm_Q_component": 4.669041900862883,
+  "channel_misfits": {
+   "orbit_P": 0.0016312657821470442,
+   "orbit_eP_Q": 0.0016383819254703967,
+   "lambda_c_mean_zero": 0.09124973156416583,
+   "lambda_c_mean": 13.317218731906081,
+   "lambda_a": 0.020146610013516173,
+   "data_norms": {
+    "orbit_P": 0.7817025490348667,
+    "lambda_c": 0.11244518436100483
+   }
+  }
+ },
+ "restart_M1_from_stagnation_point": {
+  "status": "converged",
+  "final_residual": 3.452530658955384e-14,
+  "final_distance_to_truth": 4.668017819577394e-12
+ },
+ "restart_M2_from_stagnation_point": {
+  "status": "converged",
+  "final_residual": 7.503234029976452e-15,
+  "final_distance_to_truth": 5.431642288264391e-13
+ }
+}

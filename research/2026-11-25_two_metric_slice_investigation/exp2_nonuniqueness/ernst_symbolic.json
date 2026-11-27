@@ -1,0 +1,125 @@
+{
+  "ernst_dQ_closed": "0",
+  "ernst_wave_P_residual": "0",
+  "ernst_wave_Q_residual": "0",
+  "ernst_hamiltonian_constraint_residual": "0",
+  "ernst_momentum_constraint_residual": "0",
+  "geodesic_seed": {
+    "plus": {
+      "geodesic_P_eq": "0",
+      "geodesic_Q_eq": "0",
+      "speed_squared_minus_sigma^2": "0",
+      "current_e^{2P}Q_w_minus_q e^{P0}": "0",
+      "value_at_0": [
+        "P0",
+        "Q0"
+      ],
+      "frame_velocity_at_0_(dP, e^{P0} dQ)": [
+        "g",
+        "q"
+      ]
+    },
+    "minus": {
+      "geodesic_P_eq": "0",
+      "geodesic_Q_eq": "0",
+      "speed_squared_minus_sigma^2": "0",
+      "current_e^{2P}Q_w_minus_q e^{P0}": "0",
+      "value_at_0": [
+        "P0",
+        "Q0"
+      ],
+      "frame_velocity_at_0_(dP, e^{P0} dQ)": [
+        "-g",
+        "q"
+      ]
+    }
+  },
+  "branch_flip_identity_P(-w;g)-P(w;-g)": "0",
+  "phase_EPD_residual": "0",
+  "phase_theta_mean": "0",
+  "phase_t_mean": "0",
+  "momentum_flux_integral_of_w_t w_theta": "0",
+  "bessel_profile_ODE_residual": "0",
+  "bessel_profile_at_a": "0",
+  "Q~_t_minus_C t w_theta": "0",
+  "Q~_theta_minus_C t w_t": "0",
+  "Q~_theta_mean": "0",
+  "node_slice_P~_difference": "0",
+  "node_slice_lam~_difference": "0",
+  "node_slice_Q~_t_both": [
+    "0",
+    "0"
+  ],
+  "node_slice_P~_t_difference_plus_minus": "-2*g*wt0(theta)",
+  "initial_P~_t_gap_formula": "-2*g*(A13*sin(phi + 13*theta) + A6*sin(6*theta))/a",
+  "H_plus_minus_H_minus": "g*t**(1/4)*wt0(theta)*exp(Lambda/4)",
+  "H_plus_minus_H_minus_over_(g w_t/N)": "1",
+  "H_formula_plus": "(t*(2*g*wt0(theta) - lam_seed_t(theta)) + 4)*exp(Lambda/4)/(4*t**(3/4))",
+  "H_difference_with_historical_sign": "-g*t**(1/4)*wt0(theta)*exp(Lambda/4)",
+  "symmetry_candidates": [
+    {
+      "eps": 1,
+      "epsp": 1,
+      "solutions_c_mod_2pi": [
+        "0"
+      ],
+      "condition_on_phi": "none (independent of phi)"
+    },
+    {
+      "eps": 1,
+      "epsp": -1,
+      "solutions_c_mod_2pi": [],
+      "condition_on_phi": "none (independent of phi)"
+    },
+    {
+      "eps": -1,
+      "epsp": 1,
+      "phi_values_mod_pi_admitting_a_solution": [
+        "0",
+        "2*pi/3",
+        "5*pi/6",
+        "pi/2",
+        "pi/3",
+        "pi/6"
+      ],
+      "phi=pi*sqrt(2)_admits": false
+    },
+    {
+      "eps": -1,
+      "epsp": -1,
+      "phi_values_mod_pi_admitting_a_solution": [
+        "11*pi/12",
+        "3*pi/4",
+        "5*pi/12",
+        "7*pi/12",
+        "pi/12",
+        "pi/4"
+      ],
+      "phi=pi*sqrt(2)_admits": false
+    }
+  ],
+  "distance_phi_to_(pi/12)Z_mod_pi": "0.00770665442717417",
+  "distance_phi_to_(pi/6)Z_mod_pi": "0.254092733371975",
+  "reflection_cases": {
+    "phi=pi/6 (epsp=+1)": {
+      "c": "5*pi/3",
+      "F(-theta+c) - epsp F(theta)": "0",
+      "w_t(a,-theta+c) + w_t(a,theta)": "0",
+      "w_t(a,-theta+c) - w_t(a,theta)": "(-A13*(sqrt(3)*(4096*sin(theta)**12 - 13312*sin(theta)**10 + 16640*sin(theta)**8 - 9984*sin(theta)**6 + 2912*sin(theta)**4 - 364*sin(theta)**2 + 13)*sin(theta) + 4096*cos(theta)**13 - 13312*cos(theta)**11 + 16640*cos(theta)**9 - 9984*cos(theta)**7 + 2912*cos(theta)**5 - 364*cos(theta)**3 + 13*cos(theta)) - 4*A6*(16*sin(theta)**4 - 16*sin(theta)**2 + 3)*sin(theta)*cos(theta))/a"
+    },
+    "phi=pi/12 (epsp=-1)": {
+      "c": "5*pi/6",
+      "F(-theta+c) - epsp F(theta)": "0",
+      "w_t(a,-theta+c) + w_t(a,theta)": "(A13*((sqrt(2) + sqrt(6))*(4096*sin(theta)**12 - 13312*sin(theta)**10 + 16640*sin(theta)**8 - 9984*sin(theta)**6 + 2912*sin(theta)**4 - 364*sin(theta)**2 + 13)*sin(theta) + (-sqrt(2) + sqrt(6))*(4096*cos(theta)**12 - 13312*cos(theta)**10 + 16640*cos(theta)**8 - 9984*cos(theta)**6 + 2912*cos(theta)**4 - 364*cos(theta)**2 + 13)*cos(theta)) + 8*A6*(16*sin(theta)**4 - 16*sin(theta)**2 + 3)*sin(theta)*cos(theta))/(2*a)",
+      "w_t(a,-theta+c) - w_t(a,theta)": "0"
+    }
+  },
+  "circular_loop_U+(pi/k-theta)_direction_minus_U-(theta)": [
+    "0",
+    "0"
+  ],
+  "circular_loop_metric_potential": "theta-independent and branch-independent (orthogonal radial/angular derivatives)",
+  "phi0_w(-theta)+w(theta)": "0",
+  "phi0_Q~(-theta)-Q~(theta)": "0",
+  "phi0_seed_lam_theta_is_odd_(sum)": "0"
+}

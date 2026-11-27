@@ -1,0 +1,322 @@
+{
+  "platform": "Linux-7.0.0-42-generic-aarch64-with-glibc2.43",
+  "parameters": {
+    "a": "1.6",
+    "d": "0.02",
+    "k": 1575,
+    "k0": 4,
+    "R_a": "0.32",
+    "R_t_a": 0
+  },
+  "paper": {
+    "orbit_gain": 4.2286728012104764e-05,
+    "full_metric_gain": 0.11794940112447247
+  },
+  "linearization_vs_sympy_max_abs": 1.7763568394002505e-15,
+  "mpmath_frame": [
+    {
+      "dps": 40,
+      "macro_steps": 16,
+      "gbs_depth": 10,
+      "seconds": 0.34,
+      "gbs_max_last_column_change": "1.5074e-14",
+      "orbit_singular_values": [
+        "0.1669631949501031994552792",
+        "0.00004228672504343921016804704"
+      ],
+      "full_singular_values": [
+        "2.597289436468405462148649",
+        "0.1179494011266273843768224"
+      ],
+      "orbit_weak_vector_abs_components_(e_R,e_Phi)": [
+        "0.707084164379",
+        "0.707129397271"
+      ],
+      "orbit_weak_vector_relative_phase_over_pi": "0.5",
+      "full_weak_vector_abs_components_(e_R,e_Phi)": [
+        "0.999997979069",
+        "0.00201043703239"
+      ],
+      "metric_row": [
+        "(0.0 - 0.000155753445169213j)",
+        "(-2.59459972702944 + 0.0j)"
+      ],
+      "metric_row_on_orbit_weak_vector_abs": "1.83482787192901",
+      "terminal_R": "0.31890987493950064351",
+      "terminal_R_t": "-0.10871832194557282305",
+      "accumulated_connection_W": "0.084121607896809724494",
+      "principal_orbit_singular_values": [
+        "0.16740319865363",
+        "4.81438044274747e-5"
+      ],
+      "principal_full_singular_values": [
+        "2.59734643755458",
+        "0.118253865709133"
+      ],
+      "principal_metric_row": [
+        "(0.0 - 0.000113284049028142j)",
+        "-2.59464229661085"
+      ],
+      "exact_minus_principal_frobenius": "0.0004441965789",
+      "orbit_min_rel_diff_vs_dps40_64x14": "1.006e-9",
+      "full_min_rel_diff_vs_dps40_64x14": "7.2081e-14"
+    },
+    {
+      "dps": 40,
+      "macro_steps": 32,
+      "gbs_depth": 12,
+      "seconds": 0.95,
+      "gbs_max_last_column_change": "8.9101e-26",
+      "orbit_singular_values": [
+        "0.1669631949500931371221075",
+        "0.00004228672508597779883945528"
+      ],
+      "full_singular_values": [
+        "2.597289436468985825668733",
+        "0.1179494011266188824567938"
+      ],
+      "orbit_weak_vector_abs_components_(e_R,e_Phi)": [
+        "0.707084164379",
+        "0.707129397271"
+      ],
+      "orbit_weak_vector_relative_phase_over_pi": "0.5",
+      "full_weak_vector_abs_components_(e_R,e_Phi)": [
+        "0.999997979069",
+        "0.0020104370324"
+      ],
+      "metric_row": [
+        "(0.0 - 0.000155753445136957j)",
+        "(-2.59459972703002 + 0.0j)"
+      ],
+      "metric_row_on_orbit_weak_vector_abs": "1.83482787192939",
+      "terminal_R": "0.31890987493950064351",
+      "terminal_R_t": "-0.10871832194557282305",
+      "accumulated_connection_W": "0.084121607896809724494",
+      "principal_orbit_singular_values": [
+        "0.16740319865363",
+        "4.81438044274747e-5"
+      ],
+      "principal_full_singular_values": [
+        "2.59734643755458",
+        "0.118253865709133"
+      ],
+      "principal_metric_row": [
+        "(0.0 - 0.000113284049028142j)",
+        "-2.59464229661085"
+      ],
+      "exact_minus_principal_frobenius": "0.0004441965788",
+      "orbit_min_rel_diff_vs_dps40_64x14": "9.2189e-21",
+      "full_min_rel_diff_vs_dps40_64x14": "3.1211e-24"
+    },
+    {
+      "dps": 40,
+      "macro_steps": 64,
+      "gbs_depth": 14,
+      "seconds": 2.57,
+      "gbs_max_last_column_change": "2.0893e-39",
+      "orbit_singular_values": [
+        "0.1669631949500931371221081",
+        "0.00004228672508597779883906545"
+      ],
+      "full_singular_values": [
+        "2.597289436468985825668734",
+        "0.1179494011266188824567941"
+      ],
+      "orbit_weak_vector_abs_components_(e_R,e_Phi)": [
+        "0.707084164379",
+        "0.707129397271"
+      ],
+      "orbit_weak_vector_relative_phase_over_pi": "0.5",
+      "full_weak_vector_abs_components_(e_R,e_Phi)": [
+        "0.999997979069",
+        "0.0020104370324"
+      ],
+      "metric_row": [
+        "(0.0 - 0.000155753445136957j)",
+        "(-2.59459972703002 + 0.0j)"
+      ],
+      "metric_row_on_orbit_weak_vector_abs": "1.83482787192939",
+      "terminal_R": "0.31890987493950064351",
+      "terminal_R_t": "-0.10871832194557282305",
+      "accumulated_connection_W": "0.084121607896809724494",
+      "principal_orbit_singular_values": [
+        "0.16740319865363",
+        "4.81438044274747e-5"
+      ],
+      "principal_full_singular_values": [
+        "2.59734643755458",
+        "0.118253865709133"
+      ],
+      "principal_metric_row": [
+        "(0.0 - 0.000113284049028142j)",
+        "-2.59464229661085"
+      ],
+      "exact_minus_principal_frobenius": "0.0004441965788",
+      "orbit_min_rel_diff_vs_dps40_64x14": "0.0",
+      "full_min_rel_diff_vs_dps40_64x14": "0.0"
+    },
+    {
+      "dps": 25,
+      "macro_steps": 32,
+      "gbs_depth": 12,
+      "seconds": 0.95,
+      "gbs_max_last_column_change": "3.6835e-25",
+      "orbit_singular_values": [
+        "0.1669631949500931371222557",
+        "0.00004228672508597779868151808"
+      ],
+      "full_singular_values": [
+        "2.597289436468985825669005",
+        "0.117949401126618882456921"
+      ],
+      "orbit_weak_vector_abs_components_(e_R,e_Phi)": [
+        "0.707084164379",
+        "0.707129397271"
+      ],
+      "orbit_weak_vector_relative_phase_over_pi": "0.5",
+      "full_weak_vector_abs_components_(e_R,e_Phi)": [
+        "0.999997979069",
+        "0.0020104370324"
+      ],
+      "metric_row": [
+        "(0.0 - 0.000155753445136957j)",
+        "(-2.59459972703002 + 0.0j)"
+      ],
+      "metric_row_on_orbit_weak_vector_abs": "1.83482787192939",
+      "terminal_R": "0.31890987493950064351",
+      "terminal_R_t": "-0.10871832194557282305",
+      "accumulated_connection_W": "0.084121607896809724494",
+      "principal_orbit_singular_values": [
+        "0.16740319865363",
+        "4.81438044274747e-5"
+      ],
+      "principal_full_singular_values": [
+        "2.59734643755458",
+        "0.118253865709133"
+      ],
+      "principal_metric_row": [
+        "(0.0 - 0.000113284049028142j)",
+        "-2.59464229661085"
+      ],
+      "exact_minus_principal_frobenius": "0.0004441965788",
+      "orbit_min_rel_diff_vs_dps40_64x14": "3.7257e-18",
+      "full_min_rel_diff_vs_dps40_64x14": "1.0756e-21"
+    },
+    {
+      "dps": 60,
+      "macro_steps": 32,
+      "gbs_depth": 16,
+      "seconds": 1.73,
+      "gbs_max_last_column_change": "1.4067e-37",
+      "orbit_singular_values": [
+        "0.1669631949500931371221081",
+        "0.00004228672508597779883906545"
+      ],
+      "full_singular_values": [
+        "2.597289436468985825668734",
+        "0.1179494011266188824567941"
+      ],
+      "orbit_weak_vector_abs_components_(e_R,e_Phi)": [
+        "0.707084164379",
+        "0.707129397271"
+      ],
+      "orbit_weak_vector_relative_phase_over_pi": "0.5",
+      "full_weak_vector_abs_components_(e_R,e_Phi)": [
+        "0.999997979069",
+        "0.0020104370324"
+      ],
+      "metric_row": [
+        "(0.0 - 0.000155753445136957j)",
+        "(-2.59459972703002 + 0.0j)"
+      ],
+      "metric_row_on_orbit_weak_vector_abs": "1.83482787192939",
+      "terminal_R": "0.31890987493950064351",
+      "terminal_R_t": "-0.10871832194557282305",
+      "accumulated_connection_W": "0.084121607896809724494",
+      "principal_orbit_singular_values": [
+        "0.16740319865363",
+        "4.81438044274747e-5"
+      ],
+      "principal_full_singular_values": [
+        "2.59734643755458",
+        "0.118253865709133"
+      ],
+      "principal_metric_row": [
+        "(0.0 - 0.000113284049028142j)",
+        "-2.59464229661085"
+      ],
+      "exact_minus_principal_frobenius": "0.0004441965788",
+      "orbit_min_rel_diff_vs_dps40_64x14": "2.127e-32",
+      "full_min_rel_diff_vs_dps40_64x14": "3.9092e-36"
+    }
+  ],
+  "float64_coordinate_spectral": [
+    {
+      "N": 4096,
+      "rtol": 1e-10,
+      "seconds": 1.5,
+      "orbit_singular_values": [
+        0.16696319458337777,
+        4.228707429299902e-05
+      ],
+      "full_singular_values": [
+        2.597289436423236,
+        0.11794940086818181
+      ],
+      "metric_row": [
+        "(7.75144194895022e-17-0.00015575344578092854j)",
+        "(-2.5945997269960692-2.0570775579296792e-16j)"
+      ],
+      "mode_leakage_relative": 1.6934480898361717e-09,
+      "rhs_evaluations": 1169,
+      "orbit_min_rel_diff_vs_mp": 8.25807674898826e-06,
+      "full_min_rel_diff_vs_mp": 2.191084150896064e-09
+    },
+    {
+      "N": 4096,
+      "rtol": 1e-12,
+      "seconds": 2.7,
+      "orbit_singular_values": [
+        0.1669631949468197,
+        4.228672823178675e-05
+      ],
+      "full_singular_values": [
+        2.5972894364690253,
+        0.11794940112431096
+      ],
+      "metric_row": [
+        "(9.639683883751566e-18-0.00015575344512979238j)",
+        "(-2.5945997270301673+1.7724211860776504e-16j)"
+      ],
+      "mode_leakage_relative": 3.6523060741533404e-11,
+      "rhs_evaluations": 2057,
+      "orbit_min_rel_diff_vs_mp": 7.439235232013195e-08,
+      "full_min_rel_diff_vs_mp": 1.956701537912358e-11
+    },
+    {
+      "N": 8192,
+      "rtol": 1e-12,
+      "seconds": 5.3,
+      "orbit_singular_values": [
+        0.16696319494681686,
+        4.2286728231556486e-05
+      ],
+      "full_singular_values": [
+        2.5972894364690218,
+        0.11794940112430956
+      ],
+      "metric_row": [
+        "(-2.411758811446056e-16-0.00015575344513039395j)",
+        "(-2.5945997270301637+2.1494956551905147e-16j)"
+      ],
+      "mode_leakage_relative": 8.546601629974548e-11,
+      "rhs_evaluations": 2057,
+      "orbit_min_rel_diff_vs_mp": 7.43869070128357e-08,
+      "full_min_rel_diff_vs_mp": 1.957889892033024e-11
+    }
+  ],
+  "paper_rel_diff_vs_mp": {
+    "orbit": 6.91972943996382e-08,
+    "full": 1.8197701987409417e-11
+  }
+}

@@ -1,0 +1,44 @@
+{
+ "delay": 0.18904719148586374,
+ "platform": "Linux-7.0.0-42-generic-aarch64-with-glibc2.43",
+ "mode": "eps",
+ "rows": [
+  {
+   "eps": 0.015,
+   "gramian_both_J1": 1.052934188477765e-05,
+   "principal_inf_two_full_metrics": 0.002064031544452262,
+   "principal_inf_terminal_metric": 0.0013731390542441526
+  },
+  {
+   "eps": 0.03,
+   "gramian_both_J1": 4.211624790150715e-05,
+   "principal_inf_two_full_metrics": 0.004128062938713516,
+   "principal_inf_terminal_metric": 0.002746295587945082
+  },
+  {
+   "eps": 0.06,
+   "gramian_both_J1": 0.00016845606181942188,
+   "principal_inf_two_full_metrics": 0.008256124656476536,
+   "principal_inf_terminal_metric": 0.005492730969983505
+  },
+  {
+   "eps": 0.12,
+   "gramian_both_J1": 0.0006737532449139405,
+   "principal_inf_two_full_metrics": 0.016512238917231744,
+   "principal_inf_terminal_metric": 0.010986578957260186
+  },
+  {
+   "eps": 0.24,
+   "gramian_both_J1": 0.0026944519003992084,
+   "principal_inf_two_full_metrics": 0.03302437376950621,
+   "principal_inf_terminal_metric": 0.021982050631112672
+  },
+  {
+   "eps": 0.48,
+   "gramian_both_J1": 0.010773428871514383,
+   "principal_inf_two_full_metrics": 0.06604716143557543,
+   "principal_inf_terminal_metric": 0.04403377337337458
+  }
+ ],
+ "wall_seconds": 101.55190062522888
+}

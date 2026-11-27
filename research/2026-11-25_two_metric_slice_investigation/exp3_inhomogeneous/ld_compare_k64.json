@@ -1,0 +1,241 @@
+{
+ "platform": "Linux-7.0.0-42-generic-aarch64-with-glibc2.43",
+ "f64_tag": "plus_d16_rtol12",
+ "classes": [
+  {
+   "class": 0,
+   "kmax": 64,
+   "M": [
+    24,
+    48
+   ],
+   "L": [
+    10,
+    10
+   ],
+   "grid": 96,
+   "max_extrapolation_increment": [
+    1.7921029331565876e-25,
+    3.4271927716777515e-31
+   ],
+   "max_entry_difference_two_macro_steps_binary128": {
+    "OP": 8.588415366062777e-26,
+    "OQ": 6.599377353333613e-26,
+    "Rc": 4.801352528413564e-26,
+    "Ra": 0.0,
+    "Lam": 3.6833410186405886e-32
+   },
+   "max_entry_difference_binary128_vs_float64_dop853": {
+    "OP": 4.301337132105332e-12,
+    "OQ": 4.087785879283772e-12,
+    "Rc": 2.4040769775422413e-12,
+    "Ra": 3.6313238569812547e-17,
+    "Lam": 1.2854952971977903e-16
+   },
+   "singular_values": {
+    "two_full_metrics": {
+     "float64_dop853_lapack_smallest3": [
+      0.12050878690571347,
+      0.12050878690750773,
+      0.1341197051250207
+     ],
+     "binary128_gbs_mpmath_smallest3": [
+      "0.1205087869057145539608924",
+      "0.1205087869075085914375321",
+      "0.1341197051250217889476456"
+     ],
+     "binary128_two_macro_steps_sigma_min_difference": "2.5182e-32",
+     "relative_difference_sigma_min_f64_vs_binary128": 9.001640275312286e-15,
+     "sigma_max_binary128": "1.1502448079608532983"
+    },
+    "terminal_metric_initial_orbit": {
+     "float64_dop853_lapack_smallest3": [
+      0.11890129800265131,
+      0.11890129800278998,
+      0.1341196719383855
+     ],
+     "binary128_gbs_mpmath_smallest3": [
+      "0.118901298002652295269467",
+      "0.1189012980027910375426488",
+      "0.1341196719383866717604339"
+     ],
+     "binary128_two_macro_steps_sigma_min_difference": "2.8841e-33",
+     "relative_difference_sigma_min_f64_vs_binary128": 8.267833152317114e-15,
+     "sigma_max_binary128": "1.1502448051563170685"
+    },
+    "orbit_only": {
+     "float64_dop853_lapack_smallest3": [
+      0.11626575444962596,
+      0.11626575444962649,
+      0.11840075373042566
+     ],
+     "binary128_gbs_mpmath_smallest3": [
+      "0.1162657544496270915702033",
+      "0.1162657544496271041271526",
+      "0.1184007537304264976847661"
+     ],
+     "binary128_two_macro_steps_sigma_min_difference": "9.3733e-33",
+     "relative_difference_sigma_min_f64_vs_binary128": 9.729192224986415e-15,
+     "sigma_max_binary128": "1.0079523426304222164"
+    }
+   }
+  },
+  {
+   "class": 1,
+   "kmax": 64,
+   "M": [
+    24,
+    48
+   ],
+   "L": [
+    10,
+    10
+   ],
+   "grid": 96,
+   "max_extrapolation_increment": [
+    1.3197209494554244e-25,
+    2.531596497398097e-31
+   ],
+   "max_entry_difference_two_macro_steps_binary128": {
+    "OP": 4.86874204976284e-26,
+    "OQ": 3.251598090399661e-26,
+    "Rc": 2.7221497894071535e-26,
+    "Ra": 0.0,
+    "Lam": 0.0
+   },
+   "max_entry_difference_binary128_vs_float64_dop853": {
+    "OP": 4.039990806553189e-12,
+    "OQ": 3.739120345141411e-12,
+    "Rc": 2.257916212126567e-12,
+    "Ra": 3.6254372627851296e-17,
+    "Lam": 0.0
+   },
+   "singular_values": {
+    "two_full_metrics": {
+     "float64_dop853_lapack_smallest3": [
+      0.05065098357022728,
+      0.05344161118525451,
+      0.0743364983320196
+     ],
+     "binary128_gbs_mpmath_smallest3": [
+      "0.05065098357021570009890274",
+      "0.05344161118523938892734738",
+      "0.07433649833201849799724836"
+     ],
+     "binary128_two_macro_steps_sigma_min_difference": "9.3818e-32",
+     "relative_difference_sigma_min_f64_vs_binary128": 2.2859592300536874e-13,
+     "sigma_max_binary128": "1.1466249335638360923"
+    },
+    "terminal_metric_initial_orbit": {
+     "float64_dop853_lapack_smallest3": [
+      0.046697679323240655,
+      0.053441488035030335,
+      0.07170116691550905
+     ],
+     "binary128_gbs_mpmath_smallest3": [
+      "0.04669767932322806121649931",
+      "0.05344148803501517757918728",
+      "0.0717011669155078616504331"
+     ],
+     "binary128_two_macro_steps_sigma_min_difference": "1.0176e-31",
+     "relative_difference_sigma_min_f64_vs_binary128": 2.6969499482501667e-13,
+     "sigma_max_binary128": "1.1466249323039521723"
+    },
+    "orbit_only": {
+     "float64_dop853_lapack_smallest3": [
+      0.04438133882928352,
+      0.045390396856954854,
+      0.07084758615443205
+     ],
+     "binary128_gbs_mpmath_smallest3": [
+      "0.04438133882926955324682809",
+      "0.04539039685694185407662506",
+      "0.07084758615443081843507722"
+     ],
+     "binary128_two_macro_steps_sigma_min_difference": "1.0596e-31",
+     "relative_difference_sigma_min_f64_vs_binary128": 3.1476952295182347e-13,
+     "sigma_max_binary128": "1.0009298201432612899"
+    }
+   }
+  },
+  {
+   "class": 2,
+   "kmax": 64,
+   "M": [
+    24,
+    48
+   ],
+   "L": [
+    10,
+    10
+   ],
+   "grid": 96,
+   "max_extrapolation_increment": [
+    9.667687839821398e-26,
+    1.874590397064148e-31
+   ],
+   "max_entry_difference_two_macro_steps_binary128": {
+    "OP": 2.43678960289076e-26,
+    "OQ": 1.180944284786429e-26,
+    "Rc": 1.362685732879414e-26,
+    "Ra": 0.0,
+    "Lam": 0.0
+   },
+   "max_entry_difference_binary128_vs_float64_dop853": {
+    "OP": 2.9692920343084118e-12,
+    "OQ": 2.6471052678720054e-12,
+    "Rc": 1.659561680696212e-12,
+    "Ra": 3.6254372627851296e-17,
+    "Lam": 0.0
+   },
+   "singular_values": {
+    "two_full_metrics": {
+     "float64_dop853_lapack_smallest3": [
+      0.035206066467997385,
+      0.035206066467997885,
+      0.0358110067983039
+     ],
+     "binary128_gbs_mpmath_smallest3": [
+      "0.03520606646851257690219365",
+      "0.03520606646851257690219365",
+      "0.03581100679898549349289193"
+     ],
+     "binary128_two_macro_steps_sigma_min_difference": "4.9066e-28",
+     "relative_difference_sigma_min_f64_vs_binary128": 1.4633610483562162e-11,
+     "sigma_max_binary128": "1.1456990950126466062"
+    },
+    "terminal_metric_initial_orbit": {
+     "float64_dop853_lapack_smallest3": [
+      0.029234066138719306,
+      0.029234066138719827,
+      0.035810641127217255
+     ],
+     "binary128_gbs_mpmath_smallest3": [
+      "0.02923406613933962531158549",
+      "0.02923406613933962531158549",
+      "0.03581064112789887945520815"
+     ],
+     "binary128_two_macro_steps_sigma_min_difference": "5.9074e-28",
+     "relative_difference_sigma_min_f64_vs_binary128": 2.121904320418761e-11,
+     "sigma_max_binary128": "1.1456990941450331063"
+    },
+    "orbit_only": {
+     "float64_dop853_lapack_smallest3": [
+      0.027088883490987807,
+      0.027088883490988515,
+      0.027748628595069182
+     ],
+     "binary128_gbs_mpmath_smallest3": [
+      "0.02708888349165698659535838",
+      "0.02708888349165698659535838",
+      "0.02774862859573978630496626"
+     ],
+     "binary128_two_macro_steps_sigma_min_difference": "6.3603e-28",
+     "relative_difference_sigma_min_f64_vs_binary128": 2.4703104790480216e-11,
+     "sigma_max_binary128": "0.99969921953234229392"
+    }
+   }
+  }
+ ],
+ "wall_seconds": 173.60893321037292
+}

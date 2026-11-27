@@ -1,0 +1,88 @@
+utc_time	db	tag	query	total_results	saved_file
+2026-11-25T21:23:53Z	crossref_doi	wang_survey_doi	10.1137/25M1800809	1	wang_survey_doi.crossref.json
+2026-11-25T21:23:53Z	openalex_work	wang_survey_oa	doi:10.1137/25M1800809	1	wang_survey_oa.openalex.json
+2026-11-25T21:24:32Z	arxiv	wang_survey_arxiv	ti:"observable regions" AND au:Wang	0	wang_survey_arxiv.arxiv.xml
+2026-11-25T21:24:33Z	arxiv	wang_survey_arxiv2	all:"geometric characteristics" AND all:observable	83	wang_survey_arxiv2.arxiv.xml
+2026-11-25T21:25:52Z	openalex_cites	wang_survey_citedby	W7168173040	4	wang_survey_citedby.openalex.json
+2026-11-25T21:25:52Z	arxiv	two_time_points_obs	abs:"two time points" AND abs:observability	8	two_time_points_obs.arxiv.xml
+2026-11-25T21:25:52Z	arxiv	two_time_instants_obs	abs:"time instants" AND abs:observability AND abs:wave	4	two_time_instants_obs.arxiv.xml
+2026-11-25T21:26:04Z	arxiv	ax_gowdy_inverse	all:Gowdy AND all:inverse	4	ax_gowdy_inverse.arxiv.xml
+2026-11-25T21:26:08Z	arxiv	ax_gowdy_observ	all:Gowdy AND (all:observability OR all:observable OR all:identifiability)	28	ax_gowdy_observ.arxiv.xml
+2026-11-25T21:26:11Z	arxiv	ax_gowdy_twotime	all:Gowdy AND (abs:"two times" OR abs:"two slices" OR abs:"two time" OR abs:snapshot OR abs:snapshots)	1	ax_gowdy_twotime.arxiv.xml
+2026-11-25T21:26:15Z	arxiv	ax_gowdy_ernst	all:Gowdy AND all:Ernst	4	ax_gowdy_ernst.arxiv.xml
+2026-11-25T21:26:29Z	arxiv	ax_thick_sandwich	abs:"thick sandwich"	5	ax_thick_sandwich.arxiv.xml
+2026-11-25T21:26:32Z	arxiv	ax_thin_sandwich	abs:"thin sandwich"	77	ax_thin_sandwich.arxiv.xml
+2026-11-25T21:26:36Z	arxiv	ax_two_geometries	abs:"two three-geometries" OR abs:"two 3-geometries" OR abs:"two spacelike hypersurfaces" AND abs:uniqueness	0	ax_two_geometries.arxiv.xml
+2026-11-25T21:26:48Z	openalex	oa_thick_sandwich	thick sandwich problem general relativity	1037	oa_thick_sandwich.openalex.json
+2026-11-25T21:26:50Z	crossref	cr_thick_sandwich	thick sandwich problem geometrodynamics	770253	cr_thick_sandwich.crossref.json
+2026-11-25T21:27:22Z	arxiv	ax_clw	au:Laurent AND au:Cui AND abs:observability	19	ax_clw.arxiv.xml
+2026-11-25T21:27:36Z	arxiv	ax_dlr	au:Dehman AND au:Leautaud AND abs:coupled	0	ax_dlr.arxiv.xml
+2026-11-25T21:27:41Z	arxiv	ax_krieger_xiang	au:Krieger AND au:Xiang AND abs:controllability	5	ax_krieger_xiang.arxiv.xml
+2026-11-25T21:27:45Z	arxiv	ax_xiang_spacetime	abs:"spacetime observability"	21	ax_xiang_spacetime.arxiv.xml
+2026-11-25T21:27:48Z	arxiv	ax_wwz_schrodinger	au:Wang AND abs:"two time points" AND abs:Schr*	0	ax_wwz_schrodinger.arxiv.xml
+2026-11-25T21:28:05Z	arxiv	ax_dlr2	ti:"two coupled wave equations"	3	ax_dlr2.arxiv.xml
+2026-11-25T21:28:39Z	arxiv	ax_dlr3	ti:"coupled wave equations on a compact manifold"	0	ax_dlr3.arxiv.xml
+2026-11-25T21:29:36Z	arxiv	ax_dlr4	au:Dehman AND au:Rousseau	4	ax_dlr4.arxiv.xml
+2026-11-25T21:29:40Z	arxiv	ax_abco	au:Alabau AND au:Coron AND au:Olive	0	ax_abco.arxiv.xml
+2026-11-25T21:29:43Z	arxiv	ax_cindea	au:Cindea AND au:Moireau	0	ax_cindea.arxiv.xml
+2026-11-25T21:29:46Z	arxiv	ax_bartnik_fodor	au:Bartnik AND au:Fodor	1	ax_bartnik_fodor.arxiv.xml
+2026-11-25T21:31:40Z	openalex_filter	oa_thick_sandwich_ta	title_and_abstract.search:thick sandwich geometrodynamics	0	oa_thick_sandwich_ta.openalex.json
+2026-11-25T21:31:47Z	openalex_filter	oa_thick_sandwich_ta2	title_and_abstract.search:"thick sandwich" Wheeler	0	oa_thick_sandwich_ta2.openalex.json
+2026-11-25T21:31:48Z	openalex_filter	oa_thick_sandwich_ta3	title_and_abstract.search:thick sandwich conjecture	5	oa_thick_sandwich_ta3.openalex.json
+2026-11-25T21:31:48Z	openalex_filter	oa_sandwich_einstein	title_and_abstract.search:sandwich problem Einstein equations	20	oa_sandwich_einstein.openalex.json
+2026-11-25T21:31:59Z	openalex	oa_omr	Embedding spherical spacelike slices in a Schwarzschild solution	1801	oa_omr.openalex.json
+2026-11-25T21:32:00Z	crossref	cr_omr	Embedding spherical spacelike slices in a Schwarzschild solution Murchadha Roszkowski	711847	cr_omr.crossref.json
+2026-11-25T21:32:01Z	crossref	cr_bfodor	On the restricted validity of the thin sandwich conjecture Bartnik Fodor	746973	cr_bfodor.crossref.json
+2026-11-25T21:32:01Z	crossref	cr_bsw	Three-dimensional geometry as carrier of information about time Baierlein Sharp Wheeler	384246	cr_bsw.crossref.json
+2026-11-25T21:32:14Z	openalex_cites	oa_omr_citedby	W2069765534	7	oa_omr_citedby.openalex.json
+2026-11-25T21:32:14Z	openalex_cites	oa_bartnikfodor_citedby	W1776291424	101	oa_bartnikfodor_citedby.openalex.json
+2026-11-25T21:34:00Z	arxiv	ax_gengsheng_wang	au:Wang_Gengsheng	42	ax_gengsheng_wang.arxiv.xml
+2026-11-25T21:36:07Z	crossref	cr_szijarto	Observation problems posed for the Klein-Gordon equation Szijarto Hegedus	1686054	cr_szijarto.crossref.json
+2026-11-25T21:36:10Z	crossref	cr_vest	Observation of vibrating systems at different time instants Vest	7395106	cr_vest.crossref.json
+2026-11-25T21:36:12Z	crossref_doi	cr_cgkw_doi	10.1016/j.aim.2024.109629	1	cr_cgkw_doi.crossref.json
+2026-11-25T21:36:14Z	crossref	cr_john1941	The Dirichlet problem for a hyperbolic equation John 1941	1976747	cr_john1941.crossref.json
+2026-11-25T21:36:17Z	crossref	cr_bourgin	The Dirichlet problem for the vibrating string equation Bourgin Duffin	1016353	cr_bourgin.crossref.json
+2026-11-25T21:36:19Z	crossref	cr_foxpucci	The Dirichlet problem for the wave equation Fox Pucci	1598860	cr_foxpucci.crossref.json
+2026-11-25T21:39:11Z	crossref_doi	cr_szijarto_doi	10.14232/ejqtde.2012.1.7	1	cr_szijarto_doi.crossref.json
+2026-11-25T21:39:11Z	crossref_doi	cr_vest_doi	10.14232/ejqtde.2014.1.14	1	cr_vest_doi.crossref.json
+2026-11-25T21:39:30Z	openalex_work	oa_work_cindea	doi:10.1051/cocv/2014042	1	oa_work_cindea.openalex.json
+2026-11-25T21:39:32Z	openalex_work	oa_work_aldroubi	doi:10.1016/j.acha.2015.08.014	1	oa_work_aldroubi.openalex.json
+2026-11-25T21:39:33Z	openalex_work	oa_work_dlr	doi:10.1007/s00205-013-0670-4	1	oa_work_dlr.openalex.json
+2026-11-25T21:39:34Z	openalex_work	oa_work_clw	doi:10.1051/cocv/2020004	1	oa_work_clw.openalex.json
+2026-11-25T21:39:36Z	openalex_work	oa_work_cgkw	doi:10.1016/j.aim.2024.109629	1	oa_work_cgkw.openalex.json
+2026-11-25T21:39:37Z	openalex_work	oa_work_vest	doi:10.14232/ejqtde.2014.1.14	1	oa_work_vest.openalex.json
+2026-11-25T21:39:45Z	openalex_cites	oa_citedby_cgkw	W4393681490	5	oa_citedby_cgkw.openalex.json
+2026-11-25T21:39:47Z	openalex_cites	oa_citedby_vest	W2272442780	2	oa_citedby_vest.openalex.json
+2026-11-25T21:39:48Z	openalex_cites	oa_citedby_clw	W2999365799	16	oa_citedby_clw.openalex.json
+2026-11-25T21:39:50Z	openalex_cites	oa_citedby_cindea	W2048428900	19	oa_citedby_cindea.openalex.json
+2026-11-25T21:39:51Z	openalex_work	oa_work_szijarto	doi:10.14232/ejqtde.2012.1.7	1	oa_work_szijarto.openalex.json
+2026-11-25T21:40:37Z	arxiv	ax_fio_coupled	abs:observability AND (abs:"time instants" OR abs:"time points" OR abs:"finitely many times" OR abs:snapshot OR abs:snapshots) AND abs:coupled	111	ax_fio_coupled.arxiv.xml
+2026-11-25T21:40:40Z	arxiv	ax_snap_polar	(abs:snapshot OR abs:snapshots OR abs:"two times") AND abs:polarization AND abs:wave AND abs:transport	2	ax_snap_polar.arxiv.xml
+2026-11-25T21:40:44Z	arxiv	ax_snap_gramian	(abs:snapshot OR abs:snapshots OR abs:"time instants") AND abs:Gramian AND abs:wave	2	ax_snap_gramian.arxiv.xml
+2026-11-25T21:40:47Z	arxiv	ax_coupled_polar_obs	abs:observability AND abs:"coupled wave" AND (abs:polarization OR abs:"geometric optics" OR abs:rays)	5	ax_coupled_polar_obs.arxiv.xml
+2026-11-25T21:40:50Z	arxiv	ax_wavemap_obs	abs:"wave maps" AND (abs:observability OR abs:controllability OR abs:"inverse problem")	33	ax_wavemap_obs.arxiv.xml
+2026-11-25T21:41:08Z	openalex	oa_gowdy_two_time_inverse	Gowdy two time inverse problem	1204	oa_gowdy_two_time_inverse.openalex.json
+2026-11-25T21:41:11Z	openalex	oa_gowdy_ernst	Gowdy-to-Ernst transformation	187	oa_gowdy_ernst.openalex.json
+2026-11-25T21:41:14Z	openalex	oa_fio_coupled	finite-instant observability coupled waves	12036	oa_fio_coupled.openalex.json
+2026-11-25T21:41:16Z	openalex	oa_snap_polar	two-time snapshots polarization transport wave	12839	oa_snap_polar.openalex.json
+2026-11-25T21:41:19Z	openalex	oa_snap_gramian	observability two time instants Gramian wave equation	178	oa_snap_gramian.openalex.json
+2026-11-25T21:41:22Z	openalex	oa_obs_two_instants_wave	observability of the wave equation at two time instants	26542	oa_obs_two_instants_wave.openalex.json
+2026-11-25T21:42:37Z	openalex_work	oa_work_benaissa	doi:10.2989/16073606.2021.1940346	1	oa_work_benaissa.openalex.json
+2026-11-25T21:43:12Z	openalex_work	oa_work_vest_thesis	W7143951935	1	oa_work_vest_thesis.openalex.json
+2026-11-25T21:43:13Z	arxiv	ax_pointwise_time_obs	abs:"pointwise-in-time" AND abs:observ*	9	ax_pointwise_time_obs.arxiv.xml
+2026-11-25T21:43:16Z	arxiv	ax_impulse_wave_system	abs:impulse AND abs:controllability AND abs:wave AND (abs:system OR abs:coupled)	38	ax_impulse_wave_system.arxiv.xml
+2026-11-25T21:43:20Z	arxiv	ax_dirichlet_wave_smalldenom	abs:"Dirichlet problem" AND abs:"wave equation" AND (abs:"small denominators" OR abs:rational OR abs:irrational)	0	ax_dirichlet_wave_smalldenom.arxiv.xml
+2026-11-25T21:48:48Z	crossref_doi	crdoi_wwz	10.4171/jems/908	1	crdoi_wwz.crossref.json
+2026-11-25T21:48:50Z	crossref_doi	crdoi_omr	10.1088/0264-9381/23/2/017	1	crdoi_omr.crossref.json
+2026-11-25T21:48:51Z	crossref_doi	crdoi_bfodor	10.1103/PhysRevD.48.3596	1	crdoi_bfodor.crossref.json
+2026-11-25T21:48:52Z	crossref_doi	crdoi_bd	10.1090/S0002-9904-1939-07103-6	1	crdoi_bd.crossref.json
+2026-11-25T21:48:54Z	crossref_doi	crdoi_clw	10.1051/cocv/2020004	1	crdoi_clw.crossref.json
+2026-11-25T21:48:55Z	crossref_doi	crdoi_dlr	10.1007/s00205-013-0670-4	1	crdoi_dlr.crossref.json
+2026-11-25T21:55:06Z	inspire	ins_thick_sandwich	t "thick sandwich" or a "thick sandwich"	0	ins_thick_sandwich.inspire.json
+2026-11-25T21:55:09Z	inspire	ins_gowdy_inverse	t Gowdy and (t inverse or t observability or t reconstruction or a "two slices")	0	ins_gowdy_inverse.inspire.json
+2026-11-25T21:55:11Z	inspire	ins_omr_citedby	refersto:arxiv:gr-qc/0307050	142280	ins_omr_citedby.inspire.json
+2026-11-25T21:55:27Z	inspire	ins_thick_sandwich_t	t thick sandwich	1	ins_thick_sandwich_t.inspire.json
+2026-11-25T21:55:30Z	inspire	ins_thick_sandwich_ft	fulltext:"thick sandwich"	45	ins_thick_sandwich_ft.inspire.json
+2026-11-25T21:55:33Z	inspire	ins_omr_rec	arxiv:gr-qc/0307050	1	ins_omr_rec.inspire.json
+2026-11-25T21:55:35Z	inspire	ins_omr_citedby2	refersto:recid:623205	5	ins_omr_citedby2.inspire.json
+2026-11-25T21:55:38Z	inspire	ins_gowdy_obs	t gowdy and t (inverse or observability or observable or reconstruction or snapshot)	0	ins_gowdy_obs.inspire.json

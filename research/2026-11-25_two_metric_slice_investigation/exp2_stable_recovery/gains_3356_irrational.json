@@ -1,0 +1,30 @@
+{
+  "paper_json": {
+    "default_tolerance": {
+      "orbit": 1.3911894796593777e-05,
+      "full": 0.6777452494035507
+    },
+    "strict_tolerance": {
+      "orbit": 1.406375223707803e-05,
+      "full": 0.677745275314878
+    }
+  },
+  "rows": [
+    {
+      "macro": 450,
+      "depth": 10,
+      "orbit_gain": "1.40652619515081e-5",
+      "full_metric_gain": "0.677745275489803",
+      "gbs_change": "1.79e-17",
+      "seconds": 10.4
+    },
+    {
+      "macro": 900,
+      "depth": 12,
+      "orbit_gain": "1.40652619526966e-5",
+      "full_metric_gain": "0.677745275489805",
+      "gbs_change": "2.67e-29",
+      "seconds": 29.4
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "platform": "Linux-7.0.0-42-generic-aarch64-with-glibc2.43",
+  "dps": 30,
+  "a_principal_remainder": {
+    "rows": [
+      {
+        "k": 50,
+        "macro": 8,
+        "orbit_exact": "0.815414969847",
+        "orbit_principal": "0.793256519997",
+        "full_exact": "0.840485384778",
+        "full_principal": "0.838220589114",
+        "metric_row_norm": "1.393354446",
+        "k_times_frobenius_exact_minus_principal": "5.048796415",
+        "gbs_change": "5.92e-31"
+      },
+      {
+        "k": 100,
+        "macro": 8,
+        "orbit_exact": "0.83591748124",
+        "orbit_principal": "0.871159913614",
+        "full_exact": "0.903980983881",
+        "full_principal": "0.90499828247",
+        "metric_row_norm": "1.090883223",
+        "k_times_frobenius_exact_minus_principal": "5.473776029",
+        "gbs_change": "4.68e-31"
+      },
+      {
+        "k": 200,
+        "macro": 8,
+        "orbit_exact": "0.714259966881",
+        "orbit_principal": "0.699214353489",
+        "full_exact": "0.753626299193",
+        "full_principal": "0.754631996275",
+        "metric_row_norm": "1.698957409",
+        "k_times_frobenius_exact_minus_principal": "4.528246288",
+        "gbs_change": "7.95e-26"
+      },
+      {
+        "k": 400,
+        "macro": 10,
+        "orbit_exact": "0.963498525756",
+        "orbit_principal": "0.973637517162",
+        "full_exact": "0.980072730182",
+        "full_principal": "0.984020410483",
+        "metric_row_norm": "0.3808413762",
+        "k_times_frobenius_exact_minus_principal": "5.921037316",
+        "gbs_change": "5.65e-22"
+      },
+      {
+        "k": 800,
+        "macro": 16,
+        "orbit_exact": "0.207522899025",
+        "orbit_principal": "0.206420536502",
+        "full_exact": "0.296647031286",
+        "full_principal": "0.297404576977",
+        "metric_row_norm": "2.493303751",
+        "k_times_frobenius_exact_minus_principal": "1.780733863",
+        "gbs_change": "3.88e-20"
+      },
+      {
+        "k": 1575,
+        "macro": 27,
+        "orbit_exact": "4.2286725086e-5",
+        "orbit_principal": "4.81438044275e-5",
+        "full_exact": "0.117949401127",
+        "full_principal": "0.118253865709",
+        "metric_row_norm": "2.594599732",
+        "k_times_frobenius_exact_minus_principal": "0.6996096116",
+        "gbs_change": "7.27e-19"
+      },
+      {
+        "k": 1600,
+        "macro": 27,
+        "orbit_exact": "0.480651918071",
+        "orbit_principal": "0.479383381523",
+        "full_exact": "0.552537618009",
+        "full_principal": "0.552841256673",
+        "metric_row_norm": "2.171907903",
+        "k_times_frobenius_exact_minus_principal": "3.32187316",
+        "gbs_change": "9.73e-19"
+      },
+      {
+        "k": 3200,
+        "macro": 49,
+        "orbit_exact": "0.885012476514",
+        "orbit_principal": "0.883847947292",
+        "full_exact": "0.915591193258",
+        "full_principal": "0.915539890558",
+        "metric_row_norm": "1.020103873",
+        "k_times_frobenius_exact_minus_principal": "5.506350671",
+        "gbs_change": "6.2e-18"
+      },
+      {
+        "k": 6400,
+        "macro": 94,
+        "orbit_exact": "0.65983451097",
+        "orbit_principal": "0.660269240596",
+        "full_exact": "0.719464227136",
+        "full_principal": "0.719413563981",
+        "metric_row_norm": "1.804279822",
+        "k_times_frobenius_exact_minus_principal": "4.326992124",
+        "gbs_change": "1.38e-17"
+      },
+      {
+        "k": 12800,
+        "macro": 184,
+        "orbit_exact": "0.992657641903",
+        "orbit_principal": "0.992331384873",
+        "full_exact": "0.994379570604",
+        "full_principal": "0.994135098448",
+        "metric_row_norm": "0.1035550289",
+        "k_times_frobenius_exact_minus_principal": "5.977137963",
+        "gbs_change": "2.07e-17"
+      }
+    ],
+    "max_over_min_k_times_diff_for_k_ge_100": 8.543533227524343
+  },
+  "c_rational_closure": [
+    {
+      "R_a": "0",
+      "delay": "0.19634954084936208",
+      "W": "0.78539816339744831",
+      "holonomy_angle_mod_2pi": "1.99360927967e-26",
+      "sigma_min(I-H_d)=2|sin(angle/2)|": "1.99360927967e-26",
+      "closure_bound_|sin(qW)|/q": "6.23045292037e-28",
+      "principal_min_over_all_k": "6.23002899898e-28",
+      "probes": [
+        {
+          "k": 12,
+          "exact_orbit_gain": "0.0004007544326",
+          "principal_orbit_gain": "0.0",
+          "k_times_exact_orbit_gain": "0.0048090532"
+        },
+        {
+          "k": 20,
+          "exact_orbit_gain": "0.0006664483849",
+          "principal_orbit_gain": "0.0",
+          "k_times_exact_orbit_gain": "0.013328968"
+        },
+        {
+          "k": 156,
+          "exact_orbit_gain": "5.203704453e-5",
+          "principal_orbit_gain": "0.0",
+          "k_times_exact_orbit_gain": "0.0081177789"
+        },
+        {
+          "k": 476,
+          "exact_orbit_gain": "1.764222667e-5",
+          "principal_orbit_gain": "0.0",
+          "k_times_exact_orbit_gain": "0.0083976999"
+        },
+        {
+          "k": 956,
+          "exact_orbit_gain": "8.858179141e-6",
+          "principal_orbit_gain": "0.0",
+          "k_times_exact_orbit_gain": "0.0084684193"
+        },
+        {
+          "k": 2044,
+          "exact_orbit_gain": "4.161501454e-6",
+          "principal_orbit_gain": "0.0",
+          "k_times_exact_orbit_gain": "0.008506109"
+        }
+      ]
+    },
+    {
+      "R_a": "0.08",
+      "delay": "0.19634954084936208",
+      "W": "0.7874656017121408",
+      "holonomy_angle_mod_2pi": "-0.0661580260702",
+      "sigma_min(I-H_d)=2|sin(angle/2)|": "0.0661459614789",
+      "closure_bound_|sin(qW)|/q": "0.00206706129621",
+      "principal_min_over_all_k": "0.00206743684188",
+      "probes": [
+        {
+          "k": 12,
+          "exact_orbit_gain": "0.002156672255",
+          "principal_orbit_gain": "0.002074603022",
+          "k_times_exact_orbit_gain": "0.025880067"
+        },
+        {
+          "k": 20,
+          "exact_orbit_gain": "0.00171212845",
+          "principal_orbit_gain": "0.002070019525",
+          "k_times_exact_orbit_gain": "0.034242569"
+        },
+        {
+          "k": 156,
+          "exact_orbit_gain": "0.0020882536",
+          "principal_orbit_gain": "0.002067479318",
+          "k_times_exact_orbit_gain": "0.32576756"
+        },
+        {
+          "k": 476,
+          "exact_orbit_gain": "0.002074672919",
+          "principal_orbit_gain": "0.002067441404",
+          "k_times_exact_orbit_gain": "0.98754431"
+        },
+        {
+          "k": 956,
+          "exact_orbit_gain": "0.002071092042",
+          "principal_orbit_gain": "0.002067437973",
+          "k_times_exact_orbit_gain": "1.979964"
+        },
+        {
+          "k": 2044,
+          "exact_orbit_gain": "0.002069159472",
+          "principal_orbit_gain": "0.002067437089",
+          "k_times_exact_orbit_gain": "4.229362"
+        }
+      ]
+    },
+    {
+      "R_a": "0.32",
+      "delay": "0.19634954084936208",
+      "W": "0.81831524216832331",
+      "holonomy_angle_mod_2pi": "-1.05334652067",
+      "sigma_min(I-H_d)=2|sin(angle/2)|": "1.00532042916",
+      "closure_bound_|sin(qW)|/q": "0.0314162634111",
+      "principal_min_over_all_k": "0.0329111346302",
+      "probes": [
+        {
+          "k": 12,
+          "exact_orbit_gain": "0.0280710965",
+          "principal_orbit_gain": "0.0330252117",
+          "k_times_exact_orbit_gain": "0.33685316"
+        },
+        {
+          "k": 20,
+          "exact_orbit_gain": "0.03754531629",
+          "principal_orbit_gain": "0.03295224787",
+          "k_times_exact_orbit_gain": "0.75090633"
+        },
+        {
+          "k": 156,
+          "exact_orbit_gain": "0.0324353464",
+          "principal_orbit_gain": "0.03291181081",
+          "k_times_exact_orbit_gain": "5.059914"
+        },
+        {
+          "k": 476,
+          "exact_orbit_gain": "0.03275277085",
+          "principal_orbit_gain": "0.03291120726",
+          "k_times_exact_orbit_gain": "15.590319"
+        },
+        {
+          "k": 956,
+          "exact_orbit_gain": "0.032831982",
+          "principal_orbit_gain": "0.03291115264",
+          "k_times_exact_orbit_gain": "31.387375"
+        },
+        {
+          "k": 2044,
+          "exact_orbit_gain": "0.03287403914",
+          "principal_orbit_gain": "0.03291113857",
+          "k_times_exact_orbit_gain": "67.194536"
+        }
+      ]
+    }
+  ],
+  "b_irrational_weak_modes": {
+    "accumulated_connection_W": "0.084121607896809724494",
+    "rows": [
+      {
+        "k": 161,
+        "resonant_polarization_sign": 1,
+        "principal_orbit_gain": "0.005714340612",
+        "exact_orbit_gain": "0.00580740493222",
+        "exact_full_metric_gain": "0.111576584527",
+        "principal_full_metric_gain": "0.1143873387",
+        "k_times_exact_orbit_gain": "0.93499219",
+        "seconds": 0.2
+      },
+      {
+        "k": 153,
+        "resonant_polarization_sign": -1,
+        "principal_orbit_gain": "0.002529005627",
+        "exact_orbit_gain": "0.00252093658037",
+        "exact_full_metric_gain": "0.119725129546",
+        "principal_full_metric_gain": "0.1165454378",
+        "k_times_exact_orbit_gain": "0.3857033",
+        "seconds": 0.2
+      },
+      {
+        "k": 310,
+        "resonant_polarization_sign": -1,
+        "principal_orbit_gain": "0.0009363054519",
+        "exact_orbit_gain": "0.000953646459901",
+        "exact_full_metric_gain": "0.119202095896",
+        "principal_full_metric_gain": "0.1176389733",
+        "k_times_exact_orbit_gain": "0.2956304",
+        "seconds": 0.2
+      },
+      {
+        "k": 467,
+        "resonant_polarization_sign": -1,
+        "principal_orbit_gain": "0.0006563543302",
+        "exact_orbit_gain": "0.00063056246273",
+        "exact_full_metric_gain": "0.119787353551",
+        "principal_full_metric_gain": "0.1187446241",
+        "k_times_exact_orbit_gain": "0.29447267",
+        "seconds": 0.2
+      },
+      {
+        "k": 1575,
+        "resonant_polarization_sign": 1,
+        "principal_orbit_gain": "4.814380443e-5",
+        "exact_orbit_gain": "4.2286725086e-5",
+        "exact_full_metric_gain": "0.117949401127",
+        "principal_full_metric_gain": "0.1182538657",
+        "k_times_exact_orbit_gain": "0.066601592",
+        "seconds": 0.5
+      },
+      {
+        "k": 19325,
+        "resonant_polarization_sign": 1,
+        "principal_orbit_gain": "1.79994414e-5",
+        "exact_orbit_gain": "1.75168119359e-5",
+        "exact_full_metric_gain": "0.118249911782",
+        "principal_full_metric_gain": "0.1182747888",
+        "k_times_exact_orbit_gain": "0.33851239",
+        "seconds": 5.6
+      },
+      {
+        "k": 37075,
+        "resonant_polarization_sign": 1,
+        "principal_orbit_gain": "1.214491199e-5",
+        "exact_orbit_gain": "1.23998693282e-5",
+        "exact_full_metric_gain": "0.118282768576",
+        "principal_full_metric_gain": "0.1182957391",
+        "k_times_exact_orbit_gain": "0.45972516",
+        "seconds": 10.7
+      }
+    ],
+    "limit_full_metric_gain_at_resonance_|sin 2W|/sqrt2": "0.118405475373"
+  },
+  "seconds": 59.2
+}

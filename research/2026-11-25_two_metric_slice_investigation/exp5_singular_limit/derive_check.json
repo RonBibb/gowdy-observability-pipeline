@@ -1,0 +1,132 @@
+{
+ "christoffel_nonzero": {
+  "Gamma^0_11": "-exp(2*p)",
+  "Gamma^1_01": "1",
+  "Gamma^1_10": "1"
+ },
+ "tau_second_order_residuals": [
+  "0",
+  "0"
+ ],
+ "lambda_tau_residual": "0",
+ "lambda_theta_residual": "0",
+ "first_order_residuals": [
+  "0",
+  "0",
+  "0",
+  "0"
+ ],
+ "lambda_tau_in_VWXY": "0",
+ "lambda_theta_in_VWXY": "0",
+ "ernst_closedness_residual_mod_Q_equation": "0",
+ "ernst_action_residuals": [
+  "0",
+  "0",
+  "0",
+  "0"
+ ],
+ "ernst_symmetry_residuals": [
+  "0",
+  "0",
+  "0",
+  "0"
+ ],
+ "ernst_momentum_density_change": "-W(tau, theta)",
+ "ernst_smallness_region": {
+  "Z_image_minus_reflected": [
+   "0",
+   "W,X,Y permuted up to sign"
+  ],
+  "radius_symmetric": "0"
+ },
+ "ernst_lambda_tau_shift": "1 - 2*V(tau, theta)",
+ "geodesic": {
+  "P_equation": "0",
+  "Q_equation": "0",
+  "speed_minus_sigma2": "0",
+  "current_minus_q_e^P0": "0",
+  "P_w(0)": "g",
+  "e^P0 Q_w(0)": "q"
+ },
+ "dirichlet_mode_asymptotics": [
+  {
+   "k": 4,
+   "a": "1.6",
+   "t": "1.0e-10",
+   "u_minus_asymptote": "2.089e-19",
+   "t_u'_minus_J0(ka)": "4.0807e-19"
+  },
+  {
+   "k": 4,
+   "a": "1.6",
+   "t": "1.0e-20",
+   "u_minus_asymptote": "4.33e-39",
+   "t_u'_minus_J0(ka)": "8.5627e-39"
+  },
+  {
+   "k": 4,
+   "a": "1.6",
+   "t": "1.0e-30",
+   "u_minus_asymptote": "-4.2764e-50",
+   "t_u'_minus_J0(ka)": "1.5053e-52"
+  },
+  {
+   "k": 4,
+   "u(a)": "0.0",
+   "a u'(a) - 1": "-1.3364e-51"
+  },
+  {
+   "k": 13,
+   "a": "0.0017397911257597170108",
+   "t": "1.0e-10",
+   "u_minus_asymptote": "7.4655e-18",
+   "t_u'_minus_J0(ka)": "1.4508e-17"
+  },
+  {
+   "k": 13,
+   "a": "0.0017397911257597170108",
+   "t": "1.0e-20",
+   "u_minus_asymptote": "1.7193e-37",
+   "t_u'_minus_J0(ka)": "3.3963e-37"
+  },
+  {
+   "k": 13,
+   "a": "0.0017397911257597170108",
+   "t": "1.0e-30",
+   "u_minus_asymptote": "-1.7106e-49",
+   "t_u'_minus_J0(ka)": "-2.9689e-51"
+  },
+  {
+   "k": 13,
+   "u(a)": "0.0",
+   "a u'(a) - 1": "2.6728e-51"
+  },
+  {
+   "k": 1,
+   "a": "4.0e-7",
+   "t": "1.0e-10",
+   "u_minus_asymptote": "2.3235e-20",
+   "t_u'_minus_J0(ka)": "4.397e-20"
+  },
+  {
+   "k": 1,
+   "a": "4.0e-7",
+   "t": "1.0e-20",
+   "u_minus_asymptote": "8.08e-40",
+   "t_u'_minus_J0(ka)": "1.591e-39"
+  },
+  {
+   "k": 1,
+   "a": "4.0e-7",
+   "t": "1.0e-30",
+   "u_minus_asymptote": "-8.5528e-50",
+   "t_u'_minus_J0(ka)": "0.0"
+  },
+  {
+   "k": 1,
+   "u(a)": "0.0",
+   "a u'(a) - 1": "0.0"
+  }
+ ],
+ "all_symbolic_residuals_zero": true
+}

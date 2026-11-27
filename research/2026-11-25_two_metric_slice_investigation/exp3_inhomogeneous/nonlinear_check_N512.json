@@ -1,0 +1,48 @@
+{
+ "platform": "Linux-7.0.0-42-generic-aarch64-with-glibc2.43",
+ "ladder_tag": "plus_d16_rtol12",
+ "channel_set": "two_full_metrics",
+ "N": 512,
+ "linear_sigma_min": 0.017150595741349084,
+ "class": 1,
+ "grid": 4096,
+ "parts": [
+  {
+   "part": "real_part",
+   "f_L2": 0.7071067811865471,
+   "eta": [
+    {
+     "eta": 0.001,
+     "nonlinear_central_difference_gain": 0.01715056240950719
+    },
+    {
+     "eta": 0.0001,
+     "nonlinear_central_difference_gain": 0.017150341465156812
+    },
+    {
+     "eta": 1e-05,
+     "nonlinear_central_difference_gain": 0.017149604783637716
+    }
+   ]
+  },
+  {
+   "part": "imag_part",
+   "f_L2": 0.7071067811865472,
+   "eta": [
+    {
+     "eta": 0.001,
+     "nonlinear_central_difference_gain": 0.017150562411308683
+    },
+    {
+     "eta": 0.0001,
+     "nonlinear_central_difference_gain": 0.017150344921624188
+    },
+    {
+     "eta": 1e-05,
+     "nonlinear_central_difference_gain": 0.017149621168769304
+    }
+   ]
+  }
+ ],
+ "wall_seconds": 146.28090810775757
+}

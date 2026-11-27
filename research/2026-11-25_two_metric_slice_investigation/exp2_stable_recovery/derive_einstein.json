@@ -1,0 +1,32 @@
+{
+  "metric": "t^{-1/2}e^{-lam/2}(-dt^2+dth^2)+t[e^P(dx+Qdy)^2+e^{-P}dy^2]",
+  "R_t_theta": "-(2*t*exp(2*P(t, theta))*Derivative(Q(t, theta), t)*Derivative(Q(t, theta), theta) + 2*t*Derivative(P(t, theta), t)*Derivative(P(t, theta), theta) + Derivative(lam(t, theta), theta))/(4*t)",
+  "lambda_theta_from_R_t_theta": "-2*t*(exp(2*P(t, theta))*Derivative(Q(t, theta), t)*Derivative(Q(t, theta), theta) + Derivative(P(t, theta), t)*Derivative(P(t, theta), theta))",
+  "lambda_theta_minus_paper": "0",
+  "R_t_theta_over_(lambda_theta+2t<U_t,U_theta>)": "-1/(4*t)",
+  "lambda_t_from_R_tt+R_thth": "-t*(exp(2*P(t, theta))*Derivative(Q(t, theta), t)**2 + exp(2*P(t, theta))*Derivative(Q(t, theta), theta)**2 + Derivative(P(t, theta), t)**2 + Derivative(P(t, theta), theta)**2)",
+  "lambda_t_minus_paper": "0",
+  "P_tt_from_Ricci_minus_wavemap": "0",
+  "Q_tt_from_Ricci_minus_wavemap": "0",
+  "R_yy_consistent_with_wavemap": "0",
+  "off_block_Ricci_vanish_identically": true,
+  "R_tt_minus_R_thth_on_shell": "0",
+  "all_Ricci_on_shell": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "constraint_integrability_on_shell": "0",
+  "linearized_momentum_minus_covariant_form": "0",
+  "induced_metric_determinant": "t**(3/2)*exp(-lam(t, theta)/2)",
+  "determinant_minus_t^{3/2}e^{-lam/2}": "0",
+  "mean_curvature": "(-t*Derivative(lam(t, theta), t) + 3)/(4*t**(3/4)*sqrt(exp(-lam(t, theta)/2)))",
+  "mean_curvature_minus_(3/(2t)-lam_t/2)/(2N)": "0"
+}

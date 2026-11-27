@@ -1,0 +1,241 @@
+{
+  "platform": "Linux-7.0.0-42-generic-aarch64-with-glibc2.43",
+  "a": 1.6,
+  "k0": 4,
+  "R_a": 0.32,
+  "modes": "0..3000, 4096, 8192",
+  "delays": [
+    {
+      "delay": 0.0025,
+      "rk4_steps": [
+        820,
+        1640
+      ],
+      "terminal_R": 0.31998289422059845,
+      "terminal_R_t": -0.013680928124290014,
+      "w0": 4.206531332437723,
+      "w0_times_d": 0.010516328331094307,
+      "accumulated_connection": 0.010516365445703356,
+      "D0_sup_on_interval": 1.792936749686384,
+      "D1_sup_on_interval": 4.454076036175536e-05,
+      "D1_over_d": 0.017816304144702144,
+      "free_bound_proof_sin(w0d)/(1+w0d)": 0.01040669427928419,
+      "free_bound_certified_3.685d": 0.0092125,
+      "correction_bound_proof_2(exp(2d(dD0+D1))-1)": 4.5269338666109604e-05,
+      "correction_bound_certified_0.4394d": 0.0010985,
+      "min_free_measured": 0.010540769031194483,
+      "argmin_free_k": 2513,
+      "max_correction_measured": 2.4435145297034508e-06,
+      "argmax_correction_k": 833,
+      "min_exact_measured": 0.010540745001812696,
+      "argmin_exact_k": 2513,
+      "exact_lower_bound_from_proof": 0.010361424940618081,
+      "margin_free_over_bound": 1.0128835102014273,
+      "margin_correction_bound_over_measured": 18.526322686365845,
+      "margin_min_exact_over_proof_lower_bound": 1.0173065058350863,
+      "max_rk4_refinement_change_weighted": 2.464737644431247e-09,
+      "violations_free": 0,
+      "violations_correction": 0
+    },
+    {
+      "delay": 0.005,
+      "rk4_steps": [
+        1640,
+        3280
+      ],
+      "terminal_R": 0.31993161448438057,
+      "terminal_R_t": -0.027338906409599215,
+      "w0": 4.206464577623524,
+      "w0_times_d": 0.02103232288811762,
+      "accumulated_connection": 0.021032619591278688,
+      "D0_sup_on_interval": 1.7934982813011071,
+      "D1_sup_on_interval": 0.00017805038040386023,
+      "D1_over_d": 0.035610076080772046,
+      "free_bound_proof_sin(w0d)/(1+w0d)": 0.02059755779792893,
+      "free_bound_certified_3.685d": 0.018425,
+      "correction_bound_proof_2(exp(2d(dD0+D1))-1)": 0.0001829192000868396,
+      "correction_bound_certified_0.4394d": 0.002197,
+      "min_free_measured": 0.021031109710480056,
+      "argmin_free_k": 1885,
+      "max_correction_measured": 9.774219157228925e-06,
+      "argmax_correction_k": 416,
+      "min_exact_measured": 0.021031420354102694,
+      "argmin_exact_k": 1885,
+      "exact_lower_bound_from_proof": 0.02041463859784209,
+      "margin_free_over_bound": 1.0210487047447305,
+      "margin_correction_bound_over_measured": 18.714456586698713,
+      "margin_min_exact_over_proof_lower_bound": 1.0302127198237934,
+      "max_rk4_refinement_change_weighted": 1.2389001208715058e-07,
+      "violations_free": 0,
+      "violations_correction": 0
+    },
+    {
+      "delay": 0.01,
+      "rk4_steps": [
+        3279,
+        6558
+      ],
+      "terminal_R": 0.3197267742755899,
+      "terminal_R_t": -0.05457981182098032,
+      "w0": 4.206198031560651,
+      "w0_times_d": 0.042061980315606505,
+      "accumulated_connection": 0.04206434989065278,
+      "D0_sup_on_interval": 1.7957404905293122,
+      "D1_sup_on_interval": 0.0007111424727259674,
+      "D1_over_d": 0.07111424727259674,
+      "free_bound_proof_sin(w0d)/(1+w0d)": 0.04035228178330371,
+      "free_bound_certified_3.685d": 0.03685,
+      "correction_bound_proof_2(exp(2d(dD0+D1))-1)": 0.0007468813183368894,
+      "correction_bound_certified_0.4394d": 0.004394,
+      "min_free_measured": 0.04205024927722175,
+      "argmin_free_k": 1885,
+      "max_correction_measured": 3.9106012099214495e-05,
+      "argmax_correction_k": 208,
+      "min_exact_measured": 0.0420526445562721,
+      "argmin_exact_k": 1885,
+      "exact_lower_bound_from_proof": 0.03960540046496682,
+      "margin_free_over_bound": 1.0420785992483974,
+      "margin_correction_bound_over_measured": 19.098887312825532,
+      "margin_min_exact_over_proof_lower_bound": 1.0617906664892836,
+      "max_rk4_refinement_change_weighted": 2.432643794873516e-07,
+      "violations_free": 0,
+      "violations_correction": 0
+    },
+    {
+      "delay": 0.015,
+      "rk4_steps": [
+        4919,
+        9838
+      ],
+      "terminal_R": 0.31938600028710756,
+      "terminal_R_t": -0.08171036786352151,
+      "w0": 4.205754994192016,
+      "w0_times_d": 0.06308632491288023,
+      "accumulated_connection": 0.06309430573745568,
+      "D0_sup_on_interval": 1.799467147007251,
+      "D1_sup_on_interval": 0.0015972171542877334,
+      "D1_over_d": 0.10648114361918223,
+      "free_bound_proof_sin(w0d)/(1+w0d)": 0.05930326231761523,
+      "free_bound_certified_3.685d": 0.055275,
+      "correction_bound_proof_2(exp(2d(dD0+D1))-1)": 0.0017160892812886352,
+      "correction_bound_certified_0.4394d": 0.006591,
+      "min_free_measured": 0.06304356914900383,
+      "argmin_free_k": 419,
+      "max_correction_measured": 8.803141031363901e-05,
+      "argmax_correction_k": 139,
+      "min_exact_measured": 0.06305177838371938,
+      "argmin_exact_k": 419,
+      "exact_lower_bound_from_proof": 0.05758717303632659,
+      "margin_free_over_bound": 1.063070844422628,
+      "margin_correction_bound_over_measured": 19.494056441610315,
+      "margin_min_exact_over_proof_lower_bound": 1.0948927523138816,
+      "max_rk4_refinement_change_weighted": 3.522436209541734e-07,
+      "violations_free": 0,
+      "violations_correction": 0
+    },
+    {
+      "delay": 0.02,
+      "rk4_steps": [
+        6558,
+        13116
+      ],
+      "terminal_R": 0.31890987493950046,
+      "terminal_R_t": -0.10871832194557304,
+      "w0": 4.205136805566174,
+      "w0_times_d": 0.08410273611132349,
+      "accumulated_connection": 0.08412160789681003,
+      "D0_sup_on_interval": 1.8046665114082712,
+      "D1_sup_on_interval": 0.002833594327981359,
+      "D1_over_d": 0.14167971639906796,
+      "free_bound_proof_sin(w0d)/(1+w0d)": 0.07748677452369511,
+      "free_bound_certified_3.685d": 0.0737,
+      "correction_bound_proof_2(exp(2d(dD0+D1))-1)": 0.0031165797120822347,
+      "correction_bound_certified_0.4394d": 0.008788,
+      "min_free_measured": 0.0840049316227511,
+      "argmin_free_k": 1885,
+      "max_correction_measured": 0.00015661625113875115,
+      "argmax_correction_k": 104,
+      "min_exact_measured": 0.0840237906328381,
+      "argmin_exact_k": 1885,
+      "exact_lower_bound_from_proof": 0.07437019481161287,
+      "margin_free_over_bound": 1.08411960801211,
+      "margin_correction_bound_over_measured": 19.899465664780603,
+      "margin_min_exact_over_proof_lower_bound": 1.1298046326983378,
+      "max_rk4_refinement_change_weighted": 4.4650184885462e-07,
+      "violations_free": 0,
+      "violations_correction": 0
+    }
+  ],
+  "forward_all_modes_d0.02": {
+    "modes": "0..3000",
+    "rk4_steps": [
+      3000,
+      6000
+    ],
+    "orbit_min": 4.2286922385064556e-05,
+    "orbit_argmin": 1575,
+    "full_min": 0.019974037495922976,
+    "full_argmin": 0,
+    "full_min_over_k_ge_129": 0.08402381013170661,
+    "full_argmin_over_k_ge_129": 1885,
+    "orbit_10_smallest": [
+      [
+        1575,
+        4.2286922385064556e-05,
+        0.1179494009864502
+      ],
+      [
+        2352,
+        0.0002353776786862345,
+        0.1183308504255831
+      ],
+      [
+        467,
+        0.0006305624632031322,
+        0.11978735355130853
+      ],
+      [
+        310,
+        0.0009536464598386301,
+        0.11920209589651426
+      ],
+      [
+        2509,
+        0.001354834063655581,
+        0.1194303728352379
+      ],
+      [
+        1418,
+        0.001555754687470891,
+        0.11902444441710394
+      ],
+      [
+        1732,
+        0.0016393491446540275,
+        0.11687820515246083
+      ],
+      [
+        2195,
+        0.0018252400203414983,
+        0.117243296607318
+      ],
+      [
+        624,
+        0.0022189937540381733,
+        0.12064647395927443
+      ],
+      [
+        153,
+        0.002520936580375951,
+        0.1197251295459607
+      ]
+    ],
+    "max_refinement_change_orbit": 7.354455711094943e-08,
+    "max_refinement_change_full": 6.871376012629327e-08,
+    "gain_at_1575": [
+      4.2286922385064556e-05,
+      0.1179494009864502
+    ]
+  },
+  "seconds": 29.0
+}
