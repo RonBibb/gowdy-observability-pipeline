@@ -1,0 +1,11 @@
+{
+ "I3_DdP_eq_dW_over_t": true,
+ "I3_D_ePdQ": true,
+ "I3_dlambda_th": true,
+ "I3_lambda_th_frame": true,
+ "I2_dP_t": true,
+ "I2_dQ_t": true,
+ "I1_riemann_jacobian": true,
+ "I1_jacobian": "[[1/2, -1/2, -X + Y, -X - Y], [-1/2, 1/2, -X + Y, -X - Y], [X - Y, 0, 1/2, W + v], [0, X + Y, -W + v, 1/2]]",
+ "I4_initial_row": true
+}

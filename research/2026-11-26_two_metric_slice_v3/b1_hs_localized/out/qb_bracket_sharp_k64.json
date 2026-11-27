@@ -1,0 +1,83 @@
+{
+ "point": {
+  "lam": "3/100",
+  "eps": "1/10000",
+  "d": "pi/2",
+  "configuration": "D"
+ },
+ "input": "f = (0, sin(64 th))",
+ "first_order_json": "out/qb_first_order_k64.json",
+ "bracket_json": "out/qb_bracket_pi2_e1e-4_k64.json",
+ "levels": [
+  {
+   "s": 0,
+   "V1_upper": 0.5521665552873095,
+   "L1_upper": 0.5898656185683195,
+   "E_R2_upper": 2.0380081170509193e-06,
+   "R2_over_eps": 0.028821787193598646,
+   "dlambda_c_remainders_over_eps": [
+    0.007669012437461239,
+    0.025708265464920083,
+    0.04534068324293073
+   ],
+   "V_c_upper_over_eps": 0.5974397127426785,
+   "dlambda_c_upper_over_eps": 0.6685835797136316,
+   "dlambda_a_upper_over_eps": 3.4612179596753063,
+   "gain_over_eps_upper": 4.727241252131616,
+   "C_s_true_lower": 2115.3987001384326
+  },
+  {
+   "s": 1,
+   "V1_upper": 0.5521937540723918,
+   "L1_upper": 0.5899267911065286,
+   "E_R2_upper": 0.000336062796043885,
+   "R2_over_eps": 0.0742510248283236,
+   "dlambda_c_remainders_over_eps": [
+    0.013149500645717052,
+    0.07099927305273813,
+    0.11692099390390188
+   ],
+   "V_c_upper_over_eps": 0.6688269911334792,
+   "dlambda_c_upper_over_eps": 0.7909965587088856,
+   "dlambda_a_upper_over_eps": 3.461873523312523,
+   "gain_over_eps_upper": 4.9216970731548875,
+   "C_s_true_lower": 2031.8194824594998
+  },
+  {
+   "s": 2,
+   "V1_upper": 0.5524903374928967,
+   "L1_upper": 0.5903827079523513,
+   "E_R2_upper": 0.05828265402091666,
+   "R2_over_eps": 0.20118164453863596,
+   "dlambda_c_remainders_over_eps": [
+    0.02344799254504662,
+    0.20082296520197587,
+    0.31731848178022926
+   ],
+   "V_c_upper_over_eps": 0.8685057257527427,
+   "dlambda_c_upper_over_eps": 1.1319721474796032,
+   "dlambda_a_upper_over_eps": 3.4643891100569055,
+   "gain_over_eps_upper": 5.464866983289252,
+   "C_s_true_lower": 1829.870705101974
+  },
+  {
+   "s": 3,
+   "V1_upper": 0.5530560300091434,
+   "L1_upper": 0.5912330205931495,
+   "E_R2_upper": 10.665386405588048,
+   "R2_over_eps": 0.5751652595231496,
+   "dlambda_c_remainders_over_eps": [
+    0.04568493362024719,
+    0.587170803438499,
+    0.909787087005928
+   ],
+   "V_c_upper_over_eps": 1.4565235069681401,
+   "dlambda_c_upper_over_eps": 2.133875844657824,
+   "dlambda_a_upper_over_eps": 3.4688750900545924,
+   "gain_over_eps_upper": 7.059274441680556,
+   "C_s_true_lower": 1416.5761768598081
+  }
+ ],
+ "wall_seconds": 0.11548686027526855,
+ "label": "interval-certified upper bound on the gain of one explicit input (first order explicit, O(eps^2) remainder bounded); C_s_true_lower is a rigorous lower bound on the best inverse constant"
+}

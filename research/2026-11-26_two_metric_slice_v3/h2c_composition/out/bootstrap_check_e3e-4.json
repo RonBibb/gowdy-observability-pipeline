@@ -1,0 +1,24 @@
+{
+ "eps": 0.0003,
+ "lam": 0.03,
+ "d": 1.5718,
+ "n": 32,
+ "max_rho_over_eps2": {
+  "0": 11.21379786440318,
+  "1": 25.93778740777135,
+  "2": 64.13306959723192,
+  "3": 161.10901292119047,
+  "4": 411.06899371465823
+ },
+ "at_c": {
+  "0": 10.565516128090435,
+  "1": 25.87343725378838,
+  "2": 64.13306959723192,
+  "3": 161.10901292119047,
+  "4": 411.06899371465823
+ },
+ "amplitude_note": "point evaluation at the stated eps (no family-wide claim)",
+ "relabel_log": [
+  "relabelled 2026-11-26T16:29:32Z (metadata only, numbers unchanged): constants and radii certified at the evaluation amplitude only; background enclosures valid on (0, eps]; family-wide scaling unverified, see DERIVATION_H2C.md section 11"
+ ]
+}

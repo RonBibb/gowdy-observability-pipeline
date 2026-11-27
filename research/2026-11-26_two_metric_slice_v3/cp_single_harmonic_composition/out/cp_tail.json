@@ -1,0 +1,66 @@
+{
+ "method": "Route CP: order-3 tail smallness rho_3 at the single-harmonic data (independent enclosure; d plays no role).",
+ "monotone_in_eps": true,
+ "rows": [
+  {
+   "eps": "1/10000",
+   "Z_H3_upper": 0.0006314205911164759,
+   "Z_over_eps_upper": 6.314205911164759,
+   "delta3_lower": 0.0020399725307308336,
+   "rho3_upper": 0.3095240654491878,
+   "rho3_lower": 0.3095240654491877,
+   "tail_radius_lower": 0.0009698963814823833,
+   "margin_1_minus_rho3_lower": 0.690475934550812
+  },
+  {
+   "eps": "3/10000",
+   "Z_H3_upper": 0.0018942619874053547,
+   "Z_over_eps_upper": 6.314206624684515,
+   "delta3_lower": 0.0020399725307308336,
+   "rho3_upper": 0.9285723012783522,
+   "rho3_lower": 0.928572301278352,
+   "tail_radius_lower": 0.000378569494679471,
+   "margin_1_minus_rho3_lower": 0.07142769872164784
+  },
+  {
+   "eps": "31/100000",
+   "Z_H3_upper": 0.001957404070518023,
+   "Z_over_eps_upper": 6.314206679090397,
+   "delta3_lower": 0.0020399725307308336,
+   "rho3_upper": 0.9595247195886357,
+   "rho3_lower": 0.9595247195886355,
+   "tail_radius_lower": 0.00028725303778021137,
+   "margin_1_minus_rho3_lower": 0.040475280411364355
+  },
+  {
+   "eps": "323/1000000",
+   "Z_H3_upper": 0.002039488781052598,
+   "Z_over_eps_upper": 6.314206752484823,
+   "delta3_lower": 0.0020399725307308336,
+   "rho3_upper": 0.9997628646116804,
+   "rho3_lower": 0.9997628646116802,
+   "tail_radius_lower": 2.2211697914346694e-05,
+   "margin_1_minus_rho3_lower": 0.00023713538831967454
+  },
+  {
+   "eps": "3231/10000000",
+   "Z_H3_upper": 0.002040120201914035,
+   "Z_over_eps_upper": 6.31420675306108,
+   "delta3_lower": 0.0020399725307308336,
+   "rho3_upper": 1.0000723888096414,
+   "rho3_lower": 1.000072388809641,
+   "tail_radius_lower": null,
+   "margin_1_minus_rho3_lower": -7.238880964132084e-05
+  },
+  {
+   "eps": "101/312500",
+   "Z_H3_upper": 0.002040751622775645,
+   "Z_over_eps_upper": 6.314206753637515,
+   "delta3_lower": 0.0020399725307308336,
+   "rho3_upper": 1.0003819130076872,
+   "rho3_lower": 1.0003819130076868,
+   "tail_radius_lower": null,
+   "margin_1_minus_rho3_lower": -0.0003819130076870741
+  }
+ ]
+}

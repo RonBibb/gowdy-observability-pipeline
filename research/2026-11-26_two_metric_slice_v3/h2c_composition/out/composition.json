@@ -1,0 +1,63 @@
+{
+ "statement": "At each evaluation amplitude eps (the family-wide form, for every eps' in (0, eps], is in rows[*].family_wide when out/family_wide.json exists): For two solutions with the background's initial orbit position, velocities in the momentum-constraint subspace within r_3(eps) of the background in H^3, configuration-D data O = ((P, Q)(c), lambda_th(c), lambda_th(a)) with c = 2 + d, d in [7849/5000, 7859/5000], and anchor lambda(2, 0): ||Delta(v, p, q, lambda_inf, Pi_inf)||_{H^2 x H^2 x H^3 x H^2 x H^1} <= C_tail [K(eps) ||Delta O||_R + |Delta lambda(2, 0)|], ||Delta O||_R = ||Delta(P, e^{P_bg(c)} Q)(c)||_{H^4} + ||Delta lambda_th(c)||_{H^3} + ||Delta lambda_th(a)||_{H^3}.",
+ "C_tail": "symbolic: the Lipschitz constant of prop:low-velocity-difference (s = 3, v* = 1/2, tau0 = -log 2) on the delta_3-ball; low_velocity_tail.tex gives no value; independent of eps",
+ "rows": [
+  {
+   "evaluation_amplitude": "1/10000",
+   "C3_upper": 42756454481.24178,
+   "K_upper": 171025817928.19516,
+   "K_route1_form_upper": 171543167502.948,
+   "rho3_upper": 0.3181196003280059,
+   "delta3_lower": 0.0020399725307308336,
+   "tail_radius_H3_lower": 0.0009669985799656977,
+   "nonlinear_radius_H3_lower": 1.0397343430668115e-14,
+   "nonlinear_radius_H3_exact": "1429/137438953472000000",
+   "nonlinear_radius_H1_lower": 1.1342763900756836e-10,
+   "ball_radius_H3": 1.0397343430668115e-14,
+   "binding": "nonlinear radius",
+   "family_wide": {
+    "status": "certified (out/family_wide.json, h2c_family.py)",
+    "C3": "C_3(eps') <= 4.275646e+06 / eps' for every eps' in (0, 1/10000]",
+    "K": "K(eps') <= 1.710259e+07 / eps' + 3.228013 for every eps' in (0, 1/10000]",
+    "ball": "H^3 ball of radius 1.039886e-10 eps'",
+    "radius_H3": "r_3(eps') >= 1.039886e-10 eps' for every eps' in (0, 1/10000]",
+    "radius_H1": "r_1(eps') >= 1.134375e-06 eps' for every eps' in (0, 1/10000]"
+   },
+   "eps_C3_at_evaluation_amplitude_upper": 4275645.448124179,
+   "nonlinear_radius_H1_exact": "1903/16777216000000"
+  },
+  {
+   "evaluation_amplitude": "3/10000",
+   "C3_upper": 17045945337.3076,
+   "K_upper": 68183781352.45842,
+   "K_route1_form_upper": 68802752003.693,
+   "rho3_upper": 0.9544144861291283,
+   "delta3_lower": 0.0020399725307308336,
+   "tail_radius_H3_lower": 0.00030445007663022175,
+   "nonlinear_radius_H3_lower": 2.5669578462839126e-14,
+   "nonlinear_radius_H3_exact": "441/17179869184000000",
+   "nonlinear_radius_H1_lower": 3.1399726867675777e-10,
+   "ball_radius_H3": 2.5669578462839126e-14,
+   "binding": "nonlinear radius",
+   "family_wide": {
+    "status": "certified (out/family_wide.json, h2c_family.py)",
+    "C3": "C_3(eps') <= 5.113784e+06 / eps' for every eps' in (0, 3/10000]",
+    "K": "K(eps') <= 2.045514e+07 / eps' + 3.228013 for every eps' in (0, 3/10000]",
+    "ball": "H^3 ball of radius 8.555094e-11 eps'",
+    "radius_H3": "r_3(eps') >= 8.555094e-11 eps' for every eps' in (0, 3/10000]",
+    "radius_H1": "r_1(eps') >= 1.046666e-06 eps' for every eps' in (0, 3/10000]"
+   },
+   "eps_C3_at_evaluation_amplitude_upper": 5113783.601192281,
+   "nonlinear_radius_H1_exact": "1317/4194304000000"
+  }
+ ],
+ "tail_source": "/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/h2_two_harmonic_cert/out/tail_lam0.03.json",
+ "meta": {
+  "platform": "Linux-7.0.0-42-generic-aarch64-with-glibc2.43",
+  "mpmath": "1.3.0",
+  "iv_dps": 40
+ },
+ "rounding_log": [
+  "rounding fixed 2026-11-26T18:24:48Z (metadata only): display strings of upper bounds rounded up, of lower bounds rounded down, from the full-precision directed fields; float(Fraction) lower bounds replaced by the largest float <= the fraction"
+ ]
+}

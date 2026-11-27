@@ -1,0 +1,71 @@
+{
+ "eps": 0.0001,
+ "lam": 0.03,
+ "eta": 3e-06,
+ "K": 64,
+ "n": 256,
+ "d": 1.5707963267948966,
+ "c": 3.5707963267948966,
+ "readings_tail": 2.5137139234272694e-13,
+ "levels": [
+  {
+   "s": 0,
+   "sigma_min": 4.14812295460212e-05,
+   "sigma_min_over_eps": 0.414812295460212,
+   "next": [
+    4.184769105904804e-05,
+    5.4799518391024404e-05,
+    5.5721110489174156e-05
+   ],
+   "C_s_lower_numerical": 13918.349950285023,
+   "mass_above_K_over_2": 0.5211754639325342,
+   "peak_input_mode": 34
+  },
+  {
+   "s": 1,
+   "sigma_min": 3.803350602877141e-05,
+   "sigma_min_over_eps": 0.3803350602877141,
+   "next": [
+    3.8368261062818304e-05,
+    5.255856172650646e-05,
+    5.331387023171397e-05
+   ],
+   "C_s_lower_numerical": 15180.043321614225,
+   "mass_above_K_over_2": 0.5117021884775783,
+   "peak_input_mode": 34
+  },
+  {
+   "s": 2,
+   "sigma_min": 4.055512818316471e-05,
+   "sigma_min_over_eps": 0.4055512818316471,
+   "next": [
+    4.056150873829285e-05,
+    5.759742458288467e-05,
+    5.762575449455299e-05
+   ],
+   "C_s_lower_numerical": 14236.184054999387,
+   "mass_above_K_over_2": 0.7332418704734635,
+   "peak_input_mode": -42
+  },
+  {
+   "s": 3,
+   "sigma_min": 4.4040848820924754e-05,
+   "sigma_min_over_eps": 0.4404084882092475,
+   "next": [
+    4.4040894540695456e-05,
+    6.325633051108437e-05,
+    6.325667262006034e-05
+   ],
+   "C_s_lower_numerical": 13109.426467623263,
+   "mass_above_K_over_2": 0.8660051266717049,
+   "peak_input_mode": -46
+  }
+ ],
+ "control_M2_D_gain_over_eps": 0.4148122955500689,
+ "C3_over_C0_numerical": 0.9418807915053756,
+ "wall_s": 65.54389429092407,
+ "amplitude_note": "point evaluation at the stated eps (no family-wide claim)",
+ "relabel_log": [
+  "relabelled 2026-11-26T16:29:32Z (metadata only, numbers unchanged): constants and radii certified at the evaluation amplitude only; background enclosures valid on (0, eps]; family-wide scaling unverified, see DERIVATION_H2C.md section 11"
+ ]
+}

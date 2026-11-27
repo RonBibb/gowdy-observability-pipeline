@@ -1,0 +1,41 @@
+{
+ "npz": "/mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route6b/exp_K1024_pi2.npz",
+ "eps": 0.0003,
+ "K": 1024,
+ "order_s": 1,
+ "rows": [
+  {
+   "K1": 0,
+   "n_cols": 2046,
+   "order1_Effprime_sigma_min_over_eps2": 4.1639104536911375,
+   "order0_Effprime_sigma_min_over_eps2": 4.163966093458565
+  },
+  {
+   "K1": 2,
+   "n_cols": 2044,
+   "order1_Effprime_sigma_min_over_eps2": 4.164015943360031,
+   "order0_Effprime_sigma_min_over_eps2": 4.164185474113487
+  },
+  {
+   "K1": 4,
+   "n_cols": 2040,
+   "order1_Effprime_sigma_min_over_eps2": 4.164023601470311,
+   "order0_Effprime_sigma_min_over_eps2": 4.164186301608688
+  },
+  {
+   "K1": 64,
+   "n_cols": 1920,
+   "order1_Effprime_sigma_min_over_eps2": 4.16414745722533,
+   "order0_Effprime_sigma_min_over_eps2": 4.164259885773081
+  },
+  {
+   "K1": 512,
+   "n_cols": 1024,
+   "order1_Effprime_sigma_min_over_eps2": 4.168738614249909,
+   "order0_Effprime_sigma_min_over_eps2": 4.168872509872294
+  }
+ ],
+ "norm_v_order1_all_even": 1.161879247221398,
+ "wall_s": 115.23114490509033,
+ "label": "numerically observed (6B's K = 1024 expansion, complex basis, both sectors), order-1 weights <m> on every output row and 1/<k> on inputs; finite sections, so these are upper bounds for the infinite-section minima"
+}

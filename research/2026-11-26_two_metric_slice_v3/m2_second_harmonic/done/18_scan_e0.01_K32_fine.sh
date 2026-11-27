@@ -1,0 +1,1 @@
+cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic && /home/parallels/codex-p344-audit-venv/bin/python -B m2_scan.py 0.01 32 128 out/scan_e0.01_K32_fine.json 0.001,0.003,0.005,0.02,0.05

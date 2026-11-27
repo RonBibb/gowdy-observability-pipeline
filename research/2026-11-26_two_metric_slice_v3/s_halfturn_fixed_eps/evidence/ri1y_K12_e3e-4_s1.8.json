@@ -1,0 +1,77 @@
+{
+ "eps": 0.0003,
+ "K1": 12,
+ "order_s": 1,
+ "taus": [
+  0.99999,
+  0.3
+ ],
+ "e_rho1_upper": 0.025255087994093015,
+ "e_W1_upper": 0.7768733645429758,
+ "eta_over_eps4": {
+  "h": 0.035434769324719825,
+  "W": 1.408241857251421
+ },
+ "n_coords": 22,
+ "float_feasibility": [
+  {
+   "s_over_eps2": 1.8,
+   "float_N_min_eig_over_eps4": 0.20105847297112125,
+   "float_eig_scaled_Gamma_lowest": [
+    5.491596012860526e-10,
+    1.450234748014887e-09,
+    4.537516675040935e-09,
+    7.390229949223041e-09,
+    1.0640338074708882e-08,
+    1.4714009238345843e-08
+   ],
+   "float_eig_min_scaled_Htilde_by_delta": {
+    "0.0": 5.491594529216567e-10,
+    "1e-06": 1.0005492474060272e-06,
+    "0.0001": 0.00010000141145586037,
+    "0.001": 0.000999995419117542,
+    "0.003": 0.0029995708419249833,
+    "0.01": 0.009994126989021745,
+    "0.03": 0.02994612348063489,
+    "0.1": 0.09939710110656727,
+    "0.3": 0.29449223324733054,
+    "1.0": 0.6800061561116305,
+    "3.0": -1.1532140329181617,
+    "10.0": -24.460052084745847
+   },
+   "delta_largest_with_eigmin_ge_0.9delta": 0.3
+  }
+ ],
+ "results": [
+  {
+   "s_over_eps2": 1.8,
+   "N_positive_certified": true,
+   "ub_ldl_certified_pd": false,
+   "ub_ldl_pivot_lower_min": -39.55045528333828,
+   "ub_ldl_npivots": 33,
+   "ub_info_eig_min_midpoint": -2.5143096757550003,
+   "gershgorin_shift_scaled_max": 125.59490462069135,
+   "gershgorin_shift_scaled_mean": 14.21916996026163,
+   "Gamma_scaled_radius_max": 10.612281296737128,
+   "float_Gamma_inside_enclosure_fraction": 1.0,
+   "float_Gamma_max_excess_scaled": -0.0005142396228187024,
+   "delta": 0.3,
+   "ldl_certified_pd": false,
+   "ldl_pivot_lower_min": -0.7557145716517238,
+   "ldl_npivots": 10,
+   "info_eig_min_scaled_midpoint": 0.17007772834631318,
+   "max_halfwidth_scaled": 13.580012030458242,
+   "wall_s": 435.7670338153839
+  }
+ ],
+ "ncell_quarter": 48000,
+ "exact_trig_cell_integrals": true,
+ "nu1_mags": {
+  "Pg": 0.745758177844988,
+  "Ph": 0.35502934998476837,
+  "Qg": 0.08140756318184256,
+  "Qh": 0.728291129055315
+ },
+ "wall_s": 435.7752683162689,
+ "label": "interval-certified (RI at order 1 in the (y, y') form, low modes exact, LDL* decision); see docstring"
+}

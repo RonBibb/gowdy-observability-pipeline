@@ -1,0 +1,141 @@
+{
+ "eps": 0.0001,
+ "Kmax": 2048,
+ "assembly_s": 39.72196340560913,
+ "rows": [
+  {
+   "Kp": 128,
+   "Delta_O": 0.03152644552039193,
+   "Delta_O_maximizer": {
+    "P_fraction_L2": 1.132465279160602e-06,
+    "k_centroid_L2": 2.3833353499475862,
+    "readings_s3_check": 0.9999999999999998
+   },
+   "C_G0": 24.37278246236621,
+   "C_G0_maximizer": {
+    "P_fraction_L2": 0.6068711330835644,
+    "k_centroid_L2": 2.000000999026572,
+    "readings_s3_check": 1.0000000000000002
+   },
+   "C_v_F0": 24.37278267183715,
+   "C_v_F0_maximizer": {
+    "P_fraction_L2": 0.6069407505630493,
+    "k_centroid_L2": 2.0000009497061835,
+    "readings_s3_check": 1.0000000000000002
+   },
+   "wall_s": 0.038085222244262695
+  },
+  {
+   "Kp": 256,
+   "Delta_O": 0.031526572784965456,
+   "Delta_O_maximizer": {
+    "P_fraction_L2": 1.1324642457745159e-06,
+    "k_centroid_L2": 2.3833436930728444,
+    "readings_s3_check": 1.0
+   },
+   "C_G0": 24.372782462366313,
+   "C_G0_maximizer": {
+    "P_fraction_L2": 0.6068711332047813,
+    "k_centroid_L2": 2.0000009990272747,
+    "readings_s3_check": 0.9999999999999993
+   },
+   "C_v_F0": 24.372782671837243,
+   "C_v_F0_maximizer": {
+    "P_fraction_L2": 0.6069407506813316,
+    "k_centroid_L2": 2.0000009497068523,
+    "readings_s3_check": 0.9999999999999993
+   },
+   "wall_s": 0.10348749160766602
+  },
+  {
+   "Kp": 512,
+   "Delta_O": 0.04694021137765402,
+   "Delta_O_maximizer": {
+    "P_fraction_L2": 9.794976817536165e-06,
+    "k_centroid_L2": 107.80708661079203,
+    "readings_s3_check": 0.9999999999999936
+   },
+   "C_G0": 24.372782462366324,
+   "C_G0_maximizer": {
+    "P_fraction_L2": 0.6068711332190466,
+    "k_centroid_L2": 2.0000009990273573,
+    "readings_s3_check": 0.9999999999999989
+   },
+   "C_v_F0": 24.372782671837264,
+   "C_v_F0_maximizer": {
+    "P_fraction_L2": 0.6069407506952568,
+    "k_centroid_L2": 2.000000949706931,
+    "readings_s3_check": 0.9999999999999991
+   },
+   "wall_s": 0.38995885848999023
+  },
+  {
+   "Kp": 1024,
+   "Delta_O": 0.1313213143291354,
+   "Delta_O_maximizer": {
+    "P_fraction_L2": 3.4968598169020383e-06,
+    "k_centroid_L2": 293.5873545219896,
+    "readings_s3_check": 1.0000000000000233
+   },
+   "C_G0": 24.372782462366324,
+   "C_G0_maximizer": {
+    "P_fraction_L2": 0.6068711332212119,
+    "k_centroid_L2": 2.0000009990273697,
+    "readings_s3_check": 0.9999999999999989
+   },
+   "C_v_F0": 24.372782671837264,
+   "C_v_F0_maximizer": {
+    "P_fraction_L2": 0.6069407506973712,
+    "k_centroid_L2": 2.000000949706943,
+    "readings_s3_check": 0.9999999999999989
+   },
+   "wall_s": 1.2900068759918213
+  },
+  {
+   "Kp": 1536,
+   "Delta_O": 0.2389510486573609,
+   "Delta_O_maximizer": {
+    "P_fraction_L2": 1.6438928895565227e-06,
+    "k_centroid_L2": 417.4807857328178,
+    "readings_s3_check": 0.999999999999933
+   },
+   "C_G0": 24.372782462366324,
+   "C_G0_maximizer": {
+    "P_fraction_L2": 0.6068711332215354,
+    "k_centroid_L2": 2.000000999027372,
+    "readings_s3_check": 0.9999999999999989
+   },
+   "C_v_F0": 24.372782671837264,
+   "C_v_F0_maximizer": {
+    "P_fraction_L2": 0.6069407506976878,
+    "k_centroid_L2": 2.000000949706945,
+    "readings_s3_check": 0.9999999999999989
+   },
+   "wall_s": 2.2290360927581787
+  },
+  {
+   "Kp": 2048,
+   "Delta_O": 0.31948249277946605,
+   "Delta_O_maximizer": {
+    "P_fraction_L2": 1.0640345168988465e-06,
+    "k_centroid_L2": 494.5792479808615,
+    "readings_s3_check": 0.9999999999999151
+   },
+   "C_G0": 24.37278246236633,
+   "C_G0_maximizer": {
+    "P_fraction_L2": 0.6068711332216008,
+    "k_centroid_L2": 2.0000009990273724,
+    "readings_s3_check": 0.9999999999999991
+   },
+   "C_v_F0": 24.372782671837264,
+   "C_v_F0_maximizer": {
+    "P_fraction_L2": 0.6069407506977521,
+    "k_centroid_L2": 2.000000949706945,
+    "readings_s3_check": 0.9999999999999989
+   },
+   "wall_s": 1.850304126739502
+  }
+ ],
+ "doc": "Route S, S-b: the readings-side defect Delta_O on large bands, sector E, from 6B's second-order expansion.",
+ "check_G0PiPO0_minus_F0_max": 2.9103830456733704e-11
+}

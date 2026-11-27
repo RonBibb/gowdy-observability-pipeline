@@ -1,0 +1,34 @@
+{
+ "label": "6B_case9_O_K1024",
+ "eps": 0.0003,
+ "n": 2144,
+ "velocity_norms": {
+  "H0": 0.9999999999999982,
+  "H3": 482701975.0324404
+ },
+ "readings_s3": 268.738521366411,
+ "readings_s3_channels": {
+  "OP": 110.06003278954068,
+  "OQ": 11.258155000073598,
+  "Rc": 165.05444319120173,
+  "Ra": 180.93497941914623,
+  "Lc": 7.093204896263992e-16
+ },
+ "readings_s0": 6.008159117233923e-07,
+ "gain_s0_D": 6.008159117233934e-07,
+ "gain_s3_per_H3": 5.567379776068872e-07,
+ "dv_H2_full": 126.54872741944608,
+ "dv_H2_F0": 126.61975429369944,
+ "ratio_v": 0.47089909840987576,
+ "ratio_v_F0": 0.471163395742064,
+ "defect_F": 0.008078675160798698,
+ "defect_O": 0.42259418886531697,
+ "defect_D": 0.4222994745276837,
+ "F_eps_minus_F0_per_unit_H3": 4.497705270766061e-09,
+ "constraint_defect": 1.878576140200189e-17,
+ "wall_readings_s": 94.69301271438599,
+ "wall_fields_s": 76.11410927772522,
+ "gain_6B_saved": 6.008159712643533e-07,
+ "imag_part_rel": 6.13502599270604e-17,
+ "source": "/media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v2/route6b_pi2_floor/weakest_directions.json"
+}

@@ -1,0 +1,39 @@
+{
+ "control": [
+  {
+   "eps": "1/10000",
+   "s1": {
+    "radius_h2c": 3.13720703125e-08,
+    "radius_route1": 3.13720703125e-08,
+    "L_h2c": 124.95821920743951,
+    "L_route1": 124.95821920743951
+   },
+   "s3": {
+    "radius_h2c": 6.830692291259766e-11,
+    "radius_route1": 6.830692291259766e-11,
+    "L_h2c": 317.7009268693637,
+    "L_route1": 317.7009268693637
+   }
+  },
+  {
+   "eps": "3/10000",
+   "s1": {
+    "radius_h2c": 8.953857421875e-08,
+    "radius_route1": 8.953857421875e-08,
+    "L_h2c": 125.28646567364387,
+    "L_route1": 125.28646567364387
+   },
+   "s3": {
+    "radius_h2c": 8.112192153930664e-11,
+    "radius_route1": 8.112192153930664e-11,
+    "L_h2c": 319.9061349350354,
+    "L_route1": 319.9061349350354
+   }
+  }
+ ],
+ "wall_seconds": 20.762834548950195,
+ "amplitude_note": "point evaluation at the stated eps (no family-wide claim)",
+ "relabel_log": [
+  "relabelled 2026-11-26T16:29:32Z (metadata only, numbers unchanged): constants and radii certified at the evaluation amplitude only; background enclosures valid on (0, eps]; family-wide scaling unverified, see DERIVATION_H2C.md section 11"
+ ]
+}

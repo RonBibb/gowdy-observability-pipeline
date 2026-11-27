@@ -1,0 +1,1 @@
+cd /media/psf/line-e-boundary-state-paper/research/2026-11-26_two_metric_slice_v3/m2_second_harmonic && M2_STOP_AT_EPOCH=1795698720 /home/parallels/codex-p344-audit-venv/bin/python -B m2_scan.py 0.01 128 512 out/scan_e0.01_K128.json 0,0.3,0.03

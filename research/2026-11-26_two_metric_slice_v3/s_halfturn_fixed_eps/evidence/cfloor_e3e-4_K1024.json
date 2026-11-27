@@ -1,0 +1,80 @@
+{
+ "eps": 0.0003,
+ "K": 1024,
+ "assembly_s": 3.4880168437957764,
+ "rows": [
+  {
+   "subset": "all",
+   "n_rows": 8213,
+   "sigma_min": 6.008159345298212e-07,
+   "sigma_min_over_eps2": 6.675732605886904,
+   "sigma_2_over_eps2": 7.987017938379722,
+   "weakest_P_fraction": 3.5860368319131276e-05,
+   "weakest_k_centroid": 741.1224675436856,
+   "weakest_even_fraction": 0.9999999024745837,
+   "check_direct_norm": 6.6757326055960435,
+   "wall_s": 8.842476606369019
+  },
+  {
+   "subset": "odd+evenRa",
+   "n_rows": 5131,
+   "sigma_min": 3.747567408235211e-07,
+   "sigma_min_over_eps2": 4.163963786928013,
+   "sigma_2_over_eps2": 4.165254062627771,
+   "weakest_P_fraction": 1.7425718005403207e-05,
+   "weakest_k_centroid": 422.71143537380027,
+   "weakest_even_fraction": 0.9999999024748145,
+   "check_direct_norm": 4.163963786172502,
+   "wall_s": 7.177576541900635
+  },
+  {
+   "subset": "odd+evenRa+P",
+   "n_rows": 7185,
+   "sigma_min": 6.00815892866373e-07,
+   "sigma_min_over_eps2": 6.675732142959701,
+   "sigma_2_over_eps2": 7.987016826284713,
+   "weakest_P_fraction": 3.5860385753095915e-05,
+   "weakest_k_centroid": 741.1225344570857,
+   "weakest_even_fraction": 0.9999999024745911,
+   "check_direct_norm": 6.675732142989724,
+   "wall_s": 8.003565073013306
+  },
+  {
+   "subset": "no_even_Rc",
+   "n_rows": 7186,
+   "sigma_min": 4.106376838817399e-07,
+   "sigma_min_over_eps2": 4.562640932019333,
+   "sigma_2_over_eps2": 5.493403760898309,
+   "weakest_P_fraction": 3.2227732666750106e-05,
+   "weakest_k_centroid": 724.0655259787992,
+   "weakest_even_fraction": 0.9999999024743809,
+   "check_direct_norm": 4.562640932407357,
+   "wall_s": 8.32613205909729
+  },
+  {
+   "subset": "no_even_Ra",
+   "n_rows": 7186,
+   "sigma_min": 4.696267338164187e-07,
+   "sigma_min_over_eps2": 5.218074820182431,
+   "sigma_2_over_eps2": 6.815934292943272,
+   "weakest_P_fraction": 3.5858516483871765e-05,
+   "weakest_k_centroid": 741.11534418286,
+   "weakest_even_fraction": 0.9999999024743297,
+   "check_direct_norm": 5.2180748204581775,
+   "wall_s": 8.627482175827026
+  },
+  {
+   "subset": "no_even_OQ_Lc",
+   "n_rows": 7185,
+   "sigma_min": 6.00815892866373e-07,
+   "sigma_min_over_eps2": 6.675732142959701,
+   "sigma_2_over_eps2": 7.987016826284713,
+   "weakest_P_fraction": 3.5860385753095915e-05,
+   "weakest_k_centroid": 741.1225344570857,
+   "weakest_even_fraction": 0.9999999024745911,
+   "check_direct_norm": 6.675732142989724,
+   "wall_s": 8.596492767333984
+  }
+ ],
+ "doc": "Route S, S-c route: which reading channels carry the floor of the expanded operator at d = pi/2?"
+}

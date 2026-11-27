@@ -1,0 +1,35 @@
+{
+ "point": {
+  "lam": "3/100",
+  "eps": "1/10000",
+  "d": "pi/2"
+ },
+ "nbox": 1024,
+ "second_order_json": "out/bf_second_order_pi2.json",
+ "box_jet_bound_V_units": [
+  9.612492522447427e-07,
+  4.414599399409685e-06,
+  2.101838578322605e-05,
+  0.00010518592085846982
+ ],
+ "sup_Delta_upper": [
+  8.718346446365818e-05,
+  0.0001763832994773255,
+  0.00036714397223530757,
+  0.000807582033340572
+ ],
+ "sup_dn_upper": [
+  0.0014723914243311709,
+  0.0063871299403179226,
+  0.061498984042481206,
+  1.0380536637406161
+ ],
+ "N_nu_c_upper": [
+  4.550428102756711,
+  20.977894538202722,
+  239.24600616880426
+ ],
+ "min_V_sq_lower": 0.002241923277207845,
+ "wall_seconds": 8.47655177116394,
+ "label": "interval-certified (explicit second-order background, remainder beyond second order bounded through H2C's B^m bootstrap; mean-value form; outward-rounded TJ jets on 1024 theta-boxes)"
+}

@@ -1,0 +1,29 @@
+{
+ "npz": "/mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route6b/exp_K1024_pi2.npz",
+ "eps": 0.0001,
+ "K": 1024,
+ "order_s": 1,
+ "rows": [
+  {
+   "K1": 0,
+   "n_cols": 2046,
+   "order1_Effprime_sigma_min_over_eps2": 4.164544966395416,
+   "order0_Effprime_sigma_min_over_eps2": 4.164357866304151
+  },
+  {
+   "K1": 2,
+   "n_cols": 2044,
+   "order1_Effprime_sigma_min_over_eps2": 4.165466937497031,
+   "order0_Effprime_sigma_min_over_eps2": 4.167020965969463
+  },
+  {
+   "K1": 64,
+   "n_cols": 1920,
+   "order1_Effprime_sigma_min_over_eps2": 4.166700435800752,
+   "order0_Effprime_sigma_min_over_eps2": 4.167724280608727
+  }
+ ],
+ "norm_v_order1_all_even": 1.161879247221398,
+ "wall_s": 85.6806468963623,
+ "label": "numerically observed (6B's K = 1024 expansion, complex basis, both sectors), order-1 weights <m> on every output row and 1/<k> on inputs; finite sections, so these are upper bounds for the infinite-section minima"
+}

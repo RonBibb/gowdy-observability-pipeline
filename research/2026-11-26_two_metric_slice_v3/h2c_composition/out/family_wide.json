@@ -1,0 +1,490 @@
+{
+ "method": "Route H2C: family-wide certificates on (0, eps_max] for C_s, the radii and the s = 3 composition.",
+ "rows": [
+  {
+   "eps_interval": "(0, 1/10000]",
+   "control_point_C_equals_stored": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "control_scaled_at_eps_max": [
+    32.6035778771497,
+    999.5956515198626,
+    53628.082525453916,
+    4275645.448124179
+   ],
+   "eps_C_family_enclosure": [
+    [
+     32.60234016558107,
+     32.6035778771497
+    ],
+    [
+     999.5654060486968,
+     999.5956515198626
+    ],
+    [
+     53626.48859195884,
+     53628.082525453916
+    ],
+    [
+     4275518.643884628,
+     4275645.448124179
+    ]
+   ],
+   "U_s": [
+    32.6035778771497,
+    999.5956515198626,
+    53628.082525453916,
+    4275645.448124179
+   ],
+   "C_family_statement": [
+    "C_0(eps') <= 3.260358e+01 / eps' for every eps' in (0, 1/10000]",
+    "C_1(eps') <= 9.995957e+02 / eps' for every eps' in (0, 1/10000]",
+    "C_2(eps') <= 5.362809e+04 / eps' for every eps' in (0, 1/10000]",
+    "C_3(eps') <= 4.275646e+06 / eps' for every eps' in (0, 1/10000]"
+   ],
+   "ladder": [
+    {
+     "k": 0,
+     "eps": 9.999999999999999e-05,
+     "eps_C": [
+      32.6035778771497,
+      999.5956515198628,
+      53628.082525453916,
+      4275645.448124179
+     ]
+    },
+    {
+     "k": 1,
+     "eps": 4.9999999999999996e-05,
+     "eps_C": [
+      32.60295902136539,
+      999.5805287842719,
+      53627.28555870639,
+      4275582.046004404
+     ]
+    },
+    {
+     "k": 2,
+     "eps": 2.4999999999999998e-05,
+     "eps_C": [
+      32.60264959347324,
+      999.5729674164827,
+      53626.88707533262,
+      4275550.344944517
+     ]
+    },
+    {
+     "k": 3,
+     "eps": 1.2499999999999999e-05,
+     "eps_C": [
+      32.602494879527164,
+      999.5691867325893,
+      53626.68783364574,
+      4275534.4944145745
+     ]
+    },
+    {
+     "k": 4,
+     "eps": 6.2499999999999995e-06,
+     "eps_C": [
+      32.60241752255412,
+      999.567296390643,
+      53626.5882128023,
+      4275526.569149602
+     ]
+    },
+    {
+     "k": 5,
+     "eps": 3.1249999999999997e-06,
+     "eps_C": [
+      32.6023788440676,
+      999.56635121967,
+      53626.538402380575,
+      4275522.606517117
+     ]
+    },
+    {
+     "k": 6,
+     "eps": 1.5624999999999999e-06,
+     "eps_C": [
+      32.60235950482434,
+      999.5658786341835,
+      53626.51349716972,
+      4275520.625200873
+     ]
+    },
+    {
+     "k": 7,
+     "eps": 7.812499999999999e-07,
+     "eps_C": [
+      32.602349835202716,
+      999.5656423414404,
+      53626.501044564284,
+      4275519.634542752
+     ]
+    },
+    {
+     "k": 8,
+     "eps": 3.9062499999999997e-07,
+     "eps_C": [
+      32.6023450003919,
+      999.5655241950687,
+      53626.49481826157,
+      4275519.139213691
+     ]
+    },
+    {
+     "k": 9,
+     "eps": 1.9531249999999998e-07,
+     "eps_C": [
+      32.60234258298649,
+      999.5654651218829,
+      53626.49170511022,
+      4275518.891549161
+     ]
+    },
+    {
+     "k": 10,
+     "eps": 9.765624999999999e-08,
+     "eps_C": [
+      32.60234137428379,
+      999.5654355852901,
+      53626.49014853453,
+      4275518.767716896
+     ]
+    },
+    {
+     "k": 11,
+     "eps": 4.8828124999999996e-08,
+     "eps_C": [
+      32.60234076993243,
+      999.5654208169935,
+      53626.4893702467,
+      4275518.705800762
+     ]
+    },
+    {
+     "k": 12,
+     "eps": 2.4414062499999998e-08,
+     "eps_C": [
+      32.602340467756754,
+      999.5654134328454,
+      53626.48898110278,
+      4275518.674842697
+     ]
+    }
+   ],
+   "radius": {
+    "s1": {
+     "r_max": "363/3200000000000",
+     "r_max_float": 1.1343749999999999e-10,
+     "Phi_upper": 440.7974043605814,
+     "rhohat": "363/320000000",
+     "rhohat_float": 1.1343749999999998e-06,
+     "statement": "r_1(eps') >= 1.134375e-06 eps' for every eps' in (0, 1/10000]"
+    },
+    "s3": {
+     "r_max": "1363/131072000000000000",
+     "r_max_float": 1.039886474609375e-14,
+     "Phi_upper": 1124.1460102897465,
+     "rhohat": "1363/13107200000000",
+     "rhohat_float": 1.039886474609375e-10,
+     "statement": "r_3(eps') >= 1.039886e-10 eps' for every eps' in (0, 1/10000]"
+    }
+   },
+   "composition": {
+    "K_family": "K(eps') <= 1.710259e+07 / eps' + 3.228013 for every eps' in (0, 1/10000]",
+    "ball": "H^3 ball of radius 1.039886e-10 eps'",
+    "tail_radius_lower": 0.0009669985799656977,
+    "rho3_upper": 0.3181196003280059,
+    "binding": "nonlinear radius (rhohat eps_max << tail radius)",
+    "C_tail_TC": 20.69,
+    "end_to_end": "C_tail K(eps') <= 20.69 (1.710259e+07/eps' + 3.228013) for every eps' in (0, 1/10000] (sum of the five field norms; TC)",
+    "K_family_coefficient_exact_upper": "4590939342246153/268435456"
+   },
+   "ends": {
+    "eps -> 0 (continuous extension)": {
+     "nonlinear_radius": "rhohat_3 eps -> 0: b(eps) >= eps/U_3 -> 0 (the configuration-D inverse degenerates)",
+     "tail_radius_lower": 0.0010199862653654168,
+     "tail_margin_1_minus_rho3": 1.0,
+     "cell_inequality": "ratio -> infinity (RHS -> 0)",
+     "binding": "nonlinear radius (linear constant b = 1/C_3)"
+    },
+    "eps = 1/10000": {
+     "nonlinear_radius_lower": 1.039886474609375e-14,
+     "tail_radius_lower": 0.0009669985799656977,
+     "tail_margin_1_minus_rho3": 0.681880399671994,
+     "ratio_tail_to_nonlinear": 92990783472.6808,
+     "bootstrap_margin_Dstar_over_Dmax": 1.9999999999992215,
+     "cell_inequality_ratio": 308.1262144887802,
+     "binding": "nonlinear radius: variation of the derivative reaches b/2 = 1/(2 C_3); the bootstrap and the tail margin are slack"
+    }
+   },
+   "referee_tail_control": {
+    "h2_box_rho3_upper": 0.3181196003280059,
+    "referee_box_rho3_upper": 0.31811960032800585,
+    "rel_diff": 1.7449773976209436e-16,
+    "referee_Z_over_eps_upper": 6.592561230793179,
+    "tail_radius_family": "tail radius >= delta_3 (1 - (6.592562e+00 eps'/delta_3)^2)^(1/2)/a for eps' in (0, 1/10000]"
+   },
+   "eps_C_at_zero_upper": [
+    32.60234016558108,
+    999.565406048697,
+    53626.488591958856,
+    4275518.64388463
+   ],
+   "h2_cell_ratio": 308.1262144887802
+  },
+  {
+   "eps_interval": "(0, 3/10000]",
+   "control_point_C_equals_stored": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "control_scaled_at_eps_max": [
+    33.47832166286864,
+    1077.5828435397896,
+    60875.144895137775,
+    5113783.60119228
+   ],
+   "eps_C_family_enclosure": [
+    [
+     33.47456233407813,
+     33.47832166286864
+    ],
+    [
+     1077.4865208855094,
+     1077.5828435397896
+    ],
+    [
+     60869.79834653119,
+     60875.144895137775
+    ],
+    [
+     5113335.469018914,
+     5113783.60119228
+    ]
+   ],
+   "U_s": [
+    33.47832166286864,
+    1077.5828435397896,
+    60875.144895137775,
+    5113783.60119228
+   ],
+   "C_family_statement": [
+    "C_0(eps') <= 3.347833e+01 / eps' for every eps' in (0, 3/10000]",
+    "C_1(eps') <= 1.077583e+03 / eps' for every eps' in (0, 3/10000]",
+    "C_2(eps') <= 6.087515e+04 / eps' for every eps' in (0, 3/10000]",
+    "C_3(eps') <= 5.113784e+06 / eps' for every eps' in (0, 3/10000]"
+   ],
+   "ladder": [
+    {
+     "k": 0,
+     "eps": 0.0003,
+     "eps_C": [
+      33.47832166286864,
+      1077.5828435397896,
+      60875.14489513778,
+      5113783.601192281
+     ]
+    },
+    {
+     "k": 1,
+     "eps": 0.00015,
+     "eps_C": [
+      33.47644199847339,
+      1077.5346822125814,
+      60872.471620834476,
+      5113559.535105598
+     ]
+    },
+    {
+     "k": 2,
+     "eps": 7.5e-05,
+     "eps_C": [
+      33.475502166275774,
+      1077.5106015490287,
+      60871.134983682845,
+      5113447.502062256
+     ]
+    },
+    {
+     "k": 3,
+     "eps": 3.75e-05,
+     "eps_C": [
+      33.47503225017696,
+      1077.498561217265,
+      60870.46666510703,
+      5113391.4855405865
+     ]
+    },
+    {
+     "k": 4,
+     "eps": 1.875e-05,
+     "eps_C": [
+      33.474797292127555,
+      1077.4925410513863,
+      60870.132505819114,
+      5113363.477279751
+     ]
+    },
+    {
+     "k": 5,
+     "eps": 9.375e-06,
+     "eps_C": [
+      33.47467981310285,
+      1077.4895309684478,
+      60869.96542617516,
+      5113349.473149333
+     ]
+    },
+    {
+     "k": 6,
+     "eps": 4.6875e-06,
+     "eps_C": [
+      33.4746210735905,
+      1077.4880259269787,
+      60869.881886353185,
+      5113342.471084124
+     ]
+    },
+    {
+     "k": 7,
+     "eps": 2.34375e-06,
+     "eps_C": [
+      33.47459170383432,
+      1077.4872734062444,
+      60869.840116442196,
+      5113338.9700515205
+     ]
+    },
+    {
+     "k": 8,
+     "eps": 1.171875e-06,
+     "eps_C": [
+      33.47457701895624,
+      1077.486897145877,
+      60869.8192314867,
+      5113337.219535219
+     ]
+    },
+    {
+     "k": 9,
+     "eps": 5.859375e-07,
+     "eps_C": [
+      33.47456967651719,
+      1077.4867090156936,
+      60869.80878900896,
+      5113336.344277067
+     ]
+    },
+    {
+     "k": 10,
+     "eps": 2.9296875e-07,
+     "eps_C": [
+      33.47456600529767,
+      1077.4866149506017,
+      60869.80356777008,
+      5113335.906647991
+     ]
+    },
+    {
+     "k": 11,
+     "eps": 1.46484375e-07,
+     "eps_C": [
+      33.47456416968791,
+      1077.4865679180557,
+      60869.80095715065,
+      5113335.6878334535
+     ]
+    },
+    {
+     "k": 12,
+     "eps": 7.32421875e-08,
+     "eps_C": [
+      33.474563251883026,
+      1077.4865444017828,
+      60869.79965184093,
+      5113335.578426184
+     ]
+    }
+   ],
+   "radius": {
+    "s1": {
+     "r_max": "157/500000000000",
+     "r_max_float": 3.1399999999999995e-10,
+     "Phi_upper": 443.23891747499766,
+     "rhohat": "157/150000000",
+     "rhohat_float": 1.0466666666666665e-06,
+     "statement": "r_1(eps') >= 1.046666e-06 eps' for every eps' in (0, 3/10000]"
+    },
+    "s3": {
+     "r_max": "841/32768000000000000",
+     "r_max_float": 2.5665283203125e-14,
+     "Phi_upper": 1142.5298604964037,
+     "rhohat": "841/9830400000000",
+     "rhohat_float": 8.555094401041667e-11,
+     "statement": "r_3(eps') >= 8.555094e-11 eps' for every eps' in (0, 3/10000]"
+    }
+   },
+   "composition": {
+    "K_family": "K(eps') <= 2.045514e+07 / eps' + 3.228013 for every eps' in (0, 3/10000]",
+    "ball": "H^3 ball of radius 8.555094e-11 eps'",
+    "tail_radius_lower": 0.00030445007663022175,
+    "rho3_upper": 0.9544144861291283,
+    "binding": "nonlinear radius (rhohat eps_max << tail radius)",
+    "C_tail_TC": 20.89,
+    "end_to_end": "C_tail K(eps') <= 20.89 (2.045514e+07/eps' + 3.228013) for every eps' in (0, 3/10000] (sum of the five field norms; TC)",
+    "K_family_coefficient_exact_upper": "5490883331485487/268435456"
+   },
+   "ends": {
+    "eps -> 0 (continuous extension)": {
+     "nonlinear_radius": "rhohat_3 eps -> 0: b(eps) >= eps/U_3 -> 0 (the configuration-D inverse degenerates)",
+     "tail_radius_lower": 0.0010199862653654168,
+     "tail_margin_1_minus_rho3": 1.0,
+     "cell_inequality": "ratio -> infinity (RHS -> 0)",
+     "binding": "nonlinear radius (linear constant b = 1/C_3)"
+    },
+    "eps = 3/10000": {
+     "nonlinear_radius_lower": 2.5665283203125e-14,
+     "tail_radius_lower": 0.00030445007663022175,
+     "tail_margin_1_minus_rho3": 0.04558551387087172,
+     "ratio_tail_to_nonlinear": 11862330690.866951,
+     "bootstrap_margin_Dstar_over_Dmax": 1.9999999999980693,
+     "cell_inequality_ratio": 102.0601986547073,
+     "binding": "nonlinear radius: variation of the derivative reaches b/2 = 1/(2 C_3); the bootstrap and the tail margin are slack"
+    }
+   },
+   "referee_tail_control": {
+    "h2_box_rho3_upper": 0.9544144861291283,
+    "referee_box_rho3_upper": 0.9544144861291282,
+    "rel_diff": 1.1632503914813257e-16,
+    "referee_Z_over_eps_upper": 6.592945895060338,
+    "tail_radius_family": "tail radius >= delta_3 (1 - (6.592946e+00 eps'/delta_3)^2)^(1/2)/a for eps' in (0, 3/10000]"
+   },
+   "eps_C_at_zero_upper": [
+    33.47456233407814,
+    1077.48652088551,
+    60869.798346531206,
+    5113335.469018916
+   ],
+   "h2_cell_ratio": 102.0601986547073
+  }
+ ],
+ "C_family": "CERTIFIED: for every eps' in (0, 1/10000]: eps' C_s(eps') <= [32.6035778771497, 999.5956515198626, 53628.082525453916, 4275645.448124179]; for every eps' in (0, 3/10000]: eps' C_s(eps') <= [33.47832166286864, 1077.5828435397896, 60875.144895137775, 5113783.60119228] (s = 0..3)",
+ "radius_family": "CERTIFIED (assuming smoothness of the H^s flow): r_1(eps') >= 1.134375e-06 eps' for every eps' in (0, 1/10000]; r_3(eps') >= 1.039886e-10 eps' for every eps' in (0, 1/10000]; r_1(eps') >= 1.046666e-06 eps' for every eps' in (0, 3/10000]; r_3(eps') >= 8.555094e-11 eps' for every eps' in (0, 3/10000]",
+ "wall_seconds": 146.3281466960907,
+ "meta": {
+  "platform": "Linux-7.0.0-42-generic-aarch64-with-glibc2.43",
+  "mpmath": "1.3.0",
+  "iv_dps": 40
+ },
+ "rounding_log": [
+  "rounding fixed 2026-11-26T18:24:48Z (metadata only): display strings of upper bounds rounded up, of lower bounds rounded down, from the full-precision directed fields; float(Fraction) lower bounds replaced by the largest float <= the fraction"
+ ]
+}

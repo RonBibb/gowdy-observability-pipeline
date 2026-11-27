@@ -1,0 +1,112 @@
+{
+ "eps_tag": "3e-4",
+ "K0": 256,
+ "kappa_true_lower": 0.41580324203444413,
+ "kappa_leading_lower": 0.4199176535195742,
+ "khat_leading_lower": [
+  0.4199176535195742,
+  0.20073225593140492,
+  0.22515366777112797,
+  0.07987100777738289
+ ],
+ "khat_true_lower": [
+  0.41580324203444413,
+  0.05284654471308949,
+  0.0026339095710743326,
+  2.7108769284545174e-06
+ ],
+ "C_s_conditional_upper": [
+  111594.40554289562,
+  6804699.031997908,
+  1830655616.3298192,
+  42611851003436.695
+ ],
+ "C3_over_C0": 381845763.6485835,
+ "C_s_if_remainder_negligible_upper": [
+  111594.40554289562,
+  2196232.3739730115,
+  40272623.679669246,
+  1931836210.12426
+ ],
+ "khat_direct_true_lower": [
+  0.41580324203444413,
+  0.1987394951160066,
+  0.22281127096864276,
+  0.07899193035901411
+ ],
+ "C_s_direct_true_upper": [
+  111594.40554289562,
+  2212745.063869225,
+  40653885.39949588,
+  1952524611.882695
+ ],
+ "C3_over_C0_direct_true": 17496.617347293155,
+ "C_s_at_band_values_upper": [
+  111594.40554289562,
+  1172304.8146741006,
+  18188998.468936574,
+  653998632.0142063
+ ],
+ "band_kg_used": [
+  0.5307,
+  0.532,
+  0.2686
+ ],
+ "levels": [
+  {
+   "s": 1,
+   "K0": 256,
+   "e_Q_cert": 0.03995163156911041,
+   "sigma_D_float": 0.48146709062476484,
+   "ell_float": 0.004654471657135856,
+   "khat_leading_lower": 0.20073225593140492,
+   "a_s_upper": 0.04948938470113205,
+   "b_s_upper": 1.8619254494572794,
+   "khat_true_lower": 0.05284654471308949,
+   "lemma_files": [
+    "out/lemma_leading_pi2_e3e-4_N640.json",
+    "out/lemma_leading_d1.5698_e3e-4_N640.json",
+    "out/lemma_leading_d1.5718_e3e-4_N640.json"
+   ]
+  },
+  {
+   "s": 2,
+   "K0": 256,
+   "e_Q_cert": 0.08092532183020862,
+   "sigma_D_float": 0.5538221472367287,
+   "ell_float": 0.00931712990537429,
+   "khat_leading_lower": 0.22515366777112797,
+   "a_s_upper": 0.05799419042124519,
+   "b_s_upper": 62.46439497605868,
+   "khat_true_lower": 0.0026339095710743326,
+   "lemma_files": [
+    "out/lemma_leading_pi2_e3e-4_N640.json",
+    "out/lemma_leading_d1.5698_e3e-4_N640.json",
+    "out/lemma_leading_d1.5718_e3e-4_N640.json"
+   ]
+  },
+  {
+   "s": 3,
+   "K0": 256,
+   "e_Q_cert": 0.12296778963683014,
+   "sigma_D_float": 0.20383060106927156,
+   "ell_float": 0.013989194337968865,
+   "khat_leading_lower": 0.07987100777738289,
+   "a_s_upper": 0.07320118517074313,
+   "b_s_upper": 2459.3929955766193,
+   "khat_true_lower": 2.7108769284545174e-06,
+   "lemma_files": [
+    "out/lemma_leading_pi2_e3e-4_N640.json",
+    "out/lemma_leading_d1.5698_e3e-4_N640.json",
+    "out/lemma_leading_d1.5718_e3e-4_N640.json"
+   ]
+  }
+ ],
+ "label": "C_s_conditional: every input interval-certified except sigma_D and ell (float finite sections at the sampled delays, leading tangent); C_s_if_remainder_negligible: in addition khat_true = khat_leading (Lemma P not applied); C_s_at_band_values: khat from the finite-band minima (numerically observed, upper bounds of the true infimum); C_0 is H2C's certified value",
+ "H2C_C_upper": [
+  111594.40554289545,
+  3591942.811799298,
+  202917149.65045926,
+  17045945337.3076
+ ]
+}

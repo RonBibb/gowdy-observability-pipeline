@@ -1,0 +1,47 @@
+{
+ "1e-5": {
+  "file": "/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/b6/maps_e1e-5_K64.npz",
+  "sha256": "d6d36370240a623f74272e4a039f9fb4a5fa2f67412fb3fbeee87f3320d814f3",
+  "rows_le_K+4": {
+   "C_v_A": 7637.56508911436,
+   "s_min_A": 5.6474012279773217e-11,
+   "C_v_D": 24.373738641510034
+  },
+  "all_rows": {
+   "C_v_A": 3028.2942762331973,
+   "s_min_A": 5.647984662255281e-11,
+   "C_v_D": 24.37373864150568
+  },
+  "C_v_A_times_eps_restricted": 0.0763756508911436
+ },
+ "3e-5": {
+  "file": "/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/b6/maps_e3e-5_K64.npz",
+  "sha256": "6dbf7db518bcbce97d2e57624458151c64e9be146c80396f36fd88f8d11712a9",
+  "rows_le_K+4": {
+   "C_v_A": 2741.894124906661,
+   "s_min_A": 5.054344075222499e-10,
+   "C_v_D": 24.373661388078595
+  },
+  "all_rows": {
+   "C_v_A": 2092.766135855196,
+   "s_min_A": 5.05435237942332e-10,
+   "C_v_D": 24.3736613880711
+  },
+  "C_v_A_times_eps_restricted": 0.08225682374719984
+ },
+ "1e-4": {
+  "file": "/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/b6/maps_e1e-4_K64.npz",
+  "sha256": "e0dae7c8cefd0c71ea0c88191fcf8efc8d6e4687fab5b60514f47162dcc2cb91",
+  "rows_le_K+4": {
+   "C_v_A": 823.654140921729,
+   "s_min_A": 5.642404269641004e-09,
+   "C_v_D": 24.37278268326857
+  },
+  "all_rows": {
+   "C_v_A": 822.5366966179927,
+   "s_min_A": 5.64240435196011e-09,
+   "C_v_D": 24.372782683266863
+  },
+  "C_v_A_times_eps_restricted": 0.0823654140921729
+ }
+}

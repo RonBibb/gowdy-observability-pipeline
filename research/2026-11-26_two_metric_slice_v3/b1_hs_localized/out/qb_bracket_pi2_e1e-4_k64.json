@@ -1,0 +1,97 @@
+{
+ "point": {
+  "lam": "3/100",
+  "eps": "1/10000",
+  "d": "pi/2",
+  "configuration": "D"
+ },
+ "input": "f = (0, sin(64 th))",
+ "levels": [
+  {
+   "s": 0,
+   "norm_f_Hs": 0.7071067811865474,
+   "dlambda_a_upper": 0.0002447450690451074,
+   "duhamel_integral_upper": 0.00025148869947184743,
+   "E_W_c_upper": 0.00025185921404450283,
+   "V_c_H_s_plus_1_upper": 0.00039561952829055463,
+   "dlambda_c_upper": 0.0004172629831139923,
+   "dlambda_c_terms_upper": [
+    2.105338066638385e-05,
+    5.716872187986999e-08,
+    0.00039615243372572855
+   ],
+   "readings_sum_upper": 0.0010576275804496543,
+   "gain_upper": 0.0014957112682117428,
+   "gain_over_eps_upper": 14.957112682117428,
+   "C_s_true_lower": 668.5782351533593,
+   "K_s_upper": 0.0005684600870560223,
+   "r1": 1.0000000000000004,
+   "r2": 1.0000000000000004
+  },
+  {
+   "s": 1,
+   "norm_f_Hs": 45.26035793053342,
+   "dlambda_a_upper": 0.015668563477536156,
+   "duhamel_integral_upper": 0.0164971871016682,
+   "E_W_c_upper": 0.01653766436535114,
+   "V_c_H_s_plus_1_upper": 0.025977302438860424,
+   "dlambda_c_upper": 0.027467122097159163,
+   "dlambda_c_terms_upper": [
+    0.0014257286091003947,
+    7.2495073830942654e-06,
+    0.026034143980675672
+   ],
+   "readings_sum_upper": 0.06911298801355574,
+   "gain_upper": 0.0015270093117608979,
+   "gain_over_eps_upper": 15.270093117608978,
+   "C_s_true_lower": 654.8748539370936,
+   "K_s_upper": 0.0009462412629680585,
+   "r1": 1.015621215563442,
+   "r2": 1.0312424880089714
+  },
+  {
+   "s": 2,
+   "norm_f_Hs": 2897.0164825212846,
+   "dlambda_a_upper": 1.0036392353702097,
+   "duhamel_integral_upper": 1.0926273392792383,
+   "E_W_c_upper": 1.0971510574466257,
+   "V_c_H_s_plus_1_upper": 1.7234008509762961,
+   "dlambda_c_upper": 1.8312324356679917,
+   "dlambda_c_terms_upper": [
+    0.10072511910374855,
+    0.0009675305981668857,
+    1.7295397859660762
+   ],
+   "readings_sum_upper": 4.558272522014498,
+   "gain_upper": 0.0015734368615146486,
+   "gain_over_eps_upper": 15.734368615146485,
+   "C_s_true_lower": 635.5513999064207,
+   "K_s_upper": 0.0015953606235115333,
+   "r1": 1.0314864535025632,
+   "r2": 1.0634610690749333
+  },
+  {
+   "s": 3,
+   "norm_f_Hs": 185431.6864413954,
+   "dlambda_a_upper": 64.32393580033703,
+   "duhamel_integral_upper": 74.1284934973781,
+   "E_W_c_upper": 74.65604503955304,
+   "V_c_H_s_plus_1_upper": 117.26944132116427,
+   "dlambda_c_upper": 125.99912703532928,
+   "dlambda_c_terms_upper": [
+    7.909404787101958,
+    0.13788790089877645,
+    117.95183434732856
+   ],
+   "readings_sum_upper": 307.59250415683056,
+   "gain_upper": 0.0016587914938369678,
+   "gain_over_eps_upper": 16.58791493836968,
+   "C_s_true_lower": 602.8485217794849,
+   "K_s_upper": 0.002738241778076664,
+   "r1": 1.0475995257434967,
+   "r2": 1.0966862387735143
+  }
+ ],
+ "wall_seconds": 6.3950817584991455,
+ "label": "interval-certified upper bound on the gain of one explicit input; C_s_true_lower is a rigorous lower bound on the best linear inverse constant at the frozen point (same norms, constraint subspace, V(a) = 0)"
+}

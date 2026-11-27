@@ -1,0 +1,49 @@
+{
+ "eps": 0.0001,
+ "lam": 0.03,
+ "d": "pi/2",
+ "k0": 64,
+ "J": 68,
+ "n": 272,
+ "readings_tail": 5.108457951121748e-13,
+ "levels": [
+  {
+   "s": 0,
+   "V_c": 0.5509470451767063,
+   "dlambda_c": 0.5887564239092284,
+   "dlambda_a": 3.460887361906408,
+   "gain_sum_over_eps": 4.600590830992343,
+   "gain_rss_over_eps": 3.5535782114773866,
+   "constant_of_this_direction": 2173.6338586413713
+  },
+  {
+   "s": 1,
+   "V_c": 0.550971926846573,
+   "dlambda_c": 0.5888156359974697,
+   "dlambda_a": 3.461314256787757,
+   "gain_sum_over_eps": 4.6011018196318,
+   "gain_rss_over_eps": 3.554007639498024,
+   "constant_of_this_direction": 2173.392459460991
+  },
+  {
+   "s": 2,
+   "V_c": 0.5512655993651457,
+   "dlambda_c": 0.589269351563134,
+   "dlambda_a": 3.463447633989243,
+   "gain_sum_over_eps": 4.603982584917523,
+   "gain_rss_over_eps": 3.5562060743326915,
+   "constant_of_this_direction": 2172.0325425990163
+  },
+  {
+   "s": 3,
+   "V_c": 0.5518277888925496,
+   "dlambda_c": 0.5901172245285708,
+   "dlambda_a": 3.4672856446670615,
+   "gain_sum_over_eps": 4.609230658088182,
+   "gain_rss_over_eps": 3.5601716235307572,
+   "constant_of_this_direction": 2169.559464864751
+  }
+ ],
+ "wall_s": 51.404853105545044,
+ "label": "numerically observed (float evolution of one explicit input; a diagnostic, not a bound)"
+}

@@ -1,0 +1,47 @@
+{
+ "eps": 0.0003,
+ "order_s": 1,
+ "method": "pointwise (y, y') form, no commutator",
+ "ncell": 3000,
+ "rows": [
+  {
+   "K1": 4,
+   "e_rho1_upper": 0.08857149192131904,
+   "e_W1_upper": 3.6552950395089754
+  },
+  {
+   "K1": 8,
+   "e_rho1_upper": 0.03946845812604535,
+   "e_W1_upper": 1.299738295455397,
+   "tau": 0.99999,
+   "tau_prime": 0.5,
+   "order1_floor_over_eps2_certified": 0.8406673636211751
+  },
+  {
+   "K1": 12,
+   "e_rho1_upper": 0.025255087994093015,
+   "e_W1_upper": 0.7768733645429758,
+   "tau": 0.99999,
+   "tau_prime": 0.3,
+   "order1_floor_over_eps2_certified": 1.4254585425162518
+  },
+  {
+   "K1": 16,
+   "e_rho1_upper": 0.018546716199454832,
+   "e_W1_upper": 0.5520020314061272,
+   "tau": 0.99999,
+   "tau_prime": 0.3,
+   "order1_floor_over_eps2_certified": 1.6569602352252881
+  },
+  {
+   "K1": 32,
+   "e_rho1_upper": 0.008978564886497037,
+   "e_W1_upper": 0.25464308941957636,
+   "tau": 0.9999,
+   "tau_prime": 0.1,
+   "order1_floor_over_eps2_certified": 1.9596557813876538
+  }
+ ],
+ "wall_s": 128.8775131702423,
+ "label": "proved bound (interval cells, LDL* per cell) for even inputs supported in |k| >= K1"
+}

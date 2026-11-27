@@ -1,0 +1,131 @@
+{
+ "method": "Inputs: out/cp_radius.json (Phi_3* and r_cap per amplitude), out/cp_tail.json (rho_3, tail radius), TC's tail constants\nat lam = 0 (`tc_tail_constant/out/tc_constants.json`, v2_quarter_turn_byproduct; C_tail does not depend on d), and b_3.\nb_3 must be a lower bound of ||DO_D(f_bg) h||_{R_D} / ||h||_{H^3} in C1W's order-3 R_D norm. That norm is\n||(p, e^{P_bg(c)} q)||_{H^4} + ||l||_{H^3} + ||l_a||_{H^3}; a root-sum-square or row-subset bound is dominated by it,\nas in RS's order-1 addendum. For every amplitude separately:\n    r_3(b_3) >= min(r_cap, b_3 / (2 Phi_3*)),\n    K(b_3)   <= 2a/b_3 + pi/sqrt3 + sqrt2 = 4/b_3 + 3.228013,\n    ||Delta(v, p, q, lambda_inf, Pi_inf)||_X <= C_tail [K(b_3) ||Delta O||_{R_D} + |Delta lambda(2,0)|] on the ball\n    ||h||_{H^3} <= r_3(b_3) in H_c, provided r_3 < tail radius delta_3 (1 - rho_3^2)^{1/2}/a.\nUpper bounds are rounded up and lower bounds down.",
+ "rows": [
+  {
+   "eps": "3/10000",
+   "Phi3_star_upper": "1.136014e+03",
+   "r_cap": "1/1000000000",
+   "r3_formula": "r_3(b_3) >= min(1/1000000000, b_3 / 2.272027e+03)",
+   "K_formula": "K(b_3) <= 4/b_3 + 3.228013",
+   "five_field_formula": "C_tail K(b_3) <= 2.088636e+01 (4/b_3 + 3.228013) (sum norm X); <= 9.897032e+00 (4/b_3 + 3.228013) (l2 product norm)",
+   "rho3_upper": 0.9285723012783522,
+   "tail_radius_lower": "3.785694e-04",
+   "no_threshold": "every certified b_3 > 0 composes: the tail side binds only if b_3 >= 2 Phi_3* x tail radius = 8.601200e-01, far above any order-3 floor of size eps^2 = 9.000000e-08",
+   "table": [
+    {
+     "b3_over_eps2": "1/2",
+     "b3": "4.500000e-08",
+     "r3_lower": "1.980610e-11",
+     "K_upper": "8.888890e+07",
+     "C_tail_K_sum_upper": "1.856565e+09",
+     "C_tail_K_l2_upper": "8.797362e+08",
+     "tail_radius_lower": "3.785694e-04",
+     "binding": "nonlinear radius"
+    },
+    {
+     "b3_over_eps2": "1",
+     "b3": "9.000000e-08",
+     "r3_lower": "3.961221e-11",
+     "K_upper": "4.444445e+07",
+     "C_tail_K_sum_upper": "9.282826e+08",
+     "C_tail_K_l2_upper": "4.398682e+08",
+     "tail_radius_lower": "3.785694e-04",
+     "binding": "nonlinear radius"
+    },
+    {
+     "b3_over_eps2": "2",
+     "b3": "1.800000e-07",
+     "r3_lower": "7.922442e-11",
+     "K_upper": "2.222223e+07",
+     "C_tail_K_sum_upper": "4.641413e+08",
+     "C_tail_K_l2_upper": "2.199341e+08",
+     "tail_radius_lower": "3.785694e-04",
+     "binding": "nonlinear radius"
+    },
+    {
+     "b3_over_eps2": "3",
+     "b3": "2.700000e-07",
+     "r3_lower": "1.188366e-10",
+     "K_upper": "1.481482e+07",
+     "C_tail_K_sum_upper": "3.094276e+08",
+     "C_tail_K_l2_upper": "1.466228e+08",
+     "tail_radius_lower": "3.785694e-04",
+     "binding": "nonlinear radius"
+    },
+    {
+     "b3_over_eps2": "8327/2000",
+     "b3": "3.747150e-07",
+     "r3_lower": "1.649254e-10",
+     "K_upper": "1.067479e+07",
+     "C_tail_K_sum_upper": "2.229574e+08",
+     "C_tail_K_l2_upper": "1.056487e+08",
+     "tail_radius_lower": "3.785694e-04",
+     "binding": "nonlinear radius"
+    }
+   ]
+  },
+  {
+   "eps": "1/10000",
+   "Phi3_star_upper": "1.120769e+03",
+   "r_cap": "1/1000000000",
+   "r3_formula": "r_3(b_3) >= min(1/1000000000, b_3 / 2.241538e+03)",
+   "K_formula": "K(b_3) <= 4/b_3 + 3.228013",
+   "five_field_formula": "C_tail K(b_3) <= 2.068856e+01 (4/b_3 + 3.228013) (sum norm X); <= 9.778453e+00 (4/b_3 + 3.228013) (l2 product norm)",
+   "rho3_upper": 0.3095240654491878,
+   "tail_radius_lower": "9.698963e-04",
+   "no_threshold": "every certified b_3 > 0 composes: the tail side binds only if b_3 >= 2 Phi_3* x tail radius = 2.174060e+00, far above any order-3 floor of size eps^2 = 1.000000e-08",
+   "table": [
+    {
+     "b3_over_eps2": "1/2",
+     "b3": "5.000000e-09",
+     "r3_lower": "2.230611e-12",
+     "K_upper": "8.000001e+08",
+     "C_tail_K_sum_upper": "1.655085e+10",
+     "C_tail_K_l2_upper": "7.822763e+09",
+     "tail_radius_lower": "9.698963e-04",
+     "binding": "nonlinear radius"
+    },
+    {
+     "b3_over_eps2": "1",
+     "b3": "1.000000e-08",
+     "r3_lower": "4.461223e-12",
+     "K_upper": "4.000001e+08",
+     "C_tail_K_sum_upper": "8.275422e+09",
+     "C_tail_K_l2_upper": "3.911382e+09",
+     "tail_radius_lower": "9.698963e-04",
+     "binding": "nonlinear radius"
+    },
+    {
+     "b3_over_eps2": "2",
+     "b3": "2.000000e-08",
+     "r3_lower": "8.922446e-12",
+     "K_upper": "2.000001e+08",
+     "C_tail_K_sum_upper": "4.137711e+09",
+     "C_tail_K_l2_upper": "1.955691e+09",
+     "tail_radius_lower": "9.698963e-04",
+     "binding": "nonlinear radius"
+    },
+    {
+     "b3_over_eps2": "3",
+     "b3": "3.000000e-08",
+     "r3_lower": "1.338366e-11",
+     "K_upper": "1.333334e+08",
+     "C_tail_K_sum_upper": "2.758474e+09",
+     "C_tail_K_l2_upper": "1.303794e+09",
+     "tail_radius_lower": "9.698963e-04",
+     "binding": "nonlinear radius"
+    },
+    {
+     "b3_over_eps2": "8327/2000",
+     "b3": "4.163500e-08",
+     "r3_lower": "1.857430e-11",
+     "K_upper": "9.607302e+07",
+     "C_tail_K_sum_upper": "1.987612e+09",
+     "C_tail_K_l2_upper": "9.394455e+08",
+     "tail_radius_lower": "9.698963e-04",
+     "binding": "nonlinear radius"
+    }
+   ]
+  }
+ ]
+}

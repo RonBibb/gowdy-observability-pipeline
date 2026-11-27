@@ -1,0 +1,103 @@
+{
+ "point": {
+  "lam": "3/100",
+  "eps": "1/10000",
+  "d": "pi/2",
+  "configuration": "D"
+ },
+ "input": {
+  "k0": 64,
+  "n": 0,
+  "env": "sin",
+  "modes": [
+   64
+  ],
+  "coefficients": {
+   "64": "1"
+  },
+  "cancel": true,
+  "phi_cos_coefficients": {
+   "63": [
+    0.521684355989743,
+    0.5216843559897433
+   ],
+   "65": [
+    -0.5192831486334833,
+    -0.5192831486334831
+   ]
+  }
+ },
+ "NQ": 3000,
+ "levels": [
+  {
+   "s": 0,
+   "phi_norm_ratio": 0.7360771398020303,
+   "V_first_order_over_eps": [
+    0.0005352780194680364,
+    0.002373426342810266
+   ],
+   "dlambda_c_first_order_over_eps": [
+    0.20751312049050186,
+    0.20770687438158109
+   ],
+   "dlambda_a_over_eps_upper": 3.4615300563825806,
+   "R2_over_eps_upper": 0.04899830951194013,
+   "remainder_dlambda_c_over_eps_upper": 0.1347389531665833,
+   "gain_over_eps_upper": 3.88331567487407,
+   "C_s_true_lower": 2575.1190058285133
+  },
+  {
+   "s": 1,
+   "phi_norm_ratio": 0.7361139235223121,
+   "V_first_order_over_eps": [
+    0.0005352077052794083,
+    0.002373416081501637
+   ],
+   "dlambda_c_first_order_over_eps": [
+    0.20761446450635698,
+    0.2078081638699743
+   ],
+   "dlambda_a_over_eps_upper": 3.4623925975208847,
+   "R2_over_eps_upper": 0.11225212470835715,
+   "remainder_dlambda_c_over_eps_upper": 0.30735847382399206,
+   "gain_over_eps_upper": 4.156257876463163,
+   "C_s_true_lower": 2406.0104779902795
+  },
+  {
+   "s": 2,
+   "phi_norm_ratio": 0.7365098151812303,
+   "V_first_order_over_eps": [
+    0.0005355486589460178,
+    0.0023746727343365785
+   ],
+   "dlambda_c_first_order_over_eps": [
+    0.20812017036915398,
+    0.20831416641093994
+   ],
+   "dlambda_a_over_eps_upper": 3.4652634177994073,
+   "R2_over_eps_upper": 0.2778809296035402,
+   "remainder_dlambda_c_over_eps_upper": 0.7579522502923038,
+   "gain_over_eps_upper": 4.87039885074458,
+   "C_s_true_lower": 2053.2199325874944
+  },
+  {
+   "s": 3,
+   "phi_norm_ratio": 0.7372644472108613,
+   "V_first_order_over_eps": [
+    0.0005363007545494798,
+    0.0023771951847050324
+   ],
+   "dlambda_c_first_order_over_eps": [
+    0.20902848154051273,
+    0.20922312439531413
+   ],
+   "dlambda_a_over_eps_upper": 3.4703733093336697,
+   "R2_over_eps_upper": 0.7451400365719858,
+   "remainder_dlambda_c_over_eps_upper": 2.026275018960282,
+   "gain_over_eps_upper": 6.87871188026906,
+   "C_s_true_lower": 1453.7605548916883
+  }
+ ],
+ "wall_seconds": 17.605443716049194,
+ "label": "interval-certified upper bound on the gain of one explicit input; C_s_true_lower is a rigorous lower bound on the best linear inverse constant at the frozen point"
+}

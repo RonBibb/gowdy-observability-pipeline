@@ -1,0 +1,48 @@
+{
+ "eps": 0.0003,
+ "K1": 12,
+ "order_s": 1,
+ "high_band_floor_over_eps2": 1.3762949106716396,
+ "taus": [
+  0.9999999,
+  0.99999,
+  0.5
+ ],
+ "eta_over_eps4": {
+  "h": 0.5120322374262893,
+  "W": 3.0577244840644413,
+  "A": 0.3076327093224911
+ },
+ "n_coords": 22,
+ "ncell_quarter": 24000,
+ "results": [
+  {
+   "s_over_eps2": 0.3,
+   "N_positive": true,
+   "ldl_certified_pd": false,
+   "ldl_pivot_lower_min": -0.5079314430183016,
+   "ldl_npivots": 10,
+   "info_eig_min_scaled_midpoint": -4.281933338781499e-05,
+   "max_halfwidth_scaled": 0.03432053649791327,
+   "wall_s": 258.2910752296448
+  },
+  {
+   "s_over_eps2": 0.8,
+   "N_positive": true,
+   "ldl_certified_pd": false,
+   "ldl_pivot_lower_min": -0.920476440456685,
+   "ldl_npivots": 9,
+   "info_eig_min_scaled_midpoint": -5.721295759868154e-05,
+   "max_halfwidth_scaled": 0.04836149274374906,
+   "wall_s": 306.0193979740143
+  }
+ ],
+ "nu1_mags": {
+  "Pg": 0.745758177844988,
+  "Ph": 0.35502934998476837,
+  "Qg": 0.08140756318184256,
+  "Qh": 0.728291129055315
+ },
+ "wall_s": 306.02809739112854,
+ "label": "interval-certified (RI at order 1, low modes exact, LDL* decision); see docstring"
+}

@@ -1,0 +1,146 @@
+{
+ "doc": "Route S, wave D: capped-weight (high-band) order-3 S-a constants with the wave-C sharpening (s_bound_tele.run with\nK1): for inputs supported in |k| >= K1 the weight <k>^3 equals omega(k) = max(<k>, K1/2)^3 on the input side and every\norder-3 reading norm is <= its omega norm, so M_H(K1), ||R1||, ||R2|| bound the order-3 remainder and coefficients on\nthe high band |k| >= K1 (proved, as for the original capped variant; constants interval-evaluated).\n\nusage: python -B s_mh3.py OUT.json N K1 [K1 ...]\n",
+ "rows": [
+  {
+   "s": "3_highband_K1_8",
+   "eps0": "3e-4",
+   "N": 400,
+   "M_upper": 2100.0071714051214,
+   "R1_norm_upper": 33.051756856842665,
+   "R2_norm_upper": 225.75887130234986,
+   "bootstrap_closed": true,
+   "K1": 8
+  },
+  {
+   "s": "3_highband_K1_8",
+   "eps0": "1e-4",
+   "N": 400,
+   "M_upper": 2083.3887156719256,
+   "R1_norm_upper": 33.051756856842665,
+   "R2_norm_upper": 225.75887130234986,
+   "bootstrap_closed": true,
+   "K1": 8
+  },
+  {
+   "s": "3_highband_K1_12",
+   "eps0": "3e-4",
+   "N": 400,
+   "M_upper": 1448.521116131875,
+   "R1_norm_upper": 27.991341321244562,
+   "R2_norm_upper": 174.61911366193368,
+   "bootstrap_closed": true,
+   "K1": 12
+  },
+  {
+   "s": "3_highband_K1_12",
+   "eps0": "1e-4",
+   "N": 400,
+   "M_upper": 1439.8843099560581,
+   "R1_norm_upper": 27.991341321244562,
+   "R2_norm_upper": 174.61911366193368,
+   "bootstrap_closed": true,
+   "K1": 12
+  },
+  {
+   "s": "3_highband_K1_16",
+   "eps0": "3e-4",
+   "N": 400,
+   "M_upper": 1197.2059835186146,
+   "R1_norm_upper": 25.79595656557781,
+   "R2_norm_upper": 154.14323623929124,
+   "bootstrap_closed": true,
+   "K1": 16
+  },
+  {
+   "s": "3_highband_K1_16",
+   "eps0": "1e-4",
+   "N": 400,
+   "M_upper": 1191.1316207972782,
+   "R1_norm_upper": 25.79595656557781,
+   "R2_norm_upper": 154.14323623929124,
+   "bootstrap_closed": true,
+   "K1": 16
+  },
+  {
+   "s": "3_highband_K1_24",
+   "eps0": "3e-4",
+   "N": 400,
+   "M_upper": 989.0731284058548,
+   "R1_norm_upper": 23.818295026406613,
+   "R2_norm_upper": 136.8158441758005,
+   "bootstrap_closed": true,
+   "K1": 24
+  },
+  {
+   "s": "3_highband_K1_24",
+   "eps0": "1e-4",
+   "N": 400,
+   "M_upper": 984.8610101467694,
+   "R1_norm_upper": 23.818295026406613,
+   "R2_norm_upper": 136.8158441758005,
+   "bootstrap_closed": true,
+   "K1": 24
+  },
+  {
+   "s": "3_highband_K1_32",
+   "eps0": "3e-4",
+   "N": 400,
+   "M_upper": 899.8485574915871,
+   "R1_norm_upper": 22.90964552560861,
+   "R2_norm_upper": 129.26824168965402,
+   "bootstrap_closed": true,
+   "K1": 32
+  },
+  {
+   "s": "3_highband_K1_32",
+   "eps0": "1e-4",
+   "N": 400,
+   "M_upper": 896.3526512099904,
+   "R1_norm_upper": 22.90964552560861,
+   "R2_norm_upper": 129.26824168965402,
+   "bootstrap_closed": true,
+   "K1": 32
+  },
+  {
+   "s": "3_highband_K1_48",
+   "eps0": "3e-4",
+   "N": 400,
+   "M_upper": 819.8375391457229,
+   "R1_norm_upper": 22.05356304371985,
+   "R2_norm_upper": 122.4266856444669,
+   "bootstrap_closed": true,
+   "K1": 48
+  },
+  {
+   "s": "3_highband_K1_48",
+   "eps0": "1e-4",
+   "N": 400,
+   "M_upper": 816.9365791297572,
+   "R1_norm_upper": 22.05356304371985,
+   "R2_norm_upper": 122.4266856444669,
+   "bootstrap_closed": true,
+   "K1": 48
+  },
+  {
+   "s": "3_highband_K1_64",
+   "eps0": "3e-4",
+   "N": 400,
+   "M_upper": 783.1318743678494,
+   "R1_norm_upper": 21.645002168024952,
+   "R2_norm_upper": 119.26101178906566,
+   "bootstrap_closed": true,
+   "K1": 64
+  },
+  {
+   "s": "3_highband_K1_64",
+   "eps0": "1e-4",
+   "N": 400,
+   "M_upper": 780.4875490336593,
+   "R1_norm_upper": 21.645002168024952,
+   "R2_norm_upper": 119.26101178906566,
+   "bootstrap_closed": true,
+   "K1": 64
+  }
+ ],
+ "wall_s": 54.36302590370178
+}

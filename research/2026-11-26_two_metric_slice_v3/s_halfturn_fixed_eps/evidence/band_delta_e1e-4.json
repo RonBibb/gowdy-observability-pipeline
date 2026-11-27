@@ -1,0 +1,141 @@
+{
+ "eps": 0.0001,
+ "Kmax": 2048,
+ "assembly_s": 40.971928119659424,
+ "rows": [
+  {
+   "Kp": 128,
+   "Delta_O": 0.03152644552039193,
+   "Delta_O_maximizer": {
+    "P_fraction_L2": 1.1324652791606016e-06,
+    "k_centroid_L2": 2.3833353499475862,
+    "readings_s3_check": 1.0
+   },
+   "C_G0": 24.372782462366203,
+   "C_G0_maximizer": {
+    "P_fraction_L2": 0.6068711330835648,
+    "k_centroid_L2": 2.000000999026572,
+    "readings_s3_check": 1.0
+   },
+   "C_v_F0": 24.37278267183715,
+   "C_v_F0_maximizer": {
+    "P_fraction_L2": 0.6069407505630493,
+    "k_centroid_L2": 2.0000009497061835,
+    "readings_s3_check": 1.0000000000000002
+   },
+   "wall_s": 0.03612709045410156
+  },
+  {
+   "Kp": 256,
+   "Delta_O": 0.03152657278496545,
+   "Delta_O_maximizer": {
+    "P_fraction_L2": 1.1324642457745154e-06,
+    "k_centroid_L2": 2.383343693072845,
+    "readings_s3_check": 1.0
+   },
+   "C_G0": 24.372782462366313,
+   "C_G0_maximizer": {
+    "P_fraction_L2": 0.6068711332047811,
+    "k_centroid_L2": 2.000000999027275,
+    "readings_s3_check": 0.9999999999999993
+   },
+   "C_v_F0": 24.372782671837243,
+   "C_v_F0_maximizer": {
+    "P_fraction_L2": 0.6069407506813315,
+    "k_centroid_L2": 2.0000009497068527,
+    "readings_s3_check": 0.9999999999999993
+   },
+   "wall_s": 0.10834050178527832
+  },
+  {
+   "Kp": 512,
+   "Delta_O": 0.04694021137765402,
+   "Delta_O_maximizer": {
+    "P_fraction_L2": 9.794976817545756e-06,
+    "k_centroid_L2": 107.80708661090199,
+    "readings_s3_check": 0.9999999999999948
+   },
+   "C_G0": 24.372782462366324,
+   "C_G0_maximizer": {
+    "P_fraction_L2": 0.6068711332190471,
+    "k_centroid_L2": 2.0000009990273573,
+    "readings_s3_check": 0.9999999999999991
+   },
+   "C_v_F0": 24.372782671837264,
+   "C_v_F0_maximizer": {
+    "P_fraction_L2": 0.6069407506952567,
+    "k_centroid_L2": 2.000000949706931,
+    "readings_s3_check": 0.9999999999999989
+   },
+   "wall_s": 0.39421677589416504
+  },
+  {
+   "Kp": 1024,
+   "Delta_O": 0.1313213143291353,
+   "Delta_O_maximizer": {
+    "P_fraction_L2": 3.4968598169020548e-06,
+    "k_centroid_L2": 293.58735452199124,
+    "readings_s3_check": 1.0000000000000233
+   },
+   "C_G0": 24.372782462366324,
+   "C_G0_maximizer": {
+    "P_fraction_L2": 0.6068711332212119,
+    "k_centroid_L2": 2.0000009990273697,
+    "readings_s3_check": 0.9999999999999989
+   },
+   "C_v_F0": 24.372782671837264,
+   "C_v_F0_maximizer": {
+    "P_fraction_L2": 0.6069407506973713,
+    "k_centroid_L2": 2.000000949706943,
+    "readings_s3_check": 0.9999999999999989
+   },
+   "wall_s": 1.3353235721588135
+  },
+  {
+   "Kp": 1536,
+   "Delta_O": 0.238951048657363,
+   "Delta_O_maximizer": {
+    "P_fraction_L2": 1.6438928895565224e-06,
+    "k_centroid_L2": 417.48078573281475,
+    "readings_s3_check": 0.9999999999999425
+   },
+   "C_G0": 24.372782462366324,
+   "C_G0_maximizer": {
+    "P_fraction_L2": 0.6068711332215354,
+    "k_centroid_L2": 2.000000999027372,
+    "readings_s3_check": 0.9999999999999989
+   },
+   "C_v_F0": 24.372782671837264,
+   "C_v_F0_maximizer": {
+    "P_fraction_L2": 0.606940750697688,
+    "k_centroid_L2": 2.0000009497069446,
+    "readings_s3_check": 0.9999999999999989
+   },
+   "wall_s": 2.464265823364258
+  },
+  {
+   "Kp": 2048,
+   "Delta_O": 0.31948249277946517,
+   "Delta_O_maximizer": {
+    "P_fraction_L2": 1.0640345168988495e-06,
+    "k_centroid_L2": 494.5792479808618,
+    "readings_s3_check": 0.999999999999913
+   },
+   "C_G0": 24.37278246236633,
+   "C_G0_maximizer": {
+    "P_fraction_L2": 0.6068711332216014,
+    "k_centroid_L2": 2.000000999027372,
+    "readings_s3_check": 0.9999999999999991
+   },
+   "C_v_F0": 24.372782671837264,
+   "C_v_F0_maximizer": {
+    "P_fraction_L2": 0.606940750697752,
+    "k_centroid_L2": 2.000000949706945,
+    "readings_s3_check": 0.9999999999999989
+   },
+   "wall_s": 2.097808361053467
+  }
+ ],
+ "doc": "Route S, S-b: the readings-side defect Delta_O on large bands, sector E, from 6B's second-order expansion.",
+ "check_G0PiPO0_minus_F0_max": 2.9103830456733704e-11
+}

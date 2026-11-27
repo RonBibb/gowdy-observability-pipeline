@@ -1,0 +1,201 @@
+{
+ "linear_prediction_max_rel_diff": 1.013854544191062e-05,
+ "z_rows": 9792,
+ "z_abs_gt_2.576": 298,
+ "z_abs_gt_3.29": 99,
+ "per_run": {
+  "_K64": {
+   "rows_with_z": 2880,
+   "E1_model_error_constant": {
+    "D": 0.11957038938102739,
+    "A": 823.6536415869397,
+    "A_times_eps": 0.08236536415869397
+   },
+   "dims": {
+    "m_D": 549,
+    "m_A": 411,
+    "n_inputs": 258,
+    "n_admissible": 257,
+    "dim_W": 517,
+    "dim_BL": 69,
+    "reading_rows_both_classes": 0,
+    "reading_rows_no_class": 14
+   }
+  },
+  "_K128": {
+   "rows_with_z": 2880,
+   "E1_model_error_constant": {
+    "D": 0.11957039223453247,
+    "A": 820.0531168026711,
+    "A_times_eps": 0.08200531168026712
+   },
+   "dims": {
+    "m_D": 1061,
+    "m_A": 795,
+    "n_inputs": 514,
+    "n_admissible": 513,
+    "dim_W": 1029,
+    "dim_BL": 69,
+    "reading_rows_both_classes": 1,
+    "reading_rows_no_class": 14
+   }
+  },
+  "R_K64": {
+   "rows_with_z": 2016,
+   "E1_model_error_constant": {
+    "D": 0.11957038938088742,
+    "A": 823.6531427015775,
+    "A_times_eps": 0.08236531427015775
+   },
+   "dims": {
+    "m_D": 549,
+    "m_A": 411,
+    "n_inputs": 258,
+    "n_admissible": 257,
+    "dim_W": 517,
+    "dim_BL": 69,
+    "reading_rows_both_classes": 1,
+    "reading_rows_no_class": 14
+   },
+   "kernel_control_k8": {
+    "eps0_reading_perH3_pi2": [
+     0.0036366973417596873,
+     0.0036366973417596097
+    ],
+    "eps0_reading_perH3_d84": [
+     6.237226071284338e-12,
+     3.685971379257747e-12
+    ],
+    "eps1e-4_reading_perH3_d84_D": [
+     0.0003267234431707955,
+     0.00032672344317104544
+    ],
+    "eps1e-4_reading_perH3_d84_A": [
+     9.073626337773669e-05,
+     9.073626337818117e-05
+    ],
+    "speed_perH3": [
+     0.04338711991958829,
+     0.04338711991958824
+    ],
+    "d84": 1.570368416377969
+   }
+  },
+  "R_K128": {
+   "rows_with_z": 2016,
+   "E1_model_error_constant": {
+    "D": 0.11957039222766021,
+    "A": 818.2036279146802,
+    "A_times_eps": 0.08182036279146802
+   },
+   "dims": {
+    "m_D": 1061,
+    "m_A": 795,
+    "n_inputs": 514,
+    "n_admissible": 513,
+    "dim_W": 1029,
+    "dim_BL": 69,
+    "reading_rows_both_classes": 5,
+    "reading_rows_no_class": 13
+   },
+   "kernel_control_k8": {
+    "eps0_reading_perH3_pi2": [
+     0.003636697341761229,
+     0.003636697341761171
+    ],
+    "eps0_reading_perH3_d84": [
+     2.1358030797603978e-10,
+     2.4332768137384777e-10
+    ],
+    "eps1e-4_reading_perH3_d84_D": [
+     0.00032672344317116194,
+     0.00032672344317125654
+    ],
+    "eps1e-4_reading_perH3_d84_A": [
+     9.073626337913925e-05,
+     9.073626337876824e-05
+    ],
+    "speed_perH3": [
+     0.043387119919588366,
+     0.04338711991958838
+    ],
+    "d84": 1.570368416377969
+   }
+  }
+ },
+ "noise_dominated_rows": 3116,
+ "noise_dominated_z_gt_2.576": 65,
+ "noise_dominated_z_gt_3.29": 17,
+ "eps_scaling_local_exponents": {
+  "T_sm_D_bias_rel": [
+   0.9997805756008191,
+   0.9992855657270422,
+   0.9976351184083894
+  ],
+  "T_L2_D_bias_rel": [
+   1.0000827377876205,
+   1.0008582646063644,
+   1.0081854144897706
+  ],
+  "model_error_const_D": [
+   0.006614271584565069,
+   0.41222739345669424,
+   1.8825424284915155
+  ],
+  "model_error_const_A": [
+   -0.9995860826039829,
+   -0.9957940267081224,
+   -0.9613352662624849
+  ],
+  "T_sm_A_bias_rel": [
+   0.9997805756663097,
+   0.9992855659470338,
+   0.9976351192004469
+  ]
+ },
+ "E1_bias_top_modes_perH3": [
+  {
+   "label": "EQsin1",
+   "bias_perH3": 0.015690324225363577,
+   "bias_over_reading": 0.014824638172907613,
+   "speed_perH3": 0.00010098825914672544
+  },
+  {
+   "label": "OQcos1",
+   "bias_perH3": 0.015690253790678725,
+   "bias_over_reading": 0.014824571366684778,
+   "speed_perH3": 5.89131983245957e-08
+  },
+  {
+   "label": "EPcos1",
+   "bias_perH3": 0.013711149205407929,
+   "bias_over_reading": 0.010758243102387812,
+   "speed_perH3": 0.3166293766361432
+  },
+  {
+   "label": "OPsin1",
+   "bias_perH3": 0.013711123569334283,
+   "bias_over_reading": 0.010758222918009848,
+   "speed_perH3": 0.3166293451224486
+  },
+  {
+   "label": "OQcos3",
+   "bias_perH3": 0.004630756425300759,
+   "bias_over_reading": 0.0058700327357125055,
+   "speed_perH3": 3.309799315405474e-05
+  },
+  {
+   "label": "EQsin3",
+   "bias_perH3": 0.004630756425300526,
+   "bias_over_reading": 0.005870032735712211,
+   "speed_perH3": 3.309799315405478e-05
+  }
+ ],
+ "noise_dominated_ratio_emp_over_pred_quantiles": {
+  "0.005": 0.8292456817343526,
+  "0.05": 0.880245310997672,
+  "0.5": 1.003866032976679,
+  "0.95": 1.117623791609972,
+  "0.995": 1.1716834974195824
+ }
+}

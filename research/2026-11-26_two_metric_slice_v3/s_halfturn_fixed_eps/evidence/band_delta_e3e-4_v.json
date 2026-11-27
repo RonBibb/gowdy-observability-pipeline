@@ -1,0 +1,141 @@
+{
+ "eps": 0.0003,
+ "Kmax": 2048,
+ "assembly_s": 49.652852058410645,
+ "rows": [
+  {
+   "Kp": 128,
+   "Delta_O": 0.0556852667815123,
+   "Delta_O_maximizer": {
+    "P_fraction_L2": 0.00014048648679776147,
+    "k_centroid_L2": 23.458345618183877,
+    "readings_s3_check": 0.9999999999999993
+   },
+   "C_G0": 24.36506005643801,
+   "C_G0_maximizer": {
+    "P_fraction_L2": 0.6068994150600333,
+    "k_centroid_L2": 2.0000010766029463,
+    "readings_s3_check": 1.0000000000000002
+   },
+   "C_v_F0": 24.36506189368474,
+   "C_v_F0_maximizer": {
+    "P_fraction_L2": 0.6069675871332434,
+    "k_centroid_L2": 2.0000010170533025,
+    "readings_s3_check": 0.9999999999999996
+   },
+   "wall_s": 0.09247279167175293
+  },
+  {
+   "Kp": 256,
+   "Delta_O": 0.14608778470008932,
+   "Delta_O_maximizer": {
+    "P_fraction_L2": 5.427909511578006e-05,
+    "k_centroid_L2": 73.13188719825362,
+    "readings_s3_check": 1.0000000000000078
+   },
+   "C_G0": 24.36506005644403,
+   "C_G0_maximizer": {
+    "P_fraction_L2": 0.6068994161655024,
+    "k_centroid_L2": 2.0000010766101615,
+    "readings_s3_check": 1.0000000000000002
+   },
+   "C_v_F0": 24.365061893690456,
+   "C_v_F0_maximizer": {
+    "P_fraction_L2": 0.6069675882148255,
+    "k_centroid_L2": 2.0000010170601845,
+    "readings_s3_check": 0.9999999999999993
+   },
+   "wall_s": 0.1179051399230957
+  },
+  {
+   "Kp": 512,
+   "Delta_O": 0.4121242725441258,
+   "Delta_O_maximizer": {
+    "P_fraction_L2": 1.4909569534374764e-05,
+    "k_centroid_L2": 139.28989947315478,
+    "readings_s3_check": 1.000000000000022
+   },
+   "C_G0": 24.36506005644517,
+   "C_G0_maximizer": {
+    "P_fraction_L2": 0.6068994163671758,
+    "k_centroid_L2": 2.0000010766114813,
+    "readings_s3_check": 1.0000000000000024
+   },
+   "C_v_F0": 24.365061893691546,
+   "C_v_F0_maximizer": {
+    "P_fraction_L2": 0.6069675884127542,
+    "k_centroid_L2": 2.000001017061448,
+    "readings_s3_check": 1.0000000000000022
+   },
+   "wall_s": 0.4978361129760742
+  },
+  {
+   "Kp": 1024,
+   "Delta_O": 0.6085443924917209,
+   "Delta_O_maximizer": {
+    "P_fraction_L2": 7.904713305465447e-06,
+    "k_centroid_L2": 176.90984672100754,
+    "readings_s3_check": 1.0000000000000004
+   },
+   "C_G0": 24.36506005644536,
+   "C_G0_maximizer": {
+    "P_fraction_L2": 0.6068994163849456,
+    "k_centroid_L2": 2.000001076611598,
+    "readings_s3_check": 1.0000000000000009
+   },
+   "C_v_F0": 24.36506189369173,
+   "C_v_F0_maximizer": {
+    "P_fraction_L2": 0.6069675884302581,
+    "k_centroid_L2": 2.00000101706156,
+    "readings_s3_check": 1.0000000000000002
+   },
+   "wall_s": 1.4854154586791992
+  },
+  {
+   "Kp": 1536,
+   "Delta_O": 0.6089631388306428,
+   "Delta_O_maximizer": {
+    "P_fraction_L2": 7.889744404944789e-06,
+    "k_centroid_L2": 177.02187912560598,
+    "readings_s3_check": 0.9999999999999947
+   },
+   "C_G0": 24.365060056445362,
+   "C_G0_maximizer": {
+    "P_fraction_L2": 0.6068994163849467,
+    "k_centroid_L2": 2.000001076611598,
+    "readings_s3_check": 1.0000000000000009
+   },
+   "C_v_F0": 24.36506189369173,
+   "C_v_F0_maximizer": {
+    "P_fraction_L2": 0.6069675884302592,
+    "k_centroid_L2": 2.0000010170615594,
+    "readings_s3_check": 1.0
+   },
+   "wall_s": 2.6473073959350586
+  },
+  {
+   "Kp": 2048,
+   "Delta_O": 0.6089631389908835,
+   "Delta_O_maximizer": {
+    "P_fraction_L2": 7.889744398481851e-06,
+    "k_centroid_L2": 177.02187917139074,
+    "readings_s3_check": 0.9999999999999972
+   },
+   "C_G0": 24.36506005644537,
+   "C_G0_maximizer": {
+    "P_fraction_L2": 0.6068994163849465,
+    "k_centroid_L2": 2.000001076611598,
+    "readings_s3_check": 1.000000000000001
+   },
+   "C_v_F0": 24.36506189369173,
+   "C_v_F0_maximizer": {
+    "P_fraction_L2": 0.6069675884302594,
+    "k_centroid_L2": 2.0000010170615603,
+    "readings_s3_check": 1.0
+   },
+   "wall_s": 2.121436357498169
+  }
+ ],
+ "doc": "Route S, S-b: the readings-side defect Delta_O on large bands, sector E, from 6B's second-order expansion.",
+ "check_G0PiPO0_minus_F0_max": 2.9103830456733704e-11
+}

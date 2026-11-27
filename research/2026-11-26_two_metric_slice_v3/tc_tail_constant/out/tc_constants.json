@@ -1,0 +1,282 @@
+{
+ "uniform": {
+  "eps_range": "(0, 3/10000]",
+  "lam": "3/100",
+  "A_s": [
+   15.31883372410141,
+   15.318833724101411
+  ],
+  "algebra_const_bound_m3": 13.93628041961016,
+  "algebra_const_bound_m2": 7.115781297844702,
+  "delta": [
+   0.002039972530730834,
+   0.0020399725307308344
+  ],
+  "c": 0.5,
+  "c1": [
+   0.37499999999999994,
+   0.37500000000000006
+  ],
+  "beta": [
+   0.43749999999999994,
+   0.43750000000000006
+  ],
+  "gamma": [
+   0.46874999999999994,
+   0.46875000000000006
+  ],
+  "gamma_prime": [
+   0.9374999999999999,
+   0.9375000000000001
+  ],
+  "C_Z": 1.0479910020166328,
+  "C_D": 0.009293208195551577,
+  "orbit_osc_H3": 0.0006042040218336849,
+  "M_minus": 0.8263438580452307,
+  "M_plus": 1.5196976519655985,
+  "M_1": 1.2327601761760472,
+  "Q_sup": 0.004200404067381227,
+  "per_field_upper": {
+   "v": 3.778007894234566,
+   "p": 3.6548983244933813,
+   "q": 1.9706332223786356,
+   "lambda_inf": 5.237619929212899,
+   "Pi_inf": 6.247295659433617
+  },
+  "C_tail_sum_norm_upper": 20.8884550297531,
+  "C_tail_l2_norm_upper": 9.898302192178813,
+  "note": "coefficients of I' = a||Delta f||_{H^3}; Delta lambda(tau0) enters lambda_inf with coefficient 1 <= C_tail"
+ },
+ "at_1e_4": {
+  "eps_range": "(0, 1/10000]",
+  "lam": "3/100",
+  "A_s": [
+   15.31883372410141,
+   15.318833724101411
+  ],
+  "algebra_const_bound_m3": 13.93628041961016,
+  "algebra_const_bound_m2": 7.115781297844702,
+  "delta": [
+   0.002039972530730834,
+   0.0020399725307308344
+  ],
+  "c": 0.5,
+  "c1": [
+   0.37499999999999994,
+   0.37500000000000006
+  ],
+  "beta": [
+   0.43749999999999994,
+   0.43750000000000006
+  ],
+  "gamma": [
+   0.46874999999999994,
+   0.46875000000000006
+  ],
+  "gamma_prime": [
+   0.9374999999999999,
+   0.9375000000000001
+  ],
+  "C_Z": 1.0479910020166328,
+  "C_D": 0.009293208195551577,
+  "orbit_osc_H3": 0.00020140134061122833,
+  "M_minus": 0.821260629369527,
+  "M_plus": 1.5010584120200965,
+  "M_1": 1.225176890093874,
+  "Q_sup": 0.003775479472844938,
+  "per_field_upper": {
+   "v": 3.778007894234566,
+   "p": 3.6548983244933813,
+   "q": 1.9585109330825239,
+   "lambda_inf": 5.237619929212899,
+   "Pi_inf": 6.060202570249392
+  },
+  "C_tail_sum_norm_upper": 20.689239651272764,
+  "C_tail_l2_norm_upper": 9.77886027109665,
+  "note": "coefficients of I' = a||Delta f||_{H^3}; Delta lambda(tau0) enters lambda_inf with coefficient 1 <= C_tail"
+ },
+ "eps_to_0": {
+  "eps_range": "(0, 1/1000000000000000000000000000000]",
+  "lam": "3/100",
+  "A_s": [
+   15.31883372410141,
+   15.318833724101411
+  ],
+  "algebra_const_bound_m3": 13.93628041961016,
+  "algebra_const_bound_m2": 7.115781297844702,
+  "delta": [
+   0.002039972530730834,
+   0.0020399725307308344
+  ],
+  "c": 0.5,
+  "c1": [
+   0.37499999999999994,
+   0.37500000000000006
+  ],
+  "beta": [
+   0.43749999999999994,
+   0.43750000000000006
+  ],
+  "gamma": [
+   0.46874999999999994,
+   0.46875000000000006
+  ],
+  "gamma_prime": [
+   0.9374999999999999,
+   0.9375000000000001
+  ],
+  "C_Z": 1.0479910020166328,
+  "C_D": 0.009293208195551577,
+  "orbit_osc_H3": 2.014013406112283e-30,
+  "M_minus": 0.8187307530779819,
+  "M_plus": 1.4918246976412703,
+  "M_1": 1.2214027581601699,
+  "Q_sup": 0.003563068258866458,
+  "per_field_upper": {
+   "v": 3.778007894234566,
+   "p": 3.6548983244933813,
+   "q": 1.9524777808782827,
+   "lambda_inf": 5.237619929212899,
+   "Pi_inf": 5.968113917598758
+  },
+  "C_tail_sum_norm_upper": 20.591117846417887,
+  "C_tail_l2_norm_upper": 9.720845701503071,
+  "note": "coefficients of I' = a||Delta f||_{H^3}; Delta lambda(tau0) enters lambda_inf with coefficient 1 <= C_tail"
+ },
+ "eps0_linear_lower_bounds": {
+  "per_field_max": {
+   "v": {
+    "gain": 1.0,
+    "mode": 0
+   },
+   "p": {
+    "gain": 0.4755031240175278,
+    "mode": 1
+   },
+   "q": {
+    "gain": 0.8187307530779818,
+    "mode": 0
+   },
+   "lambda_inf": {
+    "gain": 0.4755031240175278,
+    "mode": 1
+   },
+   "Pi_inf": {
+    "gain": 1.2214027581601699,
+    "mode": 0
+   }
+  },
+  "sum_norm_lower": 2.322226880214954,
+  "l2_norm_lower": 1.47042332125035,
+  "kmax": 400,
+  "formulas": {
+   "v": "|J0(ka)|/<k> (k = 0: 1)",
+   "p": "|J0(ka)(log(ka/2) + gamma_E) - (pi/2) Y0(ka)|/<k> (k = 0: 0)",
+   "lambda_inf": "2 v* times the p gain (lambda_tau linearizes to 2 v* dV at D = 0)",
+   "q": "e^{-1/5}|sin(ka)|/(ka) (k = 0: e^{-1/5})",
+   "Pi_inf": "e^{1/5}|cos(ka)|/<k>^2"
+  },
+  "label": "exact eps = 0 linearization, evaluated at 40 digits; at eps > 0 a lower bound up to O(eps)"
+ },
+ "composition": [
+  {
+   "evaluation_amplitude": "1/10000",
+   "rho3_upper": 0.3181196003280059,
+   "r3_exact": "1429/137438953472000000",
+   "Z_over_delta_on_ball_upper": 0.3181196003280059,
+   "inside_tail_region": true,
+   "smallness_margin_ratio_lower": 0.6818803996719941,
+   "smallness_margin_abs_lower": 0.0013910172845746302,
+   "tail_velocity_radius_lower": 0.0009669985799656978,
+   "r3_over_tail_radius_upper": 1.0752180660944652e-11,
+   "tail_start": "tau0 = -log 2, i.e. t = 2: the data slice itself, so no evolution between the ball and the tail start",
+   "K_upper": 171025817928.19516,
+   "C_tail_sum": 20.689239651272764,
+   "C_tail_l2": 9.77886027109665,
+   "end_to_end_sum_norm_upper": 3538394133671.3716,
+   "end_to_end_l2_norm_upper": 1672437576269.8372
+  },
+  {
+   "evaluation_amplitude": "3/10000",
+   "rho3_upper": 0.9544144861291283,
+   "r3_exact": "441/17179869184000000",
+   "Z_over_delta_on_ball_upper": 0.9544144861291284,
+   "inside_tail_region": true,
+   "smallness_margin_ratio_lower": 0.045585513870871695,
+   "smallness_margin_abs_lower": 9.299319609582767e-05,
+   "tail_velocity_radius_lower": 0.0003044500766302217,
+   "r3_over_tail_radius_upper": 8.431457382754028e-11,
+   "tail_start": "tau0 = -log 2, i.e. t = 2: the data slice itself, so no evolution between the ball and the tail start",
+   "K_upper": 68183781352.45842,
+   "C_tail_sum": 20.8884550297531,
+   "C_tail_l2": 9.898302192178813,
+   "end_to_end_sum_norm_upper": 1424253850539.3457,
+   "end_to_end_l2_norm_upper": 674903672432.0801
+  }
+ ],
+ "v2_quarter_turn_byproduct": [
+  {
+   "evaluation_amplitude": "1/10000",
+   "K_comp_upper_v2": 92350000.0,
+   "C_tail_sum": 20.68855352305435,
+   "C_tail_l2": 9.778452707804139,
+   "end_to_end_sum_norm_upper": 1910587917.8540692,
+   "end_to_end_l2_norm_upper": 903040107.5657122
+  },
+  {
+   "evaluation_amplitude": "3/10000",
+   "K_comp_upper_v2": 77640000.0,
+   "C_tail_sum": 20.886355187210068,
+   "C_tail_l2": 9.897031827316994,
+   "end_to_end_sum_norm_upper": 1621616616.7349896,
+   "end_to_end_l2_norm_upper": 768405551.0728915
+  }
+ ],
+ "meta": {
+  "platform": "Linux-7.0.0-42-generic-aarch64-with-glibc2.43",
+  "python": "3.10.12",
+  "mpmath": "1.3.0",
+  "iv_dps": 40,
+  "argv": [
+   "tc_constants.py",
+   "out/tc_constants.json"
+  ]
+ },
+ "control_P3": {
+  "per_field": {
+   "v": {
+    "upper": 3.778007894234566,
+    "lower": 1.0,
+    "pass_": true
+   },
+   "p": {
+    "upper": 3.6548983244933813,
+    "lower": 0.4755031240175278,
+    "pass_": true
+   },
+   "q": {
+    "upper": 1.9706332223786356,
+    "lower": 0.8187307530779818,
+    "pass_": true
+   },
+   "lambda_inf": {
+    "upper": 5.237619929212899,
+    "lower": 0.4755031240175278,
+    "pass_": true
+   },
+   "Pi_inf": {
+    "upper": 6.247295659433617,
+    "lower": 1.2214027581601699,
+    "pass_": true
+   }
+  },
+  "sum": {
+   "upper": 20.8884550297531,
+   "lower": 2.322226880214954
+  },
+  "l2": {
+   "upper": 9.898302192178813,
+   "lower": 1.47042332125035
+  }
+ }
+}

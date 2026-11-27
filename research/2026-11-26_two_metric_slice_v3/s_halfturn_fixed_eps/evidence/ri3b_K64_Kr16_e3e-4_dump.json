@@ -1,0 +1,82 @@
+{
+ "eps": 0.0003,
+ "K1": 64,
+ "K_r": 16,
+ "order_s": 3,
+ "representation": "row-adapted (s_ri3b.py)",
+ "high_band": {
+  "K1": 64,
+  "c_A_upper": 0.3006271471560186,
+  "e_rho_upper": 0.04497540231276023,
+  "e_W_upper": 0.6952409887964007,
+  "taus": [
+   0.999999,
+   0.9998221720589962,
+   0.2
+  ],
+  "high_band_order3_floor_over_eps2": 3.1130338701220603,
+  "wall_s": 5.531657934188843
+ },
+ "taus": [
+  0.999999,
+  0.9998221720589962,
+  0.2
+ ],
+ "eta_over_eps4": {
+  "h": 1.9987332866257608,
+  "W": 1.9334401300103872,
+  "A": 1.00418635540597
+ },
+ "n_coords": 126,
+ "ncell_quarter": 24000,
+ "elimination_constants": {
+  "nu3_upper": 4.416761273471149,
+  "alpha1_upper": 23.530495226335887,
+  "alpha2_upper": 29.7542014678391,
+  "gamma_lower": 0.7483977,
+  "nu3_mags": {
+   "Pg": 1.491516355689976,
+   "Ph": 0.7100586999695367,
+   "Qg": 0.16281512636368511,
+   "Qh": 1.45658225811063
+  }
+ },
+ "results": [
+  {
+   "s_over_eps2": 2.6,
+   "mu_over_eps2": 20.0,
+   "N_positive_certified": true,
+   "ub_ldl_certified_pd": false,
+   "ub_ldl_pivot_lower_min": -87333.5199677696,
+   "ub_ldl_npivots": 10,
+   "ub_info_eig_min_midpoint": 0.22089673156308387,
+   "gershgorin_shift_scaled_max": 14.470967649728951,
+   "gershgorin_shift_scaled_mean": 1.8502032447780274,
+   "Gamma_scaled_radius_max": 1.5250393528485962,
+   "float_error_bound_max": 1.3518238232283895,
+   "float_Gamma_inside_enclosure_fraction": 1.0,
+   "float_Gamma_max_excess_scaled": -0.0004691122714998373,
+   "gamma_assembly_wall_s": 1161.938090801239,
+   "wall_s": 1190.9106822013855
+  },
+  {
+   "s_over_eps2": 2.2,
+   "mu_over_eps2": 20.0,
+   "N_positive_certified": true,
+   "ub_ldl_certified_pd": false,
+   "ub_ldl_pivot_lower_min": -18736.60916942186,
+   "ub_ldl_npivots": 10,
+   "ub_info_eig_min_midpoint": 0.16132858739964598,
+   "gershgorin_shift_scaled_max": 10.910354554321302,
+   "gershgorin_shift_scaled_mean": 1.445656397534714,
+   "Gamma_scaled_radius_max": 1.1438707439884344,
+   "float_error_bound_max": 0.796355100196438,
+   "float_Gamma_inside_enclosure_fraction": 1.0,
+   "float_Gamma_max_excess_scaled": -0.00033848914461666644,
+   "gamma_assembly_wall_s": 1632.5725679397583,
+   "wall_s": 1663.3114116191864
+  }
+ ],
+ "wall_s": 1663.3123383522034,
+ "label": "interval-certified (augmented RI at order 3, low modes exact, row-adapted Gamma, upper-bound test, LDL* decision)"
+}

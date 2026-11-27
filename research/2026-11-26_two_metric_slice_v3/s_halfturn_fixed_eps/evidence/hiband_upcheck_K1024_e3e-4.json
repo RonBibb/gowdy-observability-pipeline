@@ -1,0 +1,79 @@
+{
+ "npz": "/mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route6b/exp_K1024_pi2.npz",
+ "eps": 0.0003,
+ "rows": [
+  {
+   "K1": 6,
+   "low": {
+    "n_modes": 5,
+    "e_rho_low": 0.15331746622616182,
+    "e_W_low": 0.6622268463808886,
+    "e_v_low": 0.24103613839813876
+   },
+   "best": null,
+   "floor_over_eps2": null
+  },
+  {
+   "K1": 8,
+   "low": {
+    "n_modes": 7,
+    "e_rho_low": 0.15331746624999812,
+    "e_W_low": 0.6622268618452235,
+    "e_v_low": 0.2410361384589644
+   },
+   "best": {
+    "floor2": -1.399130679673499e-14,
+    "c_UP": 23.912312055749652,
+    "tau": 0.999999,
+    "tau_prime": 0.7,
+    "alpha": 0.6,
+    "mean_inv_lambda_times_eps4": 3.2387917067884193,
+    "mean_inv_H_times_eps3": 7080.497943724331,
+    "min_lambda_over_eps4": 0.07538836860088723
+   },
+   "floor_over_eps2": null
+  },
+  {
+   "K1": 12,
+   "low": {
+    "n_modes": 11,
+    "e_rho_low": 0.15331746624999834,
+    "e_W_low": 0.6622268618758648,
+    "e_v_low": 0.24103613845896454
+   },
+   "best": {
+    "floor2": -5.4380992475794856e-14,
+    "c_UP": 4.613283251818653,
+    "tau": 0.999999,
+    "tau_prime": 0.7,
+    "alpha": 0.6,
+    "mean_inv_lambda_times_eps4": 0.41295429351457275,
+    "mean_inv_H_times_eps3": 820.2585399023501,
+    "min_lambda_over_eps4": 1.8580615763821788
+   },
+   "floor_over_eps2": null
+  },
+  {
+   "K1": 16,
+   "low": {
+    "n_modes": 15,
+    "e_rho_low": 0.1533174662499984,
+    "e_W_low": 0.6622268618758649,
+    "e_v_low": 0.2410361384589645
+   },
+   "best": {
+    "floor2": -7.925294944295922e-14,
+    "c_UP": 4.966841277763455,
+    "tau": 0.999999,
+    "tau_prime": 0.7,
+    "alpha": 0.6,
+    "mean_inv_lambda_times_eps4": 0.32760565660660507,
+    "mean_inv_H_times_eps3": 642.6222107582973,
+    "min_lambda_over_eps4": 2.4665253941193344
+   },
+   "floor_over_eps2": null
+  }
+ ],
+ "wall_s": 6.029622316360474,
+ "label": "numerically observed (6B's low-mode entries, floating point); a sufficient condition, not a certificate"
+}

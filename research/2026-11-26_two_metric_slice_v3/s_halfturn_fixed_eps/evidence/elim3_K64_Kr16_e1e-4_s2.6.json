@@ -1,0 +1,29 @@
+{
+ "eps": "1e-4",
+ "K1": 64,
+ "K_r": 16,
+ "constants": {
+  "nu3": 4.416761273471149,
+  "alpha1": 23.530495226335887,
+  "alpha2": 29.7542014678391,
+  "gamma": 0.7483977,
+  "M_L": 9760.691138437194,
+  "rho2_L": 638.5482805317489,
+  "M_H": 1191.1316207972782,
+  "rho2_H": 154.14323623929124
+ },
+ "sin_phi": 0.02,
+ "rows": [
+  {
+   "s_over_eps2": 2.6,
+   "mu_over_eps2": 8.0,
+   "linear_certificate": false
+  },
+  {
+   "s_over_eps2": 2.6,
+   "mu_over_eps2": 5.0,
+   "linear_certificate": false
+  }
+ ],
+ "label": "interval-evaluated elimination (band split), conditional on S's sharpened S-a constants until RR reports"
+}

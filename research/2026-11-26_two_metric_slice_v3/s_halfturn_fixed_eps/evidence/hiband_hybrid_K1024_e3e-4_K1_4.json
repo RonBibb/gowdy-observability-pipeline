@@ -1,0 +1,20 @@
+{
+ "npz": "/mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route6b/exp_K1024_pi2.npz",
+ "eps": 0.0003,
+ "K": 1024,
+ "K1": 4,
+ "tau": 0.9995,
+ "tau_prime": 0.5,
+ "eta_h_over_eps4": 13.953481951937727,
+ "eta_W_over_eps4": 4.177007359758976,
+ "hybrid_sigma_min_over_eps2": 2.9416997696085567,
+ "RI_lambda_min_over_eps4": 4.390628755175415,
+ "RI_s_over_eps2": 2.0953827228397714,
+ "Effprime_sigma_min_over_eps2": 4.163966093458565,
+ "targets_over_eps2": {
+  "crude ||R0+ R1pq|| <= 34.29": 1.84,
+  "||R0+ R1pq|| <= 1.5": 0.38
+ },
+ "wall_s": 50.59037661552429,
+ "label": "numerically observed, finite band |k| <= K - 2, floating point; not a certificate of (RI)"
+}

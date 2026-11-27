@@ -1,0 +1,131 @@
+{
+ "point": {
+  "lam": "3/100",
+  "eps": "1/10000",
+  "d": "pi/2",
+  "a": 2,
+  "vstar": "1/2",
+  "tau0": "-log 2"
+ },
+ "input": {
+  "description": "f = (dP_t, e^P dQ_t)(a) = (eps phi, w): w = sin(64 th) sin^32(th) (odd, pi-periodic transverse velocity), phi = sum over odd k in 31..97 of phi_k cos(k th) (longitudinal correction, O(eps))",
+  "norm": "per unit ||w||_{H^3} (B1's nw)",
+  "w_H3": [
+   60180.33139300842,
+   60180.331393008426
+  ],
+  "w_L2": [
+   0.22287524957694033,
+   0.22287524957694035
+  ],
+  "phi_L2_upper": 0.23023743870164579,
+  "phi_H3_upper": 62216.63516013678,
+  "h_H3_upper": 60180.33171461763
+ },
+ "reference_eps0": {
+  "q0_64": [
+   -0.0012908976403869005,
+   -0.0012908976403869002
+  ],
+  "sin_128": [
+   0.7210377105017315,
+   0.7210377105017316
+  ],
+  "q0_L2": [
+   0.0020292450492948623,
+   0.0020292450492948627
+  ],
+  "q0_Hm3": [
+   8.286469547609465e-09,
+   8.286469547609467e-09
+  ],
+  "q0_H3_over_w_H3": [
+   0.008881571839627112,
+   0.008881571839627114
+  ],
+  "l1_q0": [
+   239.37332648016096,
+   239.37332648016098
+  ],
+  "l3_q0": [
+   496.93484618858565,
+   496.9348461885857
+  ],
+  "homogeneous_transfer_factor_mode64": [
+   0.009223996058073539,
+   0.00922399605807354
+  ],
+  "l1_q0_over_w_H3": [
+   0.0039776006701746185,
+   0.003977600670174619
+  ],
+  "l3_q0_over_w_H3": [
+   0.008257429540281962,
+   0.008257429540281963
+  ]
+ },
+ "background": {
+  "nV0": 0.000212,
+  "nX0_upper": 0.0002589640566541637,
+  "NV_bar": 0.00021206773300646518,
+  "kappa_lower": 0.4997000909358405,
+  "bootstrap_closure": 0.00021206710263201395,
+  "dP0": 0.00010300000000000001
+ },
+ "linear_correction": {
+  "sigma": 0.00029990906415945954,
+  "mu": 0.00029990906415945954,
+  "lam": 0.0005998181283189191,
+  "X1": 0.00013378621404509287,
+  "V1": 0.00023100562232755028,
+  "Ta": 0.00011501018221190778,
+  "Tb": 0.00010972426528463876,
+  "Tc": 5.880756084279049e-08,
+  "q_corr_L2_upper": 0.00022479325505738934,
+  "q_corr_over_q0_L2": 0.11077679116945595
+ },
+ "functionals": {
+  "l1": {
+   "definition": "l1(u) = -<64>^3 b_64(u)/sqrt2, b_64 the sin(64 th) coefficient; sign fixed by q0_64 < 0",
+   "lower": 180.4235419568168,
+   "m_lower_per_w_H3": 0.0029980483287564263,
+   "amplification_lower": 23.686673567318497,
+   "ceiling_eps0": 31.425820508588608
+  },
+  "l3": {
+   "definition": "l3(u) = <u, q0>_{L^2}/||q0||_{H^-3}",
+   "lower": 441.88599850752695,
+   "m_lower_per_w_H3": 0.00734269799250165,
+   "amplification_lower": 58.012437219093854,
+   "ceiling_eps0": 65.23945466446892
+  },
+  "denominator": "B1 gain/eps <= 1.265711 per unit ||w||_{H^3} at s = 3 (localized remainder norms)"
+ },
+ "part1_remainder": {
+  "C_Z": 1.0479910020166328,
+  "S3_sqrt": 1.1263180059592837,
+  "theta": 142070.25298011294,
+  "s0": 4.977162821590306e-09,
+  "lam1": 0.01059981812831892,
+  "lam2": 0.013199636256637838,
+  "Y2": 7613748.828296337,
+  "U2": 145884.6430292842,
+  "C_rem_qL2": 10672793.991505519,
+  "C_l1": 2798833558865.765,
+  "C_l3": 2613623841247.867,
+  "s1_l1": 6.44638340087411e-13,
+  "s1_l3": 1.6907023556096342e-12,
+  "statement": "for 0 < s <= s0: ||q_s - qbar - s DPhi(h)_q||_{L^2} <= C_rem s^2"
+ },
+ "zero_control": "mean of Pi_inf: Pi_tau = e^{-2tau} d_th(e^{2P} Q_th) has zero mean, and the initial change -a e^{P(a)} w s has zero mean (e^{P(a)} even, w odd): the change is exactly 0 for every s",
+ "meta": {
+  "platform": "Linux-7.0.0-42-generic-aarch64-with-glibc2.43",
+  "mpmath": "1.3.0",
+  "iv_dps": 40,
+  "argv": [
+   "tc_td_derivative.py",
+   "../b1_hs_localized/out/qb_summary.json",
+   "out/td_derivative.json"
+  ]
+ }
+}

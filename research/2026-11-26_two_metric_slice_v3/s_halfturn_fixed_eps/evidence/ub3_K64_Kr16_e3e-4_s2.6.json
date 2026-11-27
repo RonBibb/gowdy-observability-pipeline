@@ -1,0 +1,39 @@
+{
+ "dump": "/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/s/g3_e3e-4_s2.6.npz",
+ "eps": 0.0003,
+ "K1": 64,
+ "K_r": 16,
+ "rows": [
+  {
+   "mu_over_eps2": 20.0,
+   "K_r": 16,
+   "s_over_eps2": 2.6,
+   "ub_ldl_certified_pd": false,
+   "ldl_pivot_lower_min": -0.3284464729467093,
+   "ldl_npivots": 18,
+   "eig_min_scaled_H_float": -6.967065422574772e-09,
+   "shift_mean": 1.8502032447781394,
+   "shift_max": 14.470967649729783,
+   "D_Lambda_max": 0.1083823533282261,
+   "D_Lambda_mean": 0.00782640246570153,
+   "Es_max": 7.711373345679252e-12,
+   "mu2_used_upper": 3.24e-12
+  },
+  {
+   "mu_over_eps2": 12.0,
+   "K_r": 16,
+   "s_over_eps2": 2.6,
+   "ub_ldl_certified_pd": false,
+   "ldl_pivot_lower_min": -0.3284464571958337,
+   "ldl_npivots": 18,
+   "eig_min_scaled_H_float": -3.6431050675331584e-09,
+   "shift_mean": 1.8502032447781394,
+   "shift_max": 14.470967649729783,
+   "D_Lambda_max": 0.1083823533282261,
+   "D_Lambda_mean": 0.00782640246570269,
+   "Es_max": 7.711373345545362e-12,
+   "mu2_used_upper": 1.1664e-12
+  }
+ ],
+ "doc": "Route S, wave D: the final positivity test of the augmented order-3 (RI) from a dumped interval Gamma (s_ri3b.py with\nS_RI3_DUMP), with a choice of mu. Rigorous given the dumped enclosures (mid +- rad, rad an outward upper bound):\n  Gamma <= Gu := D^{-1}(mid_s + diag(row sums of rad_s))D^{-1}  (scaled by D = diag(mid Gamma)^{1/2}, Gershgorin form),\n  Lambda = Lambda_m + dL with |dL_ij| <= Lr_ij (Hermitian), so dL >= -diag(row sums of Lr) =: -D_L, and\n  Gu^{-1} + Lambda >= Gu^{-1} + Lambda_m - D_L; positivity of H = Gu + Gu (Lambda_m - D_L) Gu, a point matrix product,\n  is decided by an interval LDL* after a congruence by diag(H)^{-1/2}, with the a priori float error bound\n  |fl(AB) - AB| <= 2 gamma_{n+2} |A||B| for each product.\nusage: python -B s_ub3.py OUT.json DUMP.npz K_r mu [mu ...]   (K_r: augmentation on the even coordinates |k| <= K_r)\n"
+}

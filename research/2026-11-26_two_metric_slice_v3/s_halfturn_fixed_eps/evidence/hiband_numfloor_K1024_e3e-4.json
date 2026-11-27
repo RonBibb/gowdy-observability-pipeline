@@ -1,0 +1,120 @@
+{
+ "npz": "/mnt/linux-research/research-scratch/2026-11-26_gowdy_v2/route6b/exp_K1024_pi2.npz",
+ "eps": 0.0003,
+ "K": 1024,
+ "R0_columns_orthogonal": 0.0,
+ "rows": [
+  {
+   "K1": 0,
+   "n_cols": 2046,
+   "Effprime_sigma_min_over_eps2": 4.163966093458565,
+   "leading_sigma_min_over_eps2": 4.079802513274407,
+   "norm_v_minus_v0": 0.7554316379220035,
+   "norm_W_minus_W0": 2.729978397781252,
+   "norm_delta_rho": 0.45001874770085676,
+   "norm_v": 1.0818853605466876
+  },
+  {
+   "K1": 4,
+   "n_cols": 2040,
+   "Effprime_sigma_min_over_eps2": 4.164186301608688,
+   "leading_sigma_min_over_eps2": 4.164161568016893,
+   "norm_v_minus_v0": 0.03736089113759887,
+   "norm_W_minus_W0": 0.04352530851926947,
+   "norm_delta_rho": 0.02174963877155607,
+   "norm_v": 1.0818853374727666
+  },
+  {
+   "K1": 6,
+   "n_cols": 2036,
+   "Effprime_sigma_min_over_eps2": 4.164187636066906,
+   "leading_sigma_min_over_eps2": 4.164164010114236,
+   "norm_v_minus_v0": 0.024330815010016292,
+   "norm_W_minus_W0": 0.032332699704211806,
+   "norm_delta_rho": 0.015034412469141532,
+   "norm_v": 1.081885330755482
+  },
+  {
+   "K1": 8,
+   "n_cols": 2032,
+   "Effprime_sigma_min_over_eps2": 4.164189193363758,
+   "leading_sigma_min_over_eps2": 4.164166476849706,
+   "norm_v_minus_v0": 0.018227604048232593,
+   "norm_W_minus_W0": 0.02622912000588174,
+   "norm_delta_rho": 0.01155668648133143,
+   "norm_v": 1.0818853232696193
+  },
+  {
+   "K1": 12,
+   "n_cols": 2024,
+   "Effprime_sigma_min_over_eps2": 4.1641927168705,
+   "leading_sigma_min_over_eps2": 4.164171485419761,
+   "norm_v_minus_v0": 0.012244282384592658,
+   "norm_W_minus_W0": 0.019015443158073936,
+   "norm_delta_rho": 0.00796533205208431,
+   "norm_v": 1.081885307707037
+  },
+  {
+   "K1": 16,
+   "n_cols": 2016,
+   "Effprime_sigma_min_over_eps2": 4.16419662398225,
+   "leading_sigma_min_over_eps2": 4.164176596139053,
+   "norm_v_minus_v0": 0.009262558647842407,
+   "norm_W_minus_W0": 0.014930219158854263,
+   "norm_delta_rho": 0.00610851586589996,
+   "norm_v": 1.0818852879584488
+  },
+  {
+   "K1": 32,
+   "n_cols": 1984,
+   "Effprime_sigma_min_over_eps2": 4.16421478922337,
+   "leading_sigma_min_over_eps2": 4.164198111168167,
+   "norm_v_minus_v0": 0.004742997384864501,
+   "norm_W_minus_W0": 0.00810437561019649,
+   "norm_delta_rho": 0.0032018568288672404,
+   "norm_v": 1.0818851925140884
+  },
+  {
+   "K1": 64,
+   "n_cols": 1920,
+   "Effprime_sigma_min_over_eps2": 4.164259885773081,
+   "leading_sigma_min_over_eps2": 4.1642468701091016,
+   "norm_v_minus_v0": 0.0024237623059500182,
+   "norm_W_minus_W0": 0.0042877690011629156,
+   "norm_delta_rho": 0.0016609480079055677,
+   "norm_v": 1.0818849431539375
+  },
+  {
+   "K1": 128,
+   "n_cols": 1792,
+   "Effprime_sigma_min_over_eps2": 4.164383257270014,
+   "leading_sigma_min_over_eps2": 4.164373540715692,
+   "norm_v_minus_v0": 0.001232619145078397,
+   "norm_W_minus_W0": 0.0022297677277109285,
+   "norm_delta_rho": 0.0008532150262458677,
+   "norm_v": 1.081884270177608
+  },
+  {
+   "K1": 256,
+   "n_cols": 1536,
+   "Effprime_sigma_min_over_eps2": 4.1648329759546,
+   "leading_sigma_min_over_eps2": 4.164825287129692,
+   "norm_v_minus_v0": 0.0006238858398884613,
+   "norm_W_minus_W0": 0.0011453240233468467,
+   "norm_delta_rho": 0.0004348012613197555,
+   "norm_v": 1.0818822025566075
+  },
+  {
+   "K1": 512,
+   "n_cols": 1024,
+   "Effprime_sigma_min_over_eps2": 4.168872509872294,
+   "leading_sigma_min_over_eps2": 4.168863132945408,
+   "norm_v_minus_v0": 0.00031458212213251026,
+   "norm_W_minus_W0": 0.000583155527804721,
+   "norm_delta_rho": 0.0002202485957110211,
+   "norm_v": 1.0818720032163074
+  }
+ ],
+ "wall_s": 762.3000113964081,
+ "label": "numerically observed (6B's expansion, complex basis, both sectors); compare with the proved bounds"
+}

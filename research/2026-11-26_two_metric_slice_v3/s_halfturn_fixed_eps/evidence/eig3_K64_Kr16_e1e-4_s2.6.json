@@ -1,0 +1,33 @@
+{
+ "dump": "/mnt/linux-research/research-scratch/2026-11-26_gowdy_v3/s/g3_e1e-4_s2.6.npz",
+ "eps": 0.0001,
+ "K1": 64,
+ "K_r": 16,
+ "rows": [
+  {
+   "s_over_eps2": 2.6,
+   "mu_over_eps2": 8.0,
+   "K_r": 16,
+   "ub_ldl_certified_pd": false,
+   "certified_by": "verified eigenvalue bound",
+   "lambda_min_float": -2.292691798215203e-10,
+   "orthogonality_defect_upper": 3.8210604881299414e-12,
+   "residual_upper": 6.665501834699711e-12,
+   "enclosure_inf_norm_upper": 7.240889156853801e-11,
+   "lambda_min_lower_bound": -1.0
+  },
+  {
+   "s_over_eps2": 2.6,
+   "mu_over_eps2": 5.0,
+   "K_r": 16,
+   "ub_ldl_certified_pd": false,
+   "certified_by": "verified eigenvalue bound",
+   "lambda_min_float": -1.9278920508529081e-10,
+   "orthogonality_defect_upper": 3.823400320324688e-12,
+   "residual_upper": 6.650566698499203e-12,
+   "enclosure_inf_norm_upper": 7.240889045012764e-11,
+   "lambda_min_lower_bound": -1.0
+  }
+ ],
+ "doc": "Route S, wave D: a verified smallest-eigenvalue bound for the final matrix of s_ub3.py (same H, same enclosure), in\nplace of the interval LDL*, whose widths grow through the elimination of a matrix with condition ~1e9.\n\nWith Hs the congruence-scaled point matrix and Es its entrywise enclosure radius (s_ub3.py), every Hermitian H_true in\n[Hs - Es, Hs + Es] has lambda_min(H_true) >= lambda_min(Hs) - ||Es||_inf (Weyl; ||E||_2 <= ||Es||_inf for |E| <= Es,\nEs symmetric). For lambda_min(Hs): with a float eigendecomposition Hs ~ V L V^*, all L > 0,\n  lambda_min(Hs) >= min(L) (1 - ||V^* V - I||_2) - ||Hs - V L V^*||_2      (Ostrowski for V L V^*, then Weyl),\nwhere both norms are bounded by Frobenius norms of the computed matrices plus their a priori rounding bounds\n2 gamma_{n+2} |A||B|. All final sums are taken in interval arithmetic and rounded outward.\n\nusage: python -B s_eigcert3.py OUT.json DUMP.npz K_r mu [mu ...]\n"
+}

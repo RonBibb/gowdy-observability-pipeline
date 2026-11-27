@@ -1,0 +1,13 @@
+{
+ "lam": "3/100",
+ "method_b": {
+  "C_upper": [
+   326035.77877149737,
+   6017674.668414138,
+   97655910.03211412,
+   3880488264.7414727
+  ]
+ },
+ "source": "out/assemble_e1e-4_K256.json:C_s_direct_true_upper",
+ "label": "conditional C_s (not certified) used only to evaluate the radius formula"
+}

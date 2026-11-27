@@ -1,0 +1,29 @@
+{
+ "rows": [
+  {
+   "s": 1,
+   "eps0": "3e-4",
+   "N": 400,
+   "M_upper": 6567.293070621483,
+   "R1_norm_upper": 51.308622816948144,
+   "R2_norm_upper": 516.3027407355966,
+   "bootstrap_closed": true,
+   "bootstrap_bound": 160.0,
+   "NP_c": 47.23952483832631,
+   "NQ_c": 42.84184848189455
+  },
+  {
+   "s": 1,
+   "eps0": "1e-4",
+   "N": 400,
+   "M_upper": 6538.858704537674,
+   "R1_norm_upper": 51.308622816948144,
+   "R2_norm_upper": 516.3027407355966,
+   "bootstrap_closed": true,
+   "bootstrap_bound": 160.0,
+   "NP_c": 46.91233324772043,
+   "NQ_c": 42.17716777483691
+  }
+ ],
+ "label": "S-a at order 1 (H^1 inputs; H^2 OP, OQ; H^1 Rc, Ra, Lc as in s_bound.py with s = 1), my run"
+}

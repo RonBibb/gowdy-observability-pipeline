@@ -1,0 +1,967 @@
+{
+ "v0_tol": 0.003,
+ "kappa_target": 0.04,
+ "grid_step": 0.0024999999999999467,
+ "rows": [
+  {
+   "lam": 0.005,
+   "d_minus": 1.5607981594205842,
+   "d_plus": 1.580794494168918,
+   "predicted_interval": [
+    1.5607981594205842,
+    1.580794494168918
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "V0 wall x = pi",
+   "kappa_at_pi2": 0.3304447200016415
+  },
+  {
+   "lam": 0.01,
+   "d_minus": 1.550810970865888,
+   "d_plus": 1.5907816827239052,
+   "predicted_interval": [
+    1.550810970865888,
+    1.5907816827239052
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "V0 wall x = pi",
+   "kappa_at_pi2": 0.40781094466228285
+  },
+  {
+   "lam": 0.015,
+   "d_minus": 1.5408456556276424,
+   "d_plus": 1.600746997962151,
+   "predicted_interval": [
+    1.5408456556276424,
+    1.600746997962151
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "V0 wall x = pi",
+   "kappa_at_pi2": 0.4499289824103555
+  },
+  {
+   "lam": 0.02,
+   "d_minus": 1.53091294128448,
+   "d_plus": 1.6106797123053134,
+   "predicted_interval": [
+    1.53091294128448,
+    1.6106797123053134
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "V0 wall x = pi",
+   "kappa_at_pi2": 0.47556525668366173
+  },
+  {
+   "lam": 0.025,
+   "d_minus": 1.5210233092679795,
+   "d_plus": 1.6205693443218139,
+   "predicted_interval": [
+    1.5210233092679795,
+    1.6205693443218139
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "V0 wall x = pi",
+   "kappa_at_pi2": 0.4918975955043965
+  },
+  {
+   "lam": 0.03,
+   "d_minus": 1.5111869205326072,
+   "d_plus": 1.6304057330571862,
+   "predicted_interval": [
+    1.5111869205326072,
+    1.6304057330571862
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "V0 wall x = pi",
+   "kappa_at_pi2": 0.5023955349370615
+  },
+  {
+   "lam": 0.035,
+   "d_minus": 1.501413547457822,
+   "d_plus": 1.6401791061319713,
+   "predicted_interval": [
+    1.501413547457822,
+    1.6401791061319713
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "V0 wall x = pi",
+   "kappa_at_pi2": 0.5089725395891271
+  },
+  {
+   "lam": 0.04,
+   "d_minus": 1.491712513090528,
+   "d_plus": 1.6498801404992662,
+   "predicted_interval": [
+    1.491712513090528,
+    1.6498801404992662
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "V0 wall x = pi",
+   "kappa_at_pi2": 0.5127807503292913
+  },
+  {
+   "lam": 0.045,
+   "d_minus": 1.4820926385763675,
+   "d_plus": 1.659500015013429,
+   "predicted_interval": [
+    1.4820926385763675,
+    1.659500015013429
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "V0 wall x = pi",
+   "kappa_at_pi2": 0.5145601299831513
+  },
+  {
+   "lam": 0.05,
+   "d_minus": 1.4725621993535452,
+   "d_plus": 1.6690304542362533,
+   "predicted_interval": [
+    1.4725621993535452,
+    1.6690304542362533
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "V0 wall x = pi",
+   "kappa_at_pi2": 0.514809639702894
+  },
+  {
+   "lam": 0.055,
+   "d_minus": 1.4631288904067659,
+   "d_plus": 1.678463763183025,
+   "predicted_interval": [
+    1.4631288904067659,
+    1.665
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "V0 interior zero",
+   "kappa_at_pi2": 0.5138797355846666
+  },
+  {
+   "lam": 0.06,
+   "d_minus": 1.4537998006145547,
+   "d_plus": 1.687792852976189,
+   "predicted_interval": [
+    1.4537998006145547,
+    1.6425
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "V0 interior zero",
+   "kappa_at_pi2": 0.5120245229371421
+  },
+  {
+   "lam": 0.065,
+   "d_minus": 1.4445813959806233,
+   "d_plus": 1.6970112576091698,
+   "predicted_interval": [
+    1.4445813959806233,
+    1.62
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "V0 interior zero",
+   "kappa_at_pi2": 0.5094341879076383
+  },
+  {
+   "lam": 0.07,
+   "d_minus": 1.4354795113365522,
+   "d_plus": 1.706113142253241,
+   "predicted_interval": [
+    1.4354795113365522,
+    1.5950000000000002
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "V0 interior zero",
+   "kappa_at_pi2": 0.5062542495575142
+  },
+  {
+   "lam": 0.075,
+   "d_minus": 1.426499349913056,
+   "d_plus": 1.7150933036767373,
+   "predicted_interval": [
+    1.57,
+    1.7150933036767373
+   ],
+   "lower_obstruction": "V0 interior zero",
+   "upper_obstruction": "V0 wall x = pi",
+   "kappa_at_pi2": 0.5084603065157207
+  },
+  {
+   "lam": 0.08,
+   "d_minus": 1.4176454900687652,
+   "d_plus": 1.723947163521028,
+   "predicted_interval": [
+    1.5450000000000002,
+    1.723947163521028
+   ],
+   "lower_obstruction": "V0 interior zero",
+   "upper_obstruction": "V0 wall x = pi",
+   "kappa_at_pi2": 0.4985386500701962
+  },
+  {
+   "lam": 0.085,
+   "d_minus": 1.408921898350831,
+   "d_plus": 1.7326707552389624,
+   "predicted_interval": [
+    1.52,
+    1.7225000000000001
+   ],
+   "lower_obstruction": "V0 interior zero",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.49416373281468645
+  },
+  {
+   "lam": 0.09,
+   "d_minus": 1.400331948019089,
+   "d_plus": 1.7412607055707041,
+   "predicted_interval": [
+    1.495,
+    1.7200000000000002
+   ],
+   "lower_obstruction": "V0 interior zero",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.48952992431196923
+  },
+  {
+   "lam": 0.095,
+   "d_minus": 1.3918784421424812,
+   "d_plus": 1.749714211447312,
+   "predicted_interval": [
+    1.4725000000000001,
+    1.7175000000000002
+   ],
+   "lower_obstruction": "V0 interior zero",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.48468310243648627
+  },
+  {
+   "lam": 0.1,
+   "d_minus": 1.3835636403875606,
+   "d_plus": 1.7580290132022327,
+   "predicted_interval": [
+    1.4500000000000002,
+    1.7150000000000003
+   ],
+   "lower_obstruction": "V0 interior zero",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.47966234169546695
+  },
+  {
+   "lam": 0.105,
+   "d_minus": 1.3753892886543981,
+   "d_plus": 1.766203364935395,
+   "predicted_interval": [
+    1.4300000000000002,
+    1.7125000000000001
+   ],
+   "lower_obstruction": "V0 interior zero",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.4745003806875005
+  },
+  {
+   "lam": 0.11,
+   "d_minus": 1.367356650769919,
+   "d_plus": 1.774236002819874,
+   "predicted_interval": [
+    1.4100000000000001,
+    1.7100000000000002
+   ],
+   "lower_obstruction": "V0 interior zero",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.4692253095546871
+  },
+  {
+   "lam": 0.115,
+   "d_minus": 1.3594665415172675,
+   "d_plus": 1.7821261120725256,
+   "predicted_interval": [
+    1.3900000000000001,
+    1.7075
+   ],
+   "lower_obstruction": "V0 interior zero",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.4638606425830294
+  },
+  {
+   "lam": 0.12,
+   "d_minus": 1.3517193603572113,
+   "d_plus": 1.7898732932325818,
+   "predicted_interval": [
+    1.3725,
+    1.705
+   ],
+   "lower_obstruction": "V0 interior zero",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.4584264739400583
+  },
+  {
+   "lam": 0.125,
+   "d_minus": 1.3441151252795192,
+   "d_plus": 1.7974775283102742,
+   "predicted_interval": [
+    1.3575000000000002,
+    1.705
+   ],
+   "lower_obstruction": "V0 interior zero",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.4529400064810001
+  },
+  {
+   "lam": 0.13,
+   "d_minus": 1.3366535063049838,
+   "d_plus": 1.8049391472848093,
+   "predicted_interval": [
+    1.3366535063049838,
+    1.7025000000000001
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.44741606335721007
+  },
+  {
+   "lam": 0.135,
+   "d_minus": 1.3293338582394172,
+   "d_plus": 1.8122587953503762,
+   "predicted_interval": [
+    1.3293338582394172,
+    1.7000000000000002
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.4418673453214919
+  },
+  {
+   "lam": 0.14,
+   "d_minus": 1.3221552523572764,
+   "d_plus": 1.819437401232517,
+   "predicted_interval": [
+    1.3221552523572764,
+    1.6975000000000002
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.43630496042610606
+  },
+  {
+   "lam": 0.145,
+   "d_minus": 1.3151165067630657,
+   "d_plus": 1.8264761468267274,
+   "predicted_interval": [
+    1.3151165067630657,
+    1.6950000000000003
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.43073850956244514
+  },
+  {
+   "lam": 0.15,
+   "d_minus": 1.3082162152422672,
+   "d_plus": 1.8333764383475262,
+   "predicted_interval": [
+    1.3082162152422672,
+    1.6950000000000003
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.4251762772300656
+  },
+  {
+   "lam": 0.155,
+   "d_minus": 1.3014527744698234,
+   "d_plus": 1.8401398791199697,
+   "predicted_interval": [
+    1.3014527744698234,
+    1.6925000000000001
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.41962559627342605
+  },
+  {
+   "lam": 0.16,
+   "d_minus": 1.2948244094929777,
+   "d_plus": 1.8467682440968156,
+   "predicted_interval": [
+    1.2948244094929777,
+    1.6900000000000002
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.4140927941153237
+  },
+  {
+   "lam": 0.165,
+   "d_minus": 1.2883291974467475,
+   "d_plus": 1.8532634561430459,
+   "predicted_interval": [
+    1.2883291974467475,
+    1.6900000000000002
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.4085834057235103
+  },
+  {
+   "lam": 0.17,
+   "d_minus": 1.2819650894948766,
+   "d_plus": 1.8596275640949167,
+   "predicted_interval": [
+    1.2819650894948766,
+    1.6875
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.40310230751071924
+  },
+  {
+   "lam": 0.175,
+   "d_minus": 1.2757299310172712,
+   "d_plus": 1.8658627225725222,
+   "predicted_interval": [
+    1.2757299310172712,
+    1.685
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.3976536986005109
+  },
+  {
+   "lam": 0.18,
+   "d_minus": 1.2696214800873382,
+   "d_plus": 1.8719711735024551,
+   "predicted_interval": [
+    1.2696214800873382,
+    1.685
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.39224131643565613
+  },
+  {
+   "lam": 0.185,
+   "d_minus": 1.2636374242999378,
+   "d_plus": 1.8779552292898558,
+   "predicted_interval": [
+    1.2636374242999378,
+    1.6825
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.38686840449640136
+  },
+  {
+   "lam": 0.19,
+   "d_minus": 1.2577753960234979,
+   "d_plus": 1.8838172575662955,
+   "predicted_interval": [
+    1.2577753960234979,
+    1.6800000000000002
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.3815377966632573
+  },
+  {
+   "lam": 0.195,
+   "d_minus": 1.2520329861589032,
+   "d_plus": 1.8895596674308972,
+   "predicted_interval": [
+    1.2520329861589032,
+    1.6800000000000002
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.3762519738214453
+  },
+  {
+   "lam": 0.2,
+   "d_minus": 1.246407756493537,
+   "d_plus": 1.895184897096264,
+   "predicted_interval": [
+    1.246407756493537,
+    1.6775000000000002
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.37101307960564034
+  },
+  {
+   "lam": 0.205,
+   "d_minus": 1.2408972507421985,
+   "d_plus": 1.9006954028476026,
+   "predicted_interval": [
+    1.2408972507421985,
+    1.6775000000000002
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.36582299901135895
+  },
+  {
+   "lam": 0.21,
+   "d_minus": 1.2354990043673966,
+   "d_plus": 1.9060936492224048,
+   "predicted_interval": [
+    1.2354990043673966,
+    1.6750000000000003
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.36068336014168584
+  },
+  {
+   "lam": 0.215,
+   "d_minus": 1.2302105532710683,
+   "d_plus": 1.9113821003187332,
+   "predicted_interval": [
+    1.2302105532710683,
+    1.6725
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.3555955477654315
+  },
+  {
+   "lam": 0.22,
+   "d_minus": 1.2250294414475997,
+   "d_plus": 1.916563212142202,
+   "predicted_interval": [
+    1.2250294414475997,
+    1.6725
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.35056078397372714
+  },
+  {
+   "lam": 0.225,
+   "d_minus": 1.2199532276850256,
+   "d_plus": 1.9216394259047762,
+   "predicted_interval": [
+    1.2199532276850256,
+    1.6700000000000002
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.3455800956856026
+  },
+  {
+   "lam": 0.23,
+   "d_minus": 1.2149794913975005,
+   "d_plus": 1.9266131621922613,
+   "predicted_interval": [
+    1.2149794913975005,
+    1.6700000000000002
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.3406543471865622
+  },
+  {
+   "lam": 0.235,
+   "d_minus": 1.2101058376678335,
+   "d_plus": 1.9314868159219276,
+   "predicted_interval": [
+    1.2101058376678335,
+    1.6675
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.3357842809638887
+  },
+  {
+   "lam": 0.24,
+   "d_minus": 1.2053299015742642,
+   "d_plus": 1.9362627520154967,
+   "predicted_interval": [
+    1.2053299015742642,
+    1.6675
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.3309705014632855
+  },
+  {
+   "lam": 0.245,
+   "d_minus": 1.2006493518708712,
+   "d_plus": 1.9409433017188895,
+   "predicted_interval": [
+    1.2006493518708712,
+    1.665
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.3262135069874102
+  },
+  {
+   "lam": 0.25,
+   "d_minus": 1.1960618940861625,
+   "d_plus": 1.9455307595035982,
+   "predicted_interval": [
+    1.1960618940861625,
+    1.665
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.3215136877114935
+  },
+  {
+   "lam": 0.255,
+   "d_minus": 1.1915652730995971,
+   "d_plus": 1.9500273804901638,
+   "predicted_interval": [
+    1.1915652730995971,
+    1.6625
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.316871354770212
+  },
+  {
+   "lam": 0.26,
+   "d_minus": 1.1871572752511108,
+   "d_plus": 1.9544353783386506,
+   "predicted_interval": [
+    1.1871572752511108,
+    1.6625
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.31228673064562634
+  },
+  {
+   "lam": 0.265,
+   "d_minus": 1.1828357300341938,
+   "d_plus": 1.9587569235555682,
+   "predicted_interval": [
+    1.1828357300341938,
+    1.6625
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.3077599670875086
+  },
+  {
+   "lam": 0.27,
+   "d_minus": 1.1785985114187687,
+   "d_plus": 1.962994142170994,
+   "predicted_interval": [
+    1.1785985114187687,
+    1.6600000000000001
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.3032911477267181
+  },
+  {
+   "lam": 0.275,
+   "d_minus": 1.1744435388460246,
+   "d_plus": 1.9671491147437392,
+   "predicted_interval": [
+    1.1744435388460246,
+    1.6600000000000001
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.2988803027307079
+  },
+  {
+   "lam": 0.28,
+   "d_minus": 1.170368777933534,
+   "d_plus": 1.9712238756562308,
+   "predicted_interval": [
+    1.170368777933534,
+    1.6575000000000002
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.2945274025130879
+  },
+  {
+   "lam": 0.285,
+   "d_minus": 1.1663722409253972,
+   "d_plus": 1.9752204126643689,
+   "predicted_interval": [
+    1.1663722409253972,
+    1.6575000000000002
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.2902323712084991
+  },
+  {
+   "lam": 0.29,
+   "d_minus": 1.1624519869188221,
+   "d_plus": 1.9791406666709452,
+   "predicted_interval": [
+    1.1624519869188221,
+    1.6550000000000002
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.28599509165081743
+  },
+  {
+   "lam": 0.295,
+   "d_minus": 1.1586061218954768,
+   "d_plus": 1.9829865316942918,
+   "predicted_interval": [
+    1.1586061218954768,
+    1.6550000000000002
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.28181540061821614
+  },
+  {
+   "lam": 0.3,
+   "d_minus": 1.154832798583107,
+   "d_plus": 1.986759855006663,
+   "predicted_interval": [
+    1.154832798583107,
+    1.6550000000000002
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.2776931041296247
+  },
+  {
+   "lam": 0.305,
+   "d_minus": 1.1511302161703123,
+   "d_plus": 1.990462437419459,
+   "predicted_interval": [
+    1.1511302161703123,
+    1.6525
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.27362797013833373
+  },
+  {
+   "lam": 0.31,
+   "d_minus": 1.1474966198949907,
+   "d_plus": 1.994096033694782,
+   "predicted_interval": [
+    1.1474966198949907,
+    1.6525
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.269619738329395
+  },
+  {
+   "lam": 0.315,
+   "d_minus": 1.1439303005247883,
+   "d_plus": 1.9976623530649857,
+   "predicted_interval": [
+    1.1439303005247883,
+    1.6525
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.26566811866833445
+  },
+  {
+   "lam": 0.32,
+   "d_minus": 1.1404295937459135,
+   "d_plus": 2.001163059843862,
+   "predicted_interval": [
+    1.1404295937459135,
+    1.6500000000000001
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.261787190291445
+  },
+  {
+   "lam": 0.325,
+   "d_minus": 1.136992879474882,
+   "d_plus": 2.0045997741148947,
+   "predicted_interval": [
+    1.136992879474882,
+    1.6500000000000001
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.2580116411966951
+  },
+  {
+   "lam": 0.33,
+   "d_minus": 1.1336185811061343,
+   "d_plus": 2.007974072483644,
+   "predicted_interval": [
+    1.1336185811061343,
+    1.6475
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.2543391772417049
+  },
+  {
+   "lam": 0.335,
+   "d_minus": 1.1303051647069928,
+   "d_plus": 2.0112874888827865,
+   "predicted_interval": [
+    1.1303051647069928,
+    1.6475
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.25076579151305833
+  },
+  {
+   "lam": 0.34,
+   "d_minus": 1.1270511381701132,
+   "d_plus": 2.0145415154196673,
+   "predicted_interval": [
+    1.1270511381701132,
+    1.6475
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.24728767314084035
+  },
+  {
+   "lam": 0.345,
+   "d_minus": 1.1238550503323779,
+   "d_plus": 2.017737603257404,
+   "predicted_interval": [
+    1.1238550503323779,
+    1.645
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.24390119609673033
+  },
+  {
+   "lam": 0.35,
+   "d_minus": 1.120715490068116,
+   "d_plus": 2.0208771635216665,
+   "predicted_interval": [
+    1.120715490068116,
+    1.645
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.24060290869513867
+  },
+  {
+   "lam": 0.355,
+   "d_minus": 1.1176310853635703,
+   "d_plus": 2.023961568226213,
+   "predicted_interval": [
+    1.1176310853635703,
+    1.645
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.2373895237523953
+  },
+  {
+   "lam": 0.36,
+   "d_minus": 1.1146005023786638,
+   "d_plus": 2.0269921512111204,
+   "predicted_interval": [
+    1.1146005023786638,
+    1.645
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.2342579093615002
+  },
+  {
+   "lam": 0.365,
+   "d_minus": 1.1116224445013556,
+   "d_plus": 2.0299702090884297,
+   "predicted_interval": [
+    1.1116224445013556,
+    1.6425
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.23120508024241182
+  },
+  {
+   "lam": 0.37,
+   "d_minus": 1.1086956513991761,
+   "d_plus": 2.03289700219061,
+   "predicted_interval": [
+    1.1086956513991761,
+    1.6425
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.22822818963025632
+  },
+  {
+   "lam": 0.375,
+   "d_minus": 1.1058188980719243,
+   "d_plus": 2.0357737555178623,
+   "predicted_interval": [
+    1.1058188980719243,
+    1.6425
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.2253245216661665
+  },
+  {
+   "lam": 0.38,
+   "d_minus": 1.1029909939089573,
+   "d_plus": 2.0386016596808303,
+   "predicted_interval": [
+    1.1029909939089573,
+    1.6400000000000001
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.22249148425768717
+  },
+  {
+   "lam": 0.385,
+   "d_minus": 1.1002107817540132,
+   "d_plus": 2.0413818718357746,
+   "predicted_interval": [
+    1.1002107817540132,
+    1.6400000000000001
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.21972660237781833
+  },
+  {
+   "lam": 0.39,
+   "d_minus": 1.0974771369800815,
+   "d_plus": 2.044115516609707,
+   "predicted_interval": [
+    1.0974771369800815,
+    1.6400000000000001
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.21702751177378202
+  },
+  {
+   "lam": 0.395,
+   "d_minus": 1.09478896657644,
+   "d_plus": 2.046803687013349,
+   "predicted_interval": [
+    1.09478896657644,
+    1.6375000000000002
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.21439195305851955
+  },
+  {
+   "lam": 0.4,
+   "d_minus": 1.0921452082496483,
+   "d_plus": 2.0494474453401414,
+   "predicted_interval": [
+    1.0921452082496483,
+    1.6375000000000002
+   ],
+   "lower_obstruction": "V0 wall x = 0",
+   "upper_obstruction": "kappa_D near-zero",
+   "kappa_at_pi2": 0.21181776615972372
+  }
+ ]
+}

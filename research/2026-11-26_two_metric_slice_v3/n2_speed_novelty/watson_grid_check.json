@@ -1,0 +1,47 @@
+{
+ "Cpus_allowed_list": "0-7",
+ "grid": {
+  "n": 5199001,
+  "x_min": 1e-08,
+  "x_max": 4999.99899999945,
+  "spacing": "logspace 1e-8..1 (200001 pts) + step 1e-3 on [1, 5000)"
+ },
+ "max_sqrt_x_abs_J0": 0.7978845587839744,
+ "argmax_x": 4970.784999999452,
+ "sqrt_2_over_pi": 0.7978845608028654,
+ "max_x_M0sq": 0.6366197691844815,
+ "two_over_pi": 0.6366197723675814,
+ "coarse_monotone_check": {
+  "step": 0.5,
+  "n": 10000,
+  "decreasing_steps": 0,
+  "min_increment": 6.370459715299148e-13
+ },
+ "deficit_vs_DLMF_10_18_17": [
+  {
+   "x": 10.0,
+   "deficit": 0.0007829813377052686,
+   "leading_prediction": 0.0007957747154594768
+  },
+  {
+   "x": 100.0,
+   "deficit": 7.956404983522347e-06,
+   "leading_prediction": 7.957747154594767e-06
+  },
+  {
+   "x": 1000.0,
+   "deficit": 7.957733694219371e-08,
+   "leading_prediction": 7.957747154594767e-08
+  }
+ ],
+ "max_sqrt_pi_k_abs_J0_2k": 0.9999999999313718,
+ "argmax_k": 91127,
+ "route6R_tail": {
+  "lead": 0.027493802905527664,
+  "rem": 0.01374818066596411,
+  "pref": 1.0661237134439798,
+  "even_tail_k65": 4.846967026595289,
+  "odd_tail_k65": 0.0020361289393785297
+ },
+ "wall_s": 0.51
+}

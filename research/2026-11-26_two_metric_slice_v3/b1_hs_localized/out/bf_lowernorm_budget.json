@@ -1,0 +1,124 @@
+{
+ "point": {
+  "lam": "3/100",
+  "eps": "1/10000",
+  "d": "pi/2",
+  "configuration": "D"
+ },
+ "target_floor": 1.17e-10,
+ "far_window_threshold": {
+  "note": "window operators approach a 4-periodic limit operator; the largest non-eps deviation is the Bessel correction of the P-modes, <k>|e_k| <= 0.0575/k, below 0.1 x floor (3.6e-6) for k >= 1.6e4",
+  "K_far": 16000
+ },
+ "levels": [
+  {
+   "s": 0,
+   "floor_estimates_over_eps": {
+    "32": 0.5547225477726778,
+    "64": 0.414812295460212,
+    "128": 0.3905868656679427,
+    "256": 0.39034954225319063
+   },
+   "delta_full_over_eps": {
+    "V": 0.10903883205259218,
+    "dlambda_c": [
+     0.04436520105724409,
+     0.04243675753828752,
+     0.10920146557371177
+    ],
+    "dlambda_a": 0.0005334384841540392,
+    "rss": 0.22429242906990446
+   },
+   "first_order_deviation_EW_over_eps": 20.702471095625636,
+   "R2_over_eps": 0.06941627644054817,
+   "c2_full": 1.212114746271934e-06,
+   "band_sum_r_abs_r_norm_over_eps_estimate": 6.026042088458404,
+   "eps_loc_over_eps_times_N": 9.465684777661908,
+   "N_for_eps_loc_le_tenth_of_floor": 242.49252920917283,
+   "signed_margin_full_over_eps_at_that_N": 0.12702215895796712,
+   "delta_ratio_to_floor": 0.5745938057855405
+  },
+  {
+   "s": 1,
+   "floor_estimates_over_eps": {
+    "32": 0.5323179251755518,
+    "64": 0.3803350602877141,
+    "128": 0.35999332260239564,
+    "256": 0.35995986531156127
+   },
+   "delta_full_over_eps": {
+    "V": 0.30242099246173315,
+    "dlambda_c": [
+     0.12233859451240152,
+     0.1173286195365886,
+     0.303167123772022
+    ],
+    "dlambda_a": 0.001456079284086539,
+    "rss": 0.6213933497922214
+   },
+   "first_order_deviation_EW_over_eps": 34.49291731767194,
+   "R2_over_eps": 0.1925271833801666,
+   "c2_full": 3.3501826492216564e-06,
+   "band_sum_r_abs_r_norm_over_eps_estimate": 9.358306186376689,
+   "eps_loc_over_eps_times_N": 14.699992982582462,
+   "N_for_eps_loc_le_tenth_of_floor": 408.37866660103793,
+   "signed_margin_full_over_eps_at_that_N": -0.29742947101181627,
+   "delta_ratio_to_floor": 1.726285093629474
+  },
+  {
+   "s": 2,
+   "floor_estimates_over_eps": {
+    "32": 0.6648500457244617,
+    "64": 0.4055512818316471,
+    "128": 0.35932854843925116,
+    "256": 0.35914813248685795
+   },
+   "delta_full_over_eps": {
+    "V": 0.861337086169292,
+    "dlambda_c": [
+     0.3456725179375274,
+     0.3325016331745087,
+     0.8648888207289083
+    ],
+    "dlambda_a": 0.004050033950534688,
+    "rss": 1.7671902313707526
+   },
+   "first_order_deviation_EW_over_eps": 58.24839673345201,
+   "R2_over_eps": 0.5483442197288505,
+   "c2_full": 9.486887641399311e-06,
+   "band_sum_r_abs_r_norm_over_eps_estimate": 15.104434041042632,
+   "eps_loc_over_eps_times_N": 23.725989509985563,
+   "N_for_eps_loc_le_tenth_of_floor": 660.6184847934229,
+   "signed_margin_full_over_eps_at_that_N": -1.4439569121325804,
+   "delta_ratio_to_floor": 4.9205051384623815
+  },
+  {
+   "s": 3,
+   "floor_estimates_over_eps": {
+    "32": 0.8100246746279545,
+    "64": 0.4404084882092475,
+    "128": 0.3596152561673948,
+    "256": 0.35898293318399693
+   },
+   "delta_full_over_eps": {
+    "V": 2.5473923187037655,
+    "dlambda_c": [
+     1.0115583320527497,
+     0.975474523745239,
+     2.5652109192636243
+    ],
+    "dlambda_a": 0.011564590887662742,
+    "rss": 5.216537621137276
+   },
+   "first_order_deviation_EW_over_eps": 100.259026159478,
+   "R2_over_eps": 1.6217203180641162,
+   "c2_full": 2.7782710854701226e-05,
+   "band_sum_r_abs_r_norm_over_eps_estimate": 25.54187416005097,
+   "eps_loc_over_eps_times_N": 40.12108211006555,
+   "N_for_eps_loc_le_tenth_of_floor": 1117.63202094907,
+   "signed_margin_full_over_eps_at_that_N": -4.893452981271678,
+   "delta_ratio_to_floor": 14.531436285478051
+  }
+ ],
+ "label": "desk budget from existing estimates: delta, eps_loc coefficients interval-evaluated from H2C's constants; floors numerically observed; band norms estimated from the first-order code at k = 64"
+}

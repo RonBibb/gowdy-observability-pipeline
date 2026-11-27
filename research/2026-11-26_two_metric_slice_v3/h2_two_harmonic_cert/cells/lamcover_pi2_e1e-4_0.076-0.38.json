@@ -1,0 +1,359 @@
+{
+ "meta": {
+  "platform": "Linux-7.0.0-42-generic-aarch64-with-glibc2.43",
+  "mpmath": "1.3.0",
+  "iv_dps": 40,
+  "eps_set": "(0, 1/10000]",
+  "lam": "[19/250, 19/50]",
+  "NT": 400,
+  "method": "two-ended pointwise free bound kappa_D (route 2 DERIVATION_two_ended.md), homogeneous reference, two-harmonic sup-norm bootstrap (DERIVATION_H2.md)",
+  "argv": [
+   "1/10000",
+   "19/250",
+   "19/50",
+   "1/100",
+   "1/4000",
+   "8",
+   "7849/5000:7859/5000",
+   "--goal=3/20"
+  ],
+  "nsub": 8,
+  "split0": true,
+  "n0": 512,
+  "goal": "3/20",
+  "cover": "lambda"
+ },
+ "delay_cell": [
+  "7849/5000",
+  "7859/5000"
+ ],
+ "eps_set": "(0, 1/10000]",
+ "lam_range": [
+  "19/250",
+  "19/50"
+ ],
+ "w0": "1/100",
+ "wmin": "1/4000",
+ "certified_lambda_intervals": [
+  [
+   "19/250",
+   "19/50",
+   0.076,
+   0.38
+  ]
+ ],
+ "uncertified": [],
+ "cells": [
+  {
+   "lam": [
+    "19/250",
+    "43/500"
+   ],
+   "holds": true,
+   "ratio_lower": 259.38249440962477,
+   "kappa_D_lower": 0.4516483110533596,
+   "wall_seconds": 34.274330615997314
+  },
+  {
+   "lam": [
+    "43/500",
+    "12/125"
+   ],
+   "holds": true,
+   "ratio_lower": 250.83848572809706,
+   "kappa_D_lower": 0.44505371529178417,
+   "wall_seconds": 27.01792621612549
+  },
+  {
+   "lam": [
+    "12/125",
+    "53/500"
+   ],
+   "holds": true,
+   "ratio_lower": 241.77887895019896,
+   "kappa_D_lower": 0.43714808648590864,
+   "wall_seconds": 25.408191919326782
+  },
+  {
+   "lam": [
+    "53/500",
+    "29/250"
+   ],
+   "holds": true,
+   "ratio_lower": 232.58951039301422,
+   "kappa_D_lower": 0.42853176689473704,
+   "wall_seconds": 24.74647283554077
+  },
+  {
+   "lam": [
+    "29/250",
+    "63/500"
+   ],
+   "holds": true,
+   "ratio_lower": 223.4247270921848,
+   "kappa_D_lower": 0.41945339083784206,
+   "wall_seconds": 23.8657705783844
+  },
+  {
+   "lam": [
+    "63/500",
+    "17/125"
+   ],
+   "holds": true,
+   "ratio_lower": 214.32099073742964,
+   "kappa_D_lower": 0.40997551990387043,
+   "wall_seconds": 22.889967441558838
+  },
+  {
+   "lam": [
+    "17/125",
+    "73/500"
+   ],
+   "holds": true,
+   "ratio_lower": 205.3733495517908,
+   "kappa_D_lower": 0.4002675891687838,
+   "wall_seconds": 22.785844326019287
+  },
+  {
+   "lam": [
+    "73/500",
+    "39/250"
+   ],
+   "holds": true,
+   "ratio_lower": 196.65076419209723,
+   "kappa_D_lower": 0.3904643992836513,
+   "wall_seconds": 22.141932010650635
+  },
+  {
+   "lam": [
+    "39/250",
+    "83/500"
+   ],
+   "holds": true,
+   "ratio_lower": 188.19501295018745,
+   "kappa_D_lower": 0.38065924994960376,
+   "wall_seconds": 21.92644214630127
+  },
+  {
+   "lam": [
+    "83/500",
+    "22/125"
+   ],
+   "holds": true,
+   "ratio_lower": 180.0242543116134,
+   "kappa_D_lower": 0.3709066788630036,
+   "wall_seconds": 21.427117586135864
+  },
+  {
+   "lam": [
+    "22/125",
+    "93/500"
+   ],
+   "holds": true,
+   "ratio_lower": 172.1420566711099,
+   "kappa_D_lower": 0.3612360683216208,
+   "wall_seconds": 21.4040584564209
+  },
+  {
+   "lam": [
+    "93/500",
+    "49/250"
+   ],
+   "holds": true,
+   "ratio_lower": 164.53040347485748,
+   "kappa_D_lower": 0.35163628711205336,
+   "wall_seconds": 20.58795952796936
+  },
+  {
+   "lam": [
+    "49/250",
+    "103/500"
+   ],
+   "holds": true,
+   "ratio_lower": 157.23879906065702,
+   "kappa_D_lower": 0.34222604173083687,
+   "wall_seconds": 20.86293864250183
+  },
+  {
+   "lam": [
+    "103/500",
+    "27/125"
+   ],
+   "holds": true,
+   "ratio_lower": 150.26002537239125,
+   "kappa_D_lower": 0.33301663063156883,
+   "wall_seconds": 20.11052966117859
+  },
+  {
+   "lam": [
+    "27/125",
+    "113/500"
+   ],
+   "holds": true,
+   "ratio_lower": 143.57188201240763,
+   "kappa_D_lower": 0.32399049078929487,
+   "wall_seconds": 19.488980054855347
+  },
+  {
+   "lam": [
+    "113/500",
+    "59/250"
+   ],
+   "holds": true,
+   "ratio_lower": 137.16897085534717,
+   "kappa_D_lower": 0.31516060898700704,
+   "wall_seconds": 20.24162244796753
+  },
+  {
+   "lam": [
+    "59/250",
+    "123/500"
+   ],
+   "holds": true,
+   "ratio_lower": 130.14625359203373,
+   "kappa_D_lower": 0.30469383065625927,
+   "wall_seconds": 21.532470703125
+  },
+  {
+   "lam": [
+    "123/500",
+    "32/125"
+   ],
+   "holds": true,
+   "ratio_lower": 122.61435036576378,
+   "kappa_D_lower": 0.2927662930802327,
+   "wall_seconds": 21.11543583869934
+  },
+  {
+   "lam": [
+    "32/125",
+    "133/500"
+   ],
+   "holds": true,
+   "ratio_lower": 115.54512093784341,
+   "kappa_D_lower": 0.2813835381206923,
+   "wall_seconds": 21.579999446868896
+  },
+  {
+   "lam": [
+    "133/500",
+    "69/250"
+   ],
+   "holds": true,
+   "ratio_lower": 108.94505199392958,
+   "kappa_D_lower": 0.2705988715815838,
+   "wall_seconds": 19.826082944869995
+  },
+  {
+   "lam": [
+    "69/250",
+    "143/500"
+   ],
+   "holds": true,
+   "ratio_lower": 102.76551452816948,
+   "kappa_D_lower": 0.2603469880257205,
+   "wall_seconds": 20.312929153442383
+  },
+  {
+   "lam": [
+    "143/500",
+    "37/125"
+   ],
+   "holds": true,
+   "ratio_lower": 96.96239908664104,
+   "kappa_D_lower": 0.25056697210658463,
+   "wall_seconds": 22.66421413421631
+  },
+  {
+   "lam": [
+    "37/125",
+    "153/500"
+   ],
+   "holds": true,
+   "ratio_lower": 91.49535634743496,
+   "kappa_D_lower": 0.24120124904778156,
+   "wall_seconds": 24.30608630180359
+  },
+  {
+   "lam": [
+    "153/500",
+    "79/250"
+   ],
+   "holds": true,
+   "ratio_lower": 86.32708354224447,
+   "kappa_D_lower": 0.23219450887918036,
+   "wall_seconds": 25.471575021743774
+  },
+  {
+   "lam": [
+    "79/250",
+    "163/500"
+   ],
+   "holds": true,
+   "ratio_lower": 81.42250358514192,
+   "kappa_D_lower": 0.2234925563300559,
+   "wall_seconds": 24.97966504096985
+  },
+  {
+   "lam": [
+    "163/500",
+    "42/125"
+   ],
+   "holds": true,
+   "ratio_lower": 76.74826319793046,
+   "kappa_D_lower": 0.2150410335040354,
+   "wall_seconds": 24.021862983703613
+  },
+  {
+   "lam": [
+    "42/125",
+    "173/500"
+   ],
+   "holds": true,
+   "ratio_lower": 72.27219865144379,
+   "kappa_D_lower": 0.2067839149061064,
+   "wall_seconds": 27.19947075843811
+  },
+  {
+   "lam": [
+    "173/500",
+    "89/250"
+   ],
+   "holds": true,
+   "ratio_lower": 67.96194781724216,
+   "kappa_D_lower": 0.19866166324706397,
+   "wall_seconds": 30.56988787651062
+  },
+  {
+   "lam": [
+    "89/250",
+    "183/500"
+   ],
+   "holds": true,
+   "ratio_lower": 63.78428104231962,
+   "kappa_D_lower": 0.1906088685860158,
+   "wall_seconds": 28.622786045074463
+  },
+  {
+   "lam": [
+    "183/500",
+    "47/125"
+   ],
+   "holds": true,
+   "ratio_lower": 59.703470764259976,
+   "kappa_D_lower": 0.182551127882511,
+   "wall_seconds": 27.553534507751465
+  },
+  {
+   "lam": [
+    "47/125",
+    "19/50"
+   ],
+   "holds": true,
+   "ratio_lower": 61.714961827938865,
+   "kappa_D_lower": 0.1881492404479335,
+   "wall_seconds": 27.31254768371582
+  }
+ ],
+ "wall_seconds": 736.3645408153534
+}

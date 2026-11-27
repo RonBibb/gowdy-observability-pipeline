@@ -1,0 +1,49 @@
+{
+ "S1_riemann_residuals": {
+  "a+": "0",
+  "a-": "0",
+  "b+": "0",
+  "b-": "0"
+ },
+ "S1_pass": true,
+ "S1b_tau_form_residuals": {
+  "V": "0",
+  "W": "0",
+  "X": "0",
+  "Y": "0"
+ },
+ "S1b_pass": true,
+ "S1c_off_shell_residuals": {
+  "V + t G_P": "0",
+  "W": "0",
+  "X + t e^P G_Q": "0",
+  "Y": "0"
+ },
+ "S1c_pass": true,
+ "S2_linear_matrix": "[[1/2, -1/2, 0, 0], [-1/2, 1/2, 0, 0], [0, 0, 1/2, 0], [0, 0, 0, 1/2]]",
+ "S2_linear_part_eigenvalues_of_LtL": [
+  "1",
+  "0",
+  "1/4"
+ ],
+ "S2_N": "[-B1*B2, -B1*B2, A1*B2, A2*B1]",
+ "S2_exactly_quadratic": true,
+ "S3_dEW_minus_EW_over_t": "0",
+ "S3_dEY_minus_(1-V)EY_over_t": "E_W*x(t, theta)/t",
+ "S3_pass": true,
+ "S4_lambda_th_identity": "0",
+ "S4_pass": true,
+ "S5_charpoly_GtG": "lam*(alpha**2 + beta**2 - lam)*(alpha**2*lam - 4*beta**4 + 5*beta**2*lam - lam**2)",
+ "S5_Lambda1_cond1 (>=0)": "3*alpha**2/2 + 3*beta**2/2",
+ "S5_Lambda1_cond2 (>=0)": "2*alpha**4 + 2*alpha**2*beta**2",
+ "S5_N_identity_residual": "0",
+ "S5_pass": true,
+ "S5_note": "cond1 = 3(a^2+b^2)/2 >= 0 and cond2 = 2a^2b^2 + 2a^4 >= 0, so the largest eigenvalue of the symmetric block (the only block that can exceed a^2 + b^2) is <= 4b^2 + 2a^2; the antisymmetric block has eigenvalues 0 and a^2 + b^2 <= 4b^2 + 2a^2.",
+ "all_pass": true,
+ "meta": {
+  "sympy": "1.14.0",
+  "python": "3.10.12",
+  "platform": "Linux-7.0.0-42-generic-aarch64-with-glibc2.43",
+  "wall_seconds": 0.5049645900726318
+ }
+}

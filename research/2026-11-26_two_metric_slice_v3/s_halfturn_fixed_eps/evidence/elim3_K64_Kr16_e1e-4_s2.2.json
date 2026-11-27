@@ -1,0 +1,45 @@
+{
+ "eps": "1e-4",
+ "K1": 64,
+ "K_r": 16,
+ "constants": {
+  "nu3": 4.416761273471149,
+  "alpha1": 23.530495226335887,
+  "alpha2": 29.7542014678391,
+  "gamma": 0.7483977,
+  "M_L": 9760.691138437194,
+  "rho2_L": 638.5482805317489,
+  "M_H": 1191.1316207972782,
+  "rho2_H": 154.14323623929124
+ },
+ "sin_phi": 0.02,
+ "rows": [
+  {
+   "s_over_eps2": 2.2,
+   "mu_over_eps2": 8.0,
+   "linear_certificate": true,
+   "lam_a_over_eps2": 1.2596138505722125,
+   "s_E_over_eps2": 2.1725587055706117,
+   "loss_X_over_eps2": 0.20058975867191423,
+   "a_xi_branch_over_eps2": 1260700.881526258,
+   "full_map_order3_floor_over_eps2": 1.9706639890322846,
+   "certified": true,
+   "loss_over_eps2": 0.29606251819146456,
+   "full_map_order3_floor_over_eps2_plain": 0.9210460173203802
+  },
+  {
+   "s_over_eps2": 2.2,
+   "mu_over_eps2": 5.0,
+   "linear_certificate": true,
+   "lam_a_over_eps2": 1.2596138505722125,
+   "s_E_over_eps2": 2.1290441523429404,
+   "loss_X_over_eps2": 0.20058975867191423,
+   "a_xi_branch_over_eps2": 1260700.881526258,
+   "full_map_order3_floor_over_eps2": 1.927177346761353,
+   "certified": true,
+   "loss_over_eps2": 0.29606251819146456,
+   "full_map_order3_floor_over_eps2_plain": 0.9210460173203802
+  }
+ ],
+ "label": "interval-evaluated elimination (band split), conditional on S's sharpened S-a constants until RR reports"
+}

@@ -1,0 +1,21 @@
+{
+ "eps": 0.001,
+ "K": 2048,
+ "sector": "E",
+ "check_A0_Ra_rows_max": 0.0,
+ "check_R0_columns_orthogonal": 0.0,
+ "norm_R1pq": 1.1146500095171854,
+ "norm_R0plus": 1.3361877628351697,
+ "norm_Ra1_oe": 4.885609140047537,
+ "norm_Ra1_eo": 4.8856091381991495,
+ "norm_W": 4.885602664194737,
+ "norm_resid": 0.7444153992550981,
+ "Eff_sigma_min_over_eps2": 0.002476514116216566,
+ "Effprime_sigma_min_over_eps2": 4.163823352828587,
+ "W_sigma_min": 2.995670590127295e-18,
+ "resid_on_evenQ_norm": 0.5508347002683689,
+ "resid_on_evenP_sigma_min": 0.000382515038294338,
+ "resid_on_evenP_norm": 0.6749561725049196,
+ "wall_s": 41.91086411476135,
+ "doc": "Route S, S-c route: the first-order effective operator that carries the subset floor."
+}

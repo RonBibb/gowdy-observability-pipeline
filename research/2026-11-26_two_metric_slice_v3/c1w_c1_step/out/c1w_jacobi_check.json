@@ -1,0 +1,12 @@
+{
+ "jacobi_residual": [
+  "0",
+  "0"
+ ],
+ "jacobi_pass": true,
+ "curvature_sign_flipped_residual_nonzero": true,
+ "omega_identity_residual": "0",
+ "omega_identity_pass": true,
+ "sympy": "1.14.0",
+ "wall_seconds": 0.6384553909301758
+}
